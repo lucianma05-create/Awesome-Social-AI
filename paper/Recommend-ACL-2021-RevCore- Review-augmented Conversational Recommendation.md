@@ -1,7 +1,7 @@
 # Recommend-ACL-2021-RevCore- Review-augmented Conversational Recommendation
 > 说明：本文档内容默认使用中文生成（论文标题与必要专有名词除外）。
 
-*论文下载地址：https://aclanthology.org/2021.findings-acl.104/*
+*论文下载地址：https://aclanthology.org/2021.findings-acl.99/*
 
 *代码是否开源：是 https://github.com/JD-AI-Research-NLP/RevCore*
 

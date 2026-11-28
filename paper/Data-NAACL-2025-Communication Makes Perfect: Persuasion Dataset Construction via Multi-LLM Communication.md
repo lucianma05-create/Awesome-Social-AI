@@ -1,5 +1,5 @@
 # Data-NAACL-2025-Communication Makes Perfect: Persuasion Dataset Construction via Multi-LLM Communication
-*论文下载地址：https://aclanthology.org/2025.naacl-main.287/*
+*论文下载地址：https://aclanthology.org/2025.naacl-long.203/*
 
 *代码是否开源：https://github.com/HF-heaven/LLM-based_persuasion_simulator/*
 

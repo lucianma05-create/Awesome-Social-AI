@@ -1,0 +1,33 @@
+name: Recommend a paper / 推荐论文
+description: Suggest a Social AI paper without editing JSON or running scripts. 无需修改文件或运行脚本。
+title: "[Paper] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Recommend research on interactive social intelligence, with an emphasis on dialogue. Maintainers will handle classification and metadata; a Chinese summary is optional.
+        欢迎推荐交互式社会智能相关研究（以对话为重点）。维护者负责分类和元数据整理，无需提供中文笔记。
+  - type: input
+    id: title
+    attributes:
+      label: Paper title / 论文标题
+    validations:
+      required: true
+  - type: input
+    id: paper-url
+    attributes:
+      label: Paper URL / 论文链接
+      placeholder: https://arxiv.org/abs/...
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why include it? / 收录理由
+      description: Briefly explain its connection to social interaction or conversational agents. 简述与社会交互或对话智能体的关系。
+    validations:
+      required: true
+  - type: input
+    id: code-url
+    attributes:
+      label: Code or project URL (optional) / 代码或项目链接（可选）

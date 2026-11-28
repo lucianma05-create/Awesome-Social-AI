@@ -1,16 +1,11 @@
 #!/usr/bin/env python3
-"""Classify catalogue records with an Anthropic-compatible LLM endpoint (v2).
+"""Extract source-backed scene/type/keyword labels for the schema-v2 catalogue.
 
-The caller must opt into network calls and writes with ``--write``.  Results
-are accepted only when every model-supplied evidence quote is located in the
-cached source text: preferably via the model's own character offsets
-(``source[start:end] == evidence``), falling back to a normalized substring
-check.  ``horizon: Unspecified`` is the only label allowed without evidence.
-
-Facet rules in the prompt implement the narrowed `Social Context` definition
-from metadata/KEYWORDS.md: tag it only when the model explicitly represents,
-infers, or uses social context to change reasoning/decisions; roles, culture
-and norms as mere study conditions belong in `contexts` only.
+The default invocation previews candidates without external calls. --write opts
+into API calls and serialized catalogue updates; the caller must first agree on
+model, count, cost and write scope. Exact source quotes are checked before
+acceptance. Only horizon Unspecified permits empty evidence. Human-reviewed
+records and previously rejected records are skipped by default.
 """
 
 from __future__ import annotations
@@ -29,26 +24,25 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 
-V2_MARKER = "llm-abstract-extractor-v2"
+V2_MARKER = "llm-scene-extractor-v3"
 
-VALUES = {
-    "type": {"System", "Method", "Dataset", "Benchmark", "Evaluation", "Survey"},
-    "goal": {"Influence", "Support", "Recommendation", "Coordination", "General Interaction"},
-    "horizon": {"Single-turn", "Multi-turn", "Longitudinal", "Unspecified"},
-    "capabilities": {"Social Perception", "Affect", "Mental-State Modeling", "Social Context", "Interaction Management", "Social Memory & Adaptation"},
-    "contexts": {"Personalization", "Relationship & Role", "Norms & Morality", "Culture", "Multi-party", "Embodied"},
-    "approaches": {"Supervised Learning", "Retrieval", "Planning", "RL", "Preference Optimization", "Reward Modeling", "Self-play", "User Simulation"},
-}
-MULTI = ("capabilities", "contexts", "approaches")
+from catalog_schema import MULTI_FIELDS, SINGLE_FIELDS
+from validate_metadata import load_catalog
+
+VALUES = {**SINGLE_FIELDS, **MULTI_FIELDS}
+MULTI = tuple(MULTI_FIELDS)
 
 FACET_RULES = """FACET RULES:
-- type is the paper's PRIMARY contribution. A new model, algorithm, training framework, or planning architecture is Method even if the paper evaluates it. Select Evaluation only when the main contribution is a measurement protocol, evaluation framework, comparative analysis, or study. Dataset/Benchmark only when the contribution is a reusable data or test resource.
-- goal is the primary social interaction objective. General Interaction is NOT a fallback: use it only when no specific social goal (Influence, Support, Recommendation, Coordination) dominates.
-- horizon: tag Single-turn/Multi-turn/Longitudinal only when SOURCE explicitly establishes the interaction duration (e.g. "multi-turn", "multiple rounds", "across sessions", "long-term"). Otherwise use Unspecified. Do not infer Multi-turn merely from the paper being about dialogue.
-- capabilities describe what the model can do or reason about; contexts describe the setting where the problem lives.
-- capabilities.Social Context is narrow: tag it only when the model explicitly represents, infers, or uses social context (roles, relationships, group structure, common ground, culture, norms) to change its reasoning or decisions. When roles/culture/norms are merely the study setting, dataset design, or application condition (e.g. personas in a benchmark, a corpus collected in one culture), tag the matching contexts (Relationship & Role, Culture, Norms & Morality) and NOT Social Context.
-- approaches: tag only core training/inference mechanisms. Do not tag Supervised Learning merely because a classifier or fine-tuning is used somewhere; reserve it for work centered on supervised training.
-- Never select a label without supporting source text."""
+- scenes describe application settings; select every supported setting, not the mechanism. Use General & Cross-scenario when the source establishes general-purpose or cross-domain scope, not as an unsupported default.
+- type describes the PRIMARY contribution. Reporting experiments does not turn a Method into Evaluation. Empirical Study is an original human/interaction study; User Simulator is a simulator as the main contribution.
+- implemented_capabilities describe mechanisms actually implemented by the proposed system. evaluated_capabilities describe abilities measured by a task or study. A benchmark may evaluate tracking without implementing online tracking.
+- State Tracking requires updating or maintaining the same partner's states across observations. Static questions and full-history retrospective reconstruction are State Understanding unless online updating is explicitly tested.
+- State Prediction requires a future mental/goal/preference/trust state target. Predicting utterances or actions alone is Response Simulation or Behavior Prediction (evaluation targets), not future latent-state prediction.
+- State-conditioned Decision requires a partner-state estimate that affects action/strategy selection; merely outputting a state label is insufficient.
+- Adaptation requires feedback-driven revision of persistent profiles, prediction models, retrieval rules or policies; transient state filtering alone does not establish it. Generic parameter training alone is insufficient.
+- User/Partner Modeling concerns an identifiable user, partner or group model; not every social interaction paper requires it. Social Context requires using social structure/norms/roles in reasoning, not merely studying a cultural setting.
+- horizon describes interaction duration, not observed history length, forecast horizon or internal rollout length. Use Unspecified without explicit evidence.
+- methods are optional key technical routes. Never infer a label from the title or the legacy primary section. Every selected label needs a verbatim source quote."""
 
 
 TRANS = str.maketrans({"“": '"', "”": '"', "‘": "'", "’": "'", "–": "-", "—": "-"})
@@ -98,31 +92,22 @@ def source_for(record: dict) -> tuple[str, str, str | None]:
 
 def prompt(record: dict, text: str, source_type: str, source_url: str | None) -> str:
     taxonomy = "\n".join(f"- {key}: {', '.join(sorted(values))}" for key, values in VALUES.items())
-    return f'''You are annotating a Social AI research catalogue. Read only the supplied source text.
-Choose labels only from the closed vocabulary below. Do not use title or outside knowledge.
-
+    contract = {field: {"value": "...", "evidence": "exact quote", "start": 0, "end": 10}
+                for field in SINGLE_FIELDS}
+    contract.update({field: [{"value": "...", "evidence": "exact quote", "start": 0, "end": 10}]
+                     for field in MULTI})
+    return f"""Classify a Social AI catalogue record using ONLY the supplied source.
 {FACET_RULES}
-
 VOCABULARY:
 {taxonomy}
-
-TITLE (context only; do not use for decisions): {record['title']}
 SOURCE TYPE: {source_type}
 SOURCE URL: {source_url or 'not recorded'}
 SOURCE:
 {text}
-
-For every selected label, provide `evidence` as a SHORT (3-12 word) EXACT contiguous substring of SOURCE, copied character-for-character with no paraphrase, merging, splicing, or ellipsis, plus its 0-based character offsets `start` and `end` such that SOURCE[start:end] equals evidence exactly. For horizon Unspecified, set value "Unspecified", evidence "" and start/end null.
-
-Return JSON only:
-{{
-  "type": {{"value": "...", "evidence": "exact quote", "start": 0, "end": 10}},
-  "goal": {{"value": "...", "evidence": "exact quote", "start": 0, "end": 10}},
-  "horizon": {{"value": "Unspecified", "evidence": "", "start": null, "end": null}},
-  "capabilities": [{{"value": "...", "evidence": "exact quote", "start": 0, "end": 10}}],
-  "contexts": [{{"value": "...", "evidence": "exact quote", "start": 0, "end": 10}}],
-  "approaches": [{{"value": "...", "evidence": "exact quote", "start": 0, "end": 10}}]
-}}'''
+Return JSON only matching this shape: {json.dumps(contract)}
+Every selected label needs a SHORT exact contiguous source substring (3-12 words), with character offsets.
+Omit unsupported multi-label values (use []). horizon Unspecified alone permits empty evidence and null offsets.
+"""
 
 
 def extract_json(text: str) -> dict:
@@ -134,32 +119,29 @@ def extract_json(text: str) -> dict:
 
 def check_evidence(item: dict, source_text: str, label: str) -> None:
     evidence = item.get("evidence")
-    if not isinstance(evidence, str) or not normal(evidence):
-        raise ValueError(f"empty {label} evidence")
-    start, end = item.get("start"), item.get("end")
-    if isinstance(start, int) and isinstance(end, int) and 0 <= start <= end <= len(source_text):
-        if normal(source_text[start:end]) == normal(evidence):
-            return
-    if normal(evidence) in normal(source_text):
-        return
-    raise ValueError(f"unverifiable {label} evidence {evidence[:80]!r} does not appear in SOURCE")
+    if not isinstance(evidence, str) or not evidence.strip() or evidence not in source_text:
+        raise ValueError(f"unverifiable {label} evidence: expected an exact source substring")
 
 
 def validate(result: dict, source_text: str) -> None:
-    for field in ("type", "goal", "horizon"):
+    if not isinstance(result, dict):
+        raise ValueError("expected a JSON object")
+    for field in SINGLE_FIELDS:
         item = result.get(field)
-        if not isinstance(item, dict) or item.get("value") not in VALUES[field]:
+        if not isinstance(item, dict) or not isinstance(item.get("value"), str) or item["value"] not in VALUES[field]:
             raise ValueError(f"invalid {field}")
         if field == "horizon" and item["value"] == "Unspecified":
             continue
         check_evidence(item, source_text, field)
+    if not result.get("scenes"):
+        raise ValueError("at least one source-supported scene is required")
     for field in MULTI:
         items = result.get(field)
         if not isinstance(items, list):
             raise ValueError(f"invalid {field}")
         seen = set()
         for item in items:
-            if not isinstance(item, dict) or item.get("value") not in VALUES[field] or item["value"] in seen:
+            if not isinstance(item, dict) or not isinstance(item.get("value"), str) or item["value"] not in VALUES[field] or item["value"] in seen:
                 raise ValueError(f"invalid {field} label")
             check_evidence(item, source_text, field)
             seen.add(item["value"])
@@ -203,38 +185,24 @@ def offset_of(item: dict, source_text: str) -> list[int] | None:
 
 
 def apply(record: dict, result: dict, source_text: str, source_type: str, source_url: str | None, model: str) -> None:
-    field_evidence = [
-        {"field": "primary_section", "rationale": "Preserved legacy browse section during LLM reclassification.", "source": "legacy README"},
-    ]
-    for field in ("type", "goal", "horizon"):
-        item = result[field]
-        if field == "horizon" and item["value"] == "Unspecified":
-            field_evidence.append({"field": field, "source": source_type,
-                                   "rationale": "No explicit interaction-duration evidence in source; conservative default."})
-        else:
-            entry = {"field": field, "source": source_type,
-                     "rationale": f"Source quote: '{item.get('evidence', '')}'."}
-            if (offsets := offset_of(item, source_text)) is not None:
-                entry["quote_offset"] = offsets
-            field_evidence.append(entry)
-    multi_evidence = []
-    for field in MULTI:
-        for item in result[field]:
-            entry = {"tag": item["value"], "source": source_type,
-                     "rationale": f"Source quote: '{item['evidence']}'."}
-            if (offsets := offset_of(item, source_text)) is not None:
-                entry["quote_offset"] = offsets
-            multi_evidence.append(entry)
-    record.update({
-        "type": result["type"]["value"], "goal": result["goal"]["value"],
-        "horizon": result["horizon"]["value"],
-        **{field: [item["value"] for item in result[field]] for field in MULTI},
-        "review_status": "auto_extracted", "annotated_by": V2_MARKER,
-        "llm_tagging": {"model": model, "source_type": source_type, "source_url": source_url,
-                        "tagged_at": dt.date.today().isoformat()},
-        "field_evidence": field_evidence,
-        "evidence": multi_evidence,
-    })
+    evidence = []
+    # Store the selected source under a stable field so exact quotes remain checkable.
+    source_field = "abstract" if source_type == "abstract" else "tag_text"
+    record[source_field] = source_text
+    for field in VALUES:
+        items = result[field] if field in MULTI else [result[field]]
+        record[field] = [item["value"] for item in items] if field in MULTI else items[0]["value"]
+        for item in items:
+            if field == "horizon" and item["value"] == "Unspecified":
+                continue
+            evidence.append({"field": field, "value": item["value"], "quote": item["evidence"],
+                             "source": source_field, "source_url": source_url,
+                             "quote_offset": offset_of(item, source_text)})
+    record.update(review_status="auto_extracted", annotated_by=V2_MARKER,
+                  classification_evidence=evidence,
+                  llm_tagging={"model": model, "source_type": source_type, "source_url": source_url,
+                               "tagged_at": dt.date.today().isoformat()})
+    record.pop("reviewed_by", None)
 
 
 def classify(task: tuple[str, dict], base_url: str, token: str, model: str, max_tokens: int,
@@ -274,13 +242,14 @@ def main() -> None:
     parser.add_argument("--write", action="store_true", help="permit external API calls and metadata writes")
     parser.add_argument("--resume", action="store_true", help="skip records already annotated by this extractor version")
     parser.add_argument("--skip-annotated-by", default="", help="comma-separated annotated_by values to exclude")
-    parser.add_argument("--only-with-capability", default="", help="only re-tag records whose capabilities contain this tag")
+    parser.add_argument("--only-with-capability", default="", help="only re-tag records whose implemented or evaluated capabilities contain this tag")
     parser.add_argument("--pause", type=float, default=0.2, help="seconds between requests (single worker only)")
     parser.add_argument("--workers", type=int, default=1, help="concurrent API requests (default: 1)")
     parser.add_argument("--max-tokens", type=int, default=3000)
     parser.add_argument("--reasoning-effort", choices=("none", "low", "high", "max"), default="none")
+    parser.add_argument("--retry-rejected", action="store_true", help="explicitly retry previously rejected records")
     args = parser.parse_args()
-    payload = json.loads(Path(args.metadata).read_text(encoding="utf-8"))
+    payload = load_catalog(Path(args.metadata))
     skip = {value for value in args.skip_annotated_by.split(",") if value}
     if args.resume:
         skip.add(V2_MARKER)
@@ -288,7 +257,9 @@ def main() -> None:
         (paper_id, record) for paper_id, record in payload["papers"].items()
         if (record.get("abstract") or record.get("tag_text"))
         and record.get("annotated_by") not in skip
-        and (not args.only_with_capability or args.only_with_capability in record.get("capabilities", []))
+        and record.get("review_status") != "reviewed"
+        and (args.retry_rejected or not record.get("llm_tagging_error"))
+        and (not args.only_with_capability or args.only_with_capability in record.get("implemented_capabilities", []) + record.get("evaluated_capabilities", []))
     ][:args.limit]
     print(f"Candidates: {len(candidates)}; model: {args.model or 'NOT CONFIGURED'}; endpoint: {args.base_url or 'NOT CONFIGURED'}"
           + (f"; capability filter: {args.only_with_capability}" if args.only_with_capability else ""))

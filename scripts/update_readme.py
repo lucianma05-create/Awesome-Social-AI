@@ -428,6 +428,10 @@ def update_readme(readme_path: str, paper_dir: str, dry_run: bool = False) -> li
 
     Returns list of added paper info dicts.
     """
+    if any(marker in Path(readme_path).read_text(encoding="utf-8")
+           for marker in ("<!-- CATALOGUE:START -->", "<!-- SCENES:START -->")):
+        raise SystemExit("This legacy table updater cannot update the metadata catalogue. "
+                         "Edit metadata/papers.json, then run python scripts/check_catalog.py --fix.")
     new_papers = find_new_papers(paper_dir, readme_path)
     if not new_papers:
         with open(readme_path, "r", encoding="utf-8") as f:

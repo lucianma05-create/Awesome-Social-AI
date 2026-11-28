@@ -2,41 +2,61 @@
 
 **[English](CONTRIBUTING.md)** | **[简体中文](CONTRIBUTING_CN.md)**
 
-Anyone interested in socially intelligent conversational agents is welcome to contribute to this repository. You can:
+Recommend papers, add Chinese notes, or correct information. We cover **interactive social intelligence with an emphasis on dialogue**: partner understanding, affect and trust, norms, interaction decisions, user simulation, and adaptation. Chinese notes are optional.
 
-- add new papers to the catalogue (`metadata/papers.json`)
-- add Chinese summaries to `paper/` (optional)
-- improve keywords, vocabulary definitions, and the pipeline scripts
-- fix typos, links, or metadata issues
+## Option 1: recommend a paper (easiest)
 
-In general, we follow the "fork-and-pull" Git workflow:
+Open the [recommendation form](https://github.com/lucianma05-create/Awesome-Social-AI/issues/new?template=recommend-paper.yml) with the **title, paper URL, and a short reason for inclusion**. A code URL is optional. No fork, Python, or classification is needed. Maintainers check duplicates, scope, and metadata. A recommendation does not imply acceptance.
 
-1. Fork this repository to your own GitHub account.
-2. Clone it locally and create a branch for your changes.
-3. Make your changes and commit them.
-4. Push the branch to your fork.
-5. Open a pull request to the `main` branch of this repository.
+## Option 2: submit a PR
 
-## Adding a paper
+Use **Python 3.10+**, with no third-party dependencies. Fork and clone the repository, create a branch, and run these steps from its root.
 
-1. Add a structured record in `metadata/papers.json`: `type`, `goal`, `horizon` are single-choice; capabilities, contexts, and approaches are multi-choice. All label values must come from the [keyword vocabulary](metadata/KEYWORDS.md); add paper evidence for every multi-choice label.
-2. Validate and rebuild the catalogue before committing:
+1. Search `metadata/papers.json` by title, DOI, and arXiv ID. To add a note or correction for an existing paper, edit its existing record.
+2. Copy the small template:
 
-```bash
-python scripts/validate_metadata.py --paper-dir paper
-python scripts/render_readme_catalog.py
+   ```bash
+   cp metadata/paper.example.json /tmp/my-paper.json
+   ```
+
+3. Edit `/tmp/my-paper.json`: replace the paper ID, title, year, venue, paper URL, and `annotated_by` (your GitHub username). IDs are unique lowercase letters/digits separated by hyphens, e.g. `short-paper-name-2026`. Use `null` for unavailable code or notes.
+4. Keep `review_status: "draft"`. Classification and evidence arrays may remain empty and `type` may be `null`; do not guess. If you already have source-backed annotations, follow the [vocabulary](metadata/KEYWORDS.md).
+5. Preview and import. The importer validates records and rejects duplicates before writing:
+
+   ```bash
+   python scripts/add_paper.py /tmp/my-paper.json --dry-run
+   python scripts/add_paper.py /tmp/my-paper.json
+   python scripts/check_catalog.py --fix
+   python scripts/check_catalog.py
+   ```
+
+6. Commit metadata, optional notes, and generated changes; do not commit the temporary submission. Push to your fork and open a PR against `main`. **Drafts are hidden: adding only a draft normally leaves README and INDEX unchanged.**
+
+Maintainers complete classification and evidence in the PR. A reviewer different from the annotator sets `reviewed_by` and `review_status: "reviewed"`, then rebuilds the catalogue. Disputed candidates use `needs_review` and remain unpublished. Merging a PR does not automatically publish its drafts.
+
+## Classification
+
+| Field | Rule |
+| --- | --- |
+| `scenes` | Multiple application settings: persuasion/negotiation, support/counseling, recommendation/sales, education, cooperation, open-ended interaction, task assistance, general/cross-scenario. Use exact English values from the vocabulary. |
+| `type` | Primary contribution: System, Method, User Simulator, Dataset, Benchmark, Evaluation, Empirical Study, or Survey. Reporting experiments does not turn a method into an evaluation paper. |
+| `keywords` | Objects and contexts, e.g. `User/Partner Modeling`, `Affect`, `Trust`, `Norms & Morality`. User modeling is not mandatory for every social intelligence paper. |
+| `implemented_capabilities` | Mechanisms implemented by the system: `State Tracking`, `State Prediction`, `State-conditioned Decision`, `Adaptation`. Multiple labels are allowed. |
+| `evaluated_capabilities` | Abilities or targets actually measured. A tracking benchmark need not implement an online tracking system. |
+| `approaches`, `horizon` | Optional technical routes and interaction duration. Use `Unspecified` without explicit duration evidence. |
+
+Every selected value in a published record, except `horizon: Unspecified`, needs `classification_evidence`. For example, only when this sentence occurs in the recorded abstract:
+
+```json
+{"field": "implemented_capabilities", "value": "State Tracking", "source": "abstract", "quote": "tracks user goal progression throughout conversations", "source_url": "https://aclanthology.org/2026.tacl-1.38/"}
 ```
 
-## Adding a Chinese summary (optional)
+Quotes must occur in the record's `abstract` or `tag_text`. For full-text evidence, use a section/page locator as `source` and provide `source_url`. Empty capability arrays indicate insufficient annotation, not established absence. `legacy_classification`, `primary_section`, and migration records are historical; do not fill or edit them for new submissions.
 
-A Chinese summary is not required for a paper to enter the catalogue — summary links only appear in the Chinese README. If you want to add one:
+## Publications, notes, and checks
 
-- Name files under `paper/` strictly as `[Section]-[Venue]-[Year]-[Full paper title].md`, e.g. `Memory-NeurIPS-2023-Retrieval-Augmented-Generation.md`. The filename prefix is the paper's **primary section** — pick the closest of the 11 existing prefixes; it does not replace the keywords. Discuss in the group before adding a new prefix. Current prefixes: `PD`, `ED`, `Recommend`, `Coop`, `ToM`, `Emotion`, `Norms`, `Memory`, `RLHF`, `US`, `Data`.
-- Write the note following the [Example.md](Example.md) template and set the record's `summary_path` to the new file.
-- Re-run the validation and render commands above.
-
-You can also use [Auto-Summary](https://github.com/lucianma05-create/Auto-Summary) to draft summaries, then proofread them manually.
-
-## Images
-
-Name files under `image/` as `[Year]-[Month]-[Day]-[Number]-[Initials].png`, e.g. `2024010101mmh.png`.
+- Use the official publication page, year, and venue, distinguishing main conferences, Findings, and Industry. Optionally retain `preprint_url` and a bare `doi`. Keep IDs and existing note filenames stable when publication details change.
+- Follow [Example.md](Example.md) for optional Chinese notes and set `summary_path`. Prefer `paper/<paper-id>.md` for new notes; existing names remain valid. Filename prefixes no longer determine classification. Put images in `image/` and use relative links.
+- `python scripts/check_catalog.py` validates metadata, duplicates, note coverage, regression tests, and README/INDEX synchronization. `--fix` rebuilds both READMEs and INDEX after validation/tests pass. CI runs the same check.
+- Do not edit generated catalogue entries or the index directly. `auto_extracted` entries are published; review status is retained only in metadata; `draft` and `needs_review` entries remain hidden.
+- Contributors do not need an LLM API. The maintainer extractor `scripts/llm_tag_abstracts.py` previews by default; external batch runs require agreement on model, count, cost, and write scope. Legacy title/rule classifiers and table importers refuse the new schema.

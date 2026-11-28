@@ -1,7 +1,7 @@
 # Data-ACL-2024-Evaluating Intention Detection Capability of Large Language Models in Persuasive Dialogues
 > 说明：本文档内容默认使用中文生成（论文标题与必要专有名词除外）。
 
-*论文下载地址：https://aclanthology.org/2024.acl-long.90.pdf*
+*论文下载地址：https://aclanthology.org/2024.acl-long.90/*
 
 *代码是否开源：https://github.com/Syuko4omi/LLM_intention_detection_public*
 

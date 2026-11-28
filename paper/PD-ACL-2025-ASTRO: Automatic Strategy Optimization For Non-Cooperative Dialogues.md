@@ -1,6 +1,6 @@
 # PD-ACL-2025-ASTRO: Automatic Strategy Optimization For Non-Cooperative Dialogues
 
-*论文下载地址：https://aclanthology.org/2025.findings-acl.22.pdf*
+*论文下载地址：https://aclanthology.org/2025.findings-acl.22/*
 
 *代码地址：https://github.com/SCUNLP/ASTRO*
 

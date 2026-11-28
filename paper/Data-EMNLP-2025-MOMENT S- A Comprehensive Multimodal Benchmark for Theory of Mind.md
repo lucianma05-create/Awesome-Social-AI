@@ -1,6 +1,6 @@
 # Data-EMNLP-2025-MOMENT S- A Comprehensive Multimodal Benchmark for Theory of Mind
 
-*论文下载地址（可选）：[https://aclanthology.org/2025.findings-emnlp.1230.pdf](https://aclanthology.org/2025.findings-emnlp.1230.pdf)*
+*论文下载地址（可选）：[https://aclanthology.org/2025.findings-emnlp.1230/](https://aclanthology.org/2025.findings-emnlp.1230/)*
 
 *代码是否开源：是 [https://github.com/villacu/MoMentS](https://github.com/villacu/MoMentS)*
 

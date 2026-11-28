@@ -1,6 +1,6 @@
 # ToM-NeurIPS-2025-MetaMind- Modeling Human Social Thoughts with Metacognitive Multi-Agent Systems
 
-*论文下载地址（可选）：[https://arxiv.org/abs/2505.18943](https://arxiv.org/abs/2505.18943)*
+*论文下载地址（可选）：[https://proceedings.neurips.cc/paper_files/paper/2025/hash/257be12f31dfa7cc158dda99822c6fd1-Abstract-Conference.html](https://proceedings.neurips.cc/paper_files/paper/2025/hash/257be12f31dfa7cc158dda99822c6fd1-Abstract-Conference.html)*
 
 *代码是否开源：是 [https://github.com/XMZhangAI/MetaMind](https://github.com/XMZhangAI/MetaMind)*
 

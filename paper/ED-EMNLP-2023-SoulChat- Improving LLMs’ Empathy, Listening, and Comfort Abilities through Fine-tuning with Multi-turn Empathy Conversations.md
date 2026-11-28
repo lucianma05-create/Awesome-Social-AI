@@ -1,5 +1,5 @@
 # ED-EMNLP-2023-SoulChat- Improving LLMs’ Empathy, Listening, and Comfort Abilities through Fine-tuning with Multi-turn Empathy Conversations
-*论文下载地址：https://aclanthology.org/2023.findings-emnlp.83.pdf*
+*论文下载地址：https://aclanthology.org/2023.findings-emnlp.83/*
 
 *代码是否开源：是 https://github.com/scutcyr/SoulChat*
 

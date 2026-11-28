@@ -1,6 +1,6 @@
 # Data-ACL-2025-Towards Dynamic Theory of Mind- Evaluating LLM Adaptation to Temporal Evolution of Human States
 
-*论文下载地址（可选）：https://arxiv.org/abs/2505.17663*
+*论文下载地址（可选）：https://aclanthology.org/2025.acl-long.1171/*
 
 *代码是否开源：https://github.com/GAIR-NLP/DynToM*
 

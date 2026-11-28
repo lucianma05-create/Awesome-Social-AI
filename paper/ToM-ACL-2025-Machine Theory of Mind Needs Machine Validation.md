@@ -1,6 +1,6 @@
 # ToM-ACL-2025-Machine Theory of Mind Needs Machine Validation
 
-*论文下载地址（可选）：[https://aclanthology.org/2025.findings-acl.951.pdf](https://aclanthology.org/2025.findings-acl.951.pdf)*
+*论文下载地址（可选）：[https://aclanthology.org/2025.findings-acl.951/](https://aclanthology.org/2025.findings-acl.951/)*
 
 *代码是否开源：未提及*
 

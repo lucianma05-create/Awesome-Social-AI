@@ -1,0 +1,20 @@
+{
+  "replace-paper-id-2026": {
+    "title": "Replace with the full paper title",
+    "year": 2026,
+    "venue": "arXiv",
+    "paper_url": "https://example.org/replace-with-paper-url",
+    "code_url": null,
+    "summary_path": null,
+    "scenes": [],
+    "type": null,
+    "keywords": [],
+    "implemented_capabilities": [],
+    "evaluated_capabilities": [],
+    "approaches": [],
+    "horizon": "Unspecified",
+    "classification_evidence": [],
+    "annotated_by": "replace-with-your-github-username",
+    "review_status": "draft"
+  }
+}

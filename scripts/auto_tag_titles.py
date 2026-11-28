@@ -41,6 +41,8 @@ def main() -> None:
     args = parser.parse_args()
     path = Path(args.metadata)
     payload = json.loads(path.read_text(encoding="utf-8"))
+    if payload.get("schema_version") != "1.0.0":
+        raise SystemExit("Legacy schema-v1 tool: use add_paper.py or llm_tag_abstracts.py for the scene catalogue.")
     updated = 0
     for record in payload["papers"].values():
         if record.get("review_status") != "unclassified":
@@ -61,7 +63,7 @@ def main() -> None:
                 {"field": "horizon", "rationale": "No abstract or summary text is available.", "source": "title_fallback"},
             ],
             "evidence": evidence, "annotated_by": "auto-title-fallback-v1",
-            "review_status": "auto_extracted", "auto_tag_version": "1.0.0-title-fallback",
+            "review_status": "needs_review", "auto_tag_version": "1.0.0-title-fallback",
             "auto_confidence": "low", "tag_text_source": "title_fallback",
         })
         updated += 1

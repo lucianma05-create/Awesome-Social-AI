@@ -1,110 +1,168 @@
 #!/usr/bin/env python3
-"""Render Awesome-RLHF-style README paper entries from metadata/papers.json."""
-
+"""Generate scene catalogues and a cross-referenced keyword index from schema v2."""
 from __future__ import annotations
 
 import argparse
-import json
 import re
+import sys
 from pathlib import Path
 from urllib.parse import quote
 
+from catalog_schema import SCENES, FUNCTIONS, MULTI_FIELDS, TYPES
+from validate_metadata import load_catalog, validate_catalog
 
-SECTION_ORDER = [
-    ("pd", "influence-negotiation"), ("ed", "support-care"),
-    ("recommend", "conversational-recommendation"), ("coop", "cooperation-coordination"),
-    ("tom", "mental-state-modeling"), ("emotion", "affect-social-perception"),
-    ("norms", "social-context-norms-morality"), ("memory", "social-memory-adaptation"),
-    ("rlhf", "learning-planning-alignment"), ("us", "user-simulation-environments"),
-    ("data", "datasets-benchmarks-evaluation"),
-]
+SECTION_ORDER = [(anchor, scene) for scene, (anchor, _) in SCENES.items()]
 
 
-def link(label: str, url: str | None) -> str:
-    return f"[{label}]({url})" if url else "-"
+def is_publishable(record):
+    return record.get('review_status') in {'auto_extracted', 'reviewed', 'unclassified'}
 
 
-def keywords(record: dict) -> str:
-    parts = [record["type"], record["goal"]]
-    parts.extend(record["capabilities"])
-    parts.extend(record["contexts"])
-    parts.extend(record["approaches"])
-    if record["horizon"] != "Unspecified":
-        parts.append(record["horizon"])
-    return " · ".join(f"`{part}`" for part in parts)
+def has_local_note(record):
+    return bool(record.get('summary_path') and Path(record['summary_path']).is_file())
 
 
-def has_local_note(record: dict) -> bool:
-    path = record.get("summary_path")
-    return bool(path and Path(path).exists())
+def link(label, url):
+    return f"[{label}]({url})" if url else label
 
 
-def entry(record: dict, include_summary: bool = True) -> str:
-    title = record["title"].replace("]", "\\]")
-    paper = link(title, record.get("paper_url")) if record.get("paper_url") else title
-    fields = []
-    if record.get("venue") and record["venue"] != "-":
-        fields.append(f"  - Publisher: `{record['venue']} {record['year']}`")
-    if record.get("type") and record.get("goal"):
-        fields.append(f"  - Keywords: {keywords(record)}")
-    if record.get("code_url"):
-        fields.append(f"  - Code: {link('GitHub / Project', record['code_url'])}")
+def slug(value):
+    return re.sub(r'[^a-z0-9]+', '-', value.casefold()).strip('-')
+
+
+def labels(values):
+    return ' · '.join(f'`{value}`' for value in values)
+
+
+def entry(record, include_summary=True, chinese=False):
+    if not is_publishable(record):
+        return ''
+    title = record['title'].replace(']', r'\]')
+    fields = [f"  - Publisher: `{record['venue']} {record['year']}`"] if record.get("venue") not in (None, "-") else []
+    if record.get('review_status') != 'unclassified':
+        if record.get('type'):
+            fields.append(f"  - Type: {link(record['type'], 'INDEX.md#type-' + slug(record['type']))}")
+        if record.get('keywords'):
+            fields.append('  - Keywords: ' + labels(record['keywords']))
+        for field, label in [('implemented_capabilities', 'Implemented'), ('evaluated_capabilities', 'Evaluated')]:
+            if record.get(field):
+                fields.append(f'  - {label}: ' + labels(record[field]))
+        if record.get('approaches'):
+            fields.append('  - Approaches: ' + labels(record['approaches']))
+        if record.get('horizon') not in (None, 'Unspecified'):
+            fields.append('  - Horizon: ' + labels([record['horizon']]))
+    if record.get('code_url'):
+        fields.append('  - Code: ' + link('GitHub / Project', record['code_url']))
+    if record.get('preprint_url') and record['preprint_url'] != record.get('paper_url'):
+        fields.append('  - Preprint: ' + link('arXiv', record['preprint_url']))
     if include_summary and has_local_note(record):
-        fields.append(f"  - Summary: {link('Summary', quote(record['summary_path'], safe='/:'))}")
-    return f"- {paper}\n" + "\n".join(fields) + "\n"
+        fields.append('  - Summary: ' + link('Summary', quote(record['summary_path'], safe='/:')))
+    return '- ' + link(title, record.get('paper_url')) + '\n' + '\n'.join(fields) + '\n'
 
 
-def replace_section(text: str, anchor: str, records: list[dict], include_summary: bool = True) -> str:
-    start = text.index(f'<a id="{anchor}"></a>')
-    end = text.index("</details>", start)
-    block = text[start:end]
-    header_match = re.search(r"<summary>(.*?) · \d+ (篇|papers)</summary>", block)
-    if not header_match:
-        raise ValueError(f"missing count summary for {anchor}")
-    unit = header_match.group(2)
-    block = block[:header_match.start()] + f"<summary>{header_match.group(1)} · {len(records)} {unit}</summary>" + block[header_match.end():]
-    marker_start = "<!-- CATALOGUE:START -->"
-    marker_end = "<!-- CATALOGUE:END -->"
-    rendered = marker_start + "\n" + "".join(entry(record, include_summary) for record in records) + marker_end + "\n"
-    if marker_start in block:
-        content_start = block.index(marker_start)
-        content_end = block.index(marker_end, content_start) + len(marker_end)
-        block = block[:content_start] + rendered + block[content_end:]
+def scene_block(anchor, scene, records, include_summary, chinese):
+    records = sorted((record for record in records if scene in record.get('scenes', [])),
+                     key=lambda record: (record['year'], record['title'].casefold()))
+    heading = SCENES[scene][1] if chinese else scene
+    unit = '篇' if chinese else 'papers'
+    return (f'<details>\n<summary><a id="{anchor}"></a><b>{heading}</b> · {len(records)} {unit}</summary>\n\n'
+            + ''.join(entry(record, include_summary, chinese) for record in records) + '\n</details>\n')
+
+
+def replace_section(text, anchor, records, include_summary=True, chinese=False):
+    scene = dict(SECTION_ORDER)[anchor]
+    records = [record for record in records if is_publishable(record)]
+    anchor_position = text.index(f'<a id="{anchor}"></a>')
+    enclosing_details = text.rfind('<details>', 0, anchor_position)
+    enclosing_close = text.rfind('</details>', 0, anchor_position)
+    start = enclosing_details if enclosing_details > enclosing_close else anchor_position
+    end = text.index('</details>', start) + len('</details>')
+    return text[:start] + scene_block(anchor, scene, records, include_summary, chinese).rstrip('\n') + text[end:]
+
+
+def render_catalog(text, records, include_summary=True, chinese=False):
+    records = [record for record in records if is_publishable(record)]
+    start, end = '<!-- SCENES:START -->', '<!-- SCENES:END -->'
+    if start in text:
+        a, b = text.index(start) + len(start), text.index(end)
+        body = '\n' + '\n'.join(scene_block(anchor, scene, records, include_summary, chinese)
+                                for anchor, scene in SECTION_ORDER) + '\n'
+        text = text[:a] + body + text[b:]
     else:
-        table_start = block.find("| Year |")
-        if table_start < 0:
-            table_start = block.index("| 年份 |")
-        block = block[:table_start] + rendered
-    return text[:start] + block + text[end:]
+        for anchor, scene in reversed(SECTION_ORDER):
+            text = replace_section(text, anchor, records, include_summary, chinese)
+    text = re.sub(r'Papers-\d+-', f'Papers-{len(records)}-', text, count=1)
+    linked = sum(has_local_note(record) for record in records)
+    return re.sub(r'Summaries-\d+-', f'Summaries-{linked}-', text, count=1)
 
 
-def main() -> None:
+def render_index(records):
+    records = sorted((record for record in records if is_publishable(record)), key=lambda r: (r['year'], r['title'].casefold()))
+    lines = ['# Social AI — Keyword Index / 关键词索引', '',
+             'Generated by `python scripts/check_catalog.py --fix`. / 自动生成，请修改元数据。', '',
+             'Implemented = a mechanism in the proposed system; Evaluated = a measured target. Empty labels mean no supported annotation, not demonstrated absence.',
+             '实现能力与测评对象分别索引；空标签表示尚无充分标注依据，不表示论文没有相应能力。', '',
+             '[English catalogue](README.md) · [中文目录](README_CN.md) · [Vocabulary / 词表](metadata/KEYWORDS.md)', '']
+    for field, title, values in [
+        ('type', 'Work type / 工作类型', TYPES),
+        ('implemented_capabilities', 'Implemented / 实现能力', FUNCTIONS),
+        ('evaluated_capabilities', 'Evaluated / 测评对象', MULTI_FIELDS['evaluated_capabilities']),
+        ('keywords', 'Keywords / 关键词', MULTI_FIELDS['keywords']),
+    ]:
+        lines += [f'## {title}', '']
+        for value in sorted(values):
+            group = [record for record in records if record.get('review_status') != 'unclassified' and
+                     (record.get(field) == value if field == 'type' else value in record.get(field, []))]
+            prefix = 'type' if field == 'type' else field.replace('_capabilities', '')
+            lines += [f'<a id="{prefix}-{slug(value)}"></a>', '<details>',
+                      f'<summary>{value} · {len(group)}</summary>', '']
+            for record in group:
+                lines.append(f"- {link(record['title'], record['paper_url'])} — {record['venue']} {record['year']}")
+            lines += ['', '</details>', '']
+    return '\n'.join(lines).rstrip() + '\n'
+
+
+def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--readme", default=None,
-                        help="render only this file (default: README.md and README_CN.md when present)")
-    parser.add_argument("--no-summary", action="store_true",
-                        help="omit Summary links; in default dual-file mode README.md omits them, README_CN.md keeps them")
-    parser.add_argument("--metadata", default="metadata/papers.json")
-    parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument('--metadata', default='metadata/papers.json')
+    parser.add_argument('--readme', help='render one README only (does not rebuild INDEX.md)')
+    parser.add_argument('--no-summary', action='store_true')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--dry-run', action='store_true')
+    mode.add_argument('--check', action='store_true')
     args = parser.parse_args()
-    targets = [Path(args.readme)] if args.readme else [p for p in (Path("README.md"), Path("README_CN.md")) if p.exists()]
-    records = json.loads(Path(args.metadata).read_text(encoding="utf-8"))["papers"].values()
-    linked = sum(1 for record in records if has_local_note(record))
-    for readme_path in targets:
-        include_summary = not args.no_summary and not (args.readme is None and readme_path.name == "README.md")
-        text = readme_path.read_text(encoding="utf-8")
-        for anchor, section in reversed(SECTION_ORDER):
-            section_records = sorted((record for record in records if record.get("primary_section") == section),
-                                     key=lambda record: (record["year"], record["title"].lower()))
-            text = replace_section(text, anchor, section_records, include_summary)
-        text = re.sub(r"Papers-\d+-", f"Papers-{len(records)}-", text, count=1)
-        text = re.sub(r"Summaries-\d+-", f"Summaries-{linked}-", text, count=1)
-        if args.dry_run:
-            print(f"Would render 11 README sections from {len(records):d} catalogue records into {readme_path}.")
+    try:
+        data = load_catalog(Path(args.metadata))
+        errors = validate_catalog(data, Path('paper'))
+        if errors:
+            raise ValueError('\n'.join(errors))
+    except (ValueError, OSError) as exc:
+        print(f'Cannot render invalid catalogue: {exc}', file=sys.stderr)
+        return 1
+    records = list(data['papers'].values())
+    targets = [Path(args.readme)] if args.readme else [Path('README.md'), Path('README_CN.md')]
+    outputs = []
+    for path in targets:
+        chinese = path.name == 'README_CN.md'
+        outputs.append((path, render_catalog(path.read_text(encoding='utf-8'), records, chinese and not args.no_summary, chinese)))
+    if not args.readme:
+        outputs.append((Path('INDEX.md'), render_index(records)))
+    stale = False
+    for path, output in outputs:
+        original = path.read_text(encoding='utf-8') if path.exists() else None
+        if args.check:
+            if original != output:
+                stale = True
+                print(f'Out of date: {path}. Run python scripts/check_catalog.py --fix.', file=sys.stderr)
+            else:
+                print(f'Up to date: {path}.')
+        elif args.dry_run:
+            print(f'Would render {path}.')
         else:
-            readme_path.write_text(text, encoding="utf-8")
-            print(f"Rendered 11 README sections from {len(records):d} catalogue records into {readme_path}.")
+            path.write_text(output, encoding='utf-8')
+            print(f'Rendered {path}.')
+    return int(stale)
 
 
-if __name__ == "__main__":
-    main()
+if __name__ == '__main__':
+    raise SystemExit(main())

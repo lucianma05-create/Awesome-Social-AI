@@ -1,6 +1,6 @@
 # ToM-ACL-2025-Theory of Mind in Large Language Models- Assessment and Enhancement
 
-*论文下载地址（可选）：[https://aclanthology.org/2025.acl-long.1522.pdf](https://aclanthology.org/2025.acl-long.1522.pdf)*
+*论文下载地址（可选）：[https://aclanthology.org/2025.acl-long.1522/](https://aclanthology.org/2025.acl-long.1522/)*
 
 *代码是否开源：未提及*
 

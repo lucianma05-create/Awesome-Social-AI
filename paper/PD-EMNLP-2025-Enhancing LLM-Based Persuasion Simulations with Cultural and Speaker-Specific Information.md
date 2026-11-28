@@ -1,7 +1,7 @@
 # PD-EMNLP-2025-Enhancing LLM-Based Persuasion Simulations with Cultural and Speaker-Specific Information
 > 说明：本文档内容默认使用中文生成（论文标题与必要专有名词除外）。
 
-*论文下载地址：https://aclanthology.org/2025.findings-emnlp.808*
+*论文下载地址：https://aclanthology.org/2025.findings-emnlp.808/*
 
 *代码是否开源：是 https://github.com/HF-heaven/Cross-Cultural-Persuasion-Simulations*
 

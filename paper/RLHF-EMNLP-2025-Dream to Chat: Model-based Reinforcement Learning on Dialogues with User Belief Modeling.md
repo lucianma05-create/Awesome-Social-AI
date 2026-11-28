@@ -1,5 +1,5 @@
 # RLHF-EMNLP-2025-Dream to Chat: Model-based Reinforcement Learning on Dialogues with User Belief Modeling
-*论文下载地址：https://arxiv.org/abs/2508.16876*
+*论文下载地址：https://aclanthology.org/2025.findings-emnlp.256/*
 
 *代码是否开源：否*
 

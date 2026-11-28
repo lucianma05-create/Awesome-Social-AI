@@ -1,0 +1,1506 @@
+{
+  "checked_at": "2026-11-28",
+  "scope": "Existing ACL Anthology links and official publication matches in the Nature reading register; not a complete search for published versions of all preprints.",
+  "evidence": "Publisher citation metadata and manual title/source checks; bibliographic verification only, not full-text or keyword review.",
+  "checked_records": 94,
+  "changes": [
+    {
+      "id": "how-johnny-can-persuade-llms-to-jailbreak-them-rethinking-persuasion-t-2024",
+      "source": "https://aclanthology.org/2024.acl-long.773/",
+      "source_title": "How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.acl-long.773"
+        }
+      }
+    },
+    {
+      "id": "measuring-bargaining-abilities-of-llms-a-benchmark-and-a-buyer-enhance-2024",
+      "source": "https://aclanthology.org/2024.findings-acl.213/",
+      "source_title": "Measuring Bargaining Abilities of LLMs: A Benchmark and A Buyer-Enhancement Method",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.findings-acl.213"
+        }
+      }
+    },
+    {
+      "id": "negotiationtom-a-benchmark-for-stress-testing-machine-theory-of-mind-o-2024",
+      "source": "https://aclanthology.org/2024.findings-emnlp.244/",
+      "source_title": "NegotiationToM: A Benchmark for Stress-testing Machine Theory of Mind on Negotiation Surrounding",
+      "fields": {
+        "venue": {
+          "before": "EMNLP",
+          "after": "Findings EMNLP"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.findings-emnlp.244"
+        }
+      }
+    },
+    {
+      "id": "battling-against-tough-resister-strategy-planning-with-adversarial-gam-2025",
+      "source": "https://aclanthology.org/2025.acl-long.184/",
+      "source_title": "Battling against Tough Resister: Strategy Planning with Adversarial Game for Non-collaborative Dialogues",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.184"
+        }
+      }
+    },
+    {
+      "id": "enhancing-llm-based-persuasion-simulations-with-cultural-and-speaker-s-2025",
+      "source": "https://aclanthology.org/2025.findings-emnlp.808/",
+      "source_title": "Enhancing LLM-Based Persuasion Simulations with Cultural and Speaker-Specific Information",
+      "fields": {
+        "venue": {
+          "before": "EMNLP",
+          "after": "Findings EMNLP"
+        },
+        "paper_url": {
+          "before": "https://aclanthology.org/2025.findings-emnlp.808",
+          "after": "https://aclanthology.org/2025.findings-emnlp.808/"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-emnlp.808"
+        }
+      }
+    },
+    {
+      "id": "enhancing-persuasive-dialogue-agents-by-synthesizing-cross-disciplinar-2025",
+      "source": "https://aclanthology.org/2025.emnlp-industry.158/",
+      "source_title": "Enhancing Persuasive Dialogue Agents by Synthesizing Cross‐Disciplinary Communication Strategies",
+      "fields": {
+        "venue": {
+          "before": "EMNLP",
+          "after": "EMNLP Industry"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.emnlp-industry.158"
+        }
+      }
+    },
+    {
+      "id": "teaching-models-to-balance-resisting-and-accepting-persuasion-2025",
+      "source": "https://aclanthology.org/2025.naacl-long.412/",
+      "source_title": "Teaching Models to Balance Resisting and Accepting Persuasion",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.naacl-long.412"
+        }
+      }
+    },
+    {
+      "id": "epo-explicit-policy-optimization-for-strategic-reasoning-in-llms-via-r-2025",
+      "source": "https://aclanthology.org/2025.acl-long.747/",
+      "source_title": "EPO: Explicit Policy Optimization for Strategic Reasoning in LLMs via Reinforcement Learning",
+      "fields": {
+        "title": {
+          "before": "EPO: Explicit Policy Optimization for Strategic Reasoning in LLMs via RL",
+          "after": "EPO: Explicit Policy Optimization for Strategic Reasoning in LLMs via Reinforcement Learning"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.747"
+        }
+      }
+    },
+    {
+      "id": "persuasion-dynamics-in-llms-investigating-robustness-and-adaptability-2025",
+      "source": "https://aclanthology.org/2025.emnlp-main.81/",
+      "source_title": "Persuasion Dynamics in LLMs: Investigating Robustness and Adaptability in Knowledge and Safety with DuET-PD",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.emnlp-main.81"
+        }
+      }
+    },
+    {
+      "id": "profiling-llm-copyright-infringement-risks-under-adversarial-persuasiv-2025",
+      "source": "https://aclanthology.org/2025.findings-emnlp.855/",
+      "source_title": "Profiling LLM’s Copyright Infringement Risks under Adversarial Persuasive Prompting",
+      "fields": {
+        "title": {
+          "before": "Profiling LLM Copyright Infringement Risks under Adversarial Persuasive Prompting",
+          "after": "Profiling LLM’s Copyright Infringement Risks under Adversarial Persuasive Prompting"
+        },
+        "venue": {
+          "before": "EMNLP",
+          "after": "Findings EMNLP"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-emnlp.855"
+        }
+      }
+    },
+    {
+      "id": "astro-automatic-strategy-optimization-for-non-cooperative-dialogues-2025",
+      "source": "https://aclanthology.org/2025.findings-acl.22/",
+      "source_title": "ASTRO: Automatic Strategy Optimization For Non-Cooperative Dialogues",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "paper_url": {
+          "before": "https://aclanthology.org/2025.findings-acl.22.pdf",
+          "after": "https://aclanthology.org/2025.findings-acl.22/"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-acl.22"
+        }
+      }
+    },
+    {
+      "id": "towards-emotional-support-dialog-systems-2021",
+      "source": "https://aclanthology.org/2021.acl-long.269/",
+      "source_title": "Towards Emotional Support Dialog Systems",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2021.acl-long.269"
+        }
+      }
+    },
+    {
+      "id": "soulchat-improving-llms-empathy-listening-and-comfort-abilities-throug-2023",
+      "source": "https://aclanthology.org/2023.findings-emnlp.83/",
+      "source_title": "SoulChat: Improving LLMs’ Empathy, Listening, and Comfort Abilities through Fine-tuning with Multi-turn Empathy Conversations",
+      "fields": {
+        "venue": {
+          "before": "EMNLP",
+          "after": "Findings EMNLP"
+        },
+        "paper_url": {
+          "before": "https://aclanthology.org/2023.findings-emnlp.83.pdf",
+          "after": "https://aclanthology.org/2023.findings-emnlp.83/"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2023.findings-emnlp.83"
+        }
+      }
+    },
+    {
+      "id": "transesc-smoothing-emotional-support-conversation-via-turn-level-state-2023",
+      "source": "https://aclanthology.org/2023.findings-acl.420/",
+      "source_title": "TransESC: Smoothing Emotional Support Conversation via Turn-Level State Transition",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2023.findings-acl.420"
+        }
+      }
+    },
+    {
+      "id": "can-large-language-models-be-good-emotional-supporter-mitigating-prefe-2024",
+      "source": "https://aclanthology.org/2024.acl-long.813/",
+      "source_title": "Can Large Language Models be Good Emotional Supporter? Mitigating Preference Bias on Emotional Support Conversation",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.acl-long.813"
+        }
+      }
+    },
+    {
+      "id": "escot-towards-interpretable-emotional-support-dialogue-systems-2024",
+      "source": "https://aclanthology.org/2024.acl-long.723/",
+      "source_title": "ESCoT: Towards Interpretable Emotional Support Dialogue Systems",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.acl-long.723"
+        }
+      }
+    },
+    {
+      "id": "psydial-a-large-scale-long-term-conversational-dataset-for-mental-heal-2025",
+      "source": "https://aclanthology.org/2025.acl-long.1049/",
+      "source_title": "PsyDial: A Large-scale Long-term Conversational Dataset for Mental Health Support",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.1049"
+        }
+      }
+    },
+    {
+      "id": "beyond-verbal-cues-emotional-contagion-graph-network-for-causal-emotio-2025",
+      "source": "https://aclanthology.org/2025.findings-acl.88/",
+      "source_title": "Beyond Verbal Cues: Emotional Contagion Graph Network for Causal Emotion Entailment",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-acl.88"
+        }
+      }
+    },
+    {
+      "id": "emodynamix-emotional-support-dialogue-strategy-prediction-by-modelling-2025",
+      "source": "https://aclanthology.org/2025.naacl-long.81/",
+      "source_title": "EmoDynamiX: Emotional Support Dialogue Strategy Prediction by Modelling MiXed Emotions and Discourse Dynamics",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.naacl-long.81"
+        }
+      }
+    },
+    {
+      "id": "you-never-know-a-person-you-only-know-their-defenses-detecting-levels-2026",
+      "source": "https://aclanthology.org/2026.findings-acl.708/",
+      "source_title": "You Never Know a Person, You Only Know Their Defenses: Detecting Levels of Psychological Defense Mechanisms in Supportive Conversations",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.findings-acl.708"
+        }
+      }
+    },
+    {
+      "id": "revcore-review-augmented-conversational-recommendation-2021",
+      "source": "https://aclanthology.org/2021.findings-acl.99/",
+      "source_title": "RevCore: Review-Augmented Conversational Recommendation",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "paper_url": {
+          "before": "https://aclanthology.org/2021.findings-acl.104/",
+          "after": "https://aclanthology.org/2021.findings-acl.99/"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2021.findings-acl.99"
+        }
+      }
+    },
+    {
+      "id": "rethinking-the-evaluation-for-conversational-recommendation-in-the-era-2023",
+      "source": "https://aclanthology.org/2023.emnlp-main.621/",
+      "source_title": "Rethinking the Evaluation for Conversational Recommendation in the Era of Large Language Models",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2023.emnlp-main.621"
+        }
+      }
+    },
+    {
+      "id": "beyond-persuasion-towards-conversational-recommender-system-with-credi-2024",
+      "source": "https://aclanthology.org/2024.findings-emnlp.247/",
+      "source_title": "Beyond Persuasion: Towards Conversational Recommender System with Credible Explanations",
+      "fields": {
+        "venue": {
+          "before": "EMNLP",
+          "after": "Findings EMNLP"
+        },
+        "paper_url": {
+          "before": "https://aclanthology.org/2024.findings-emnlp.247",
+          "after": "https://aclanthology.org/2024.findings-emnlp.247/"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.findings-emnlp.247"
+        }
+      }
+    },
+    {
+      "id": "llm-redial-a-large-scale-dataset-for-conversational-recommender-system-2024",
+      "source": "https://aclanthology.org/2024.findings-acl.529/",
+      "source_title": "LLM-REDIAL: A Large-Scale Dataset for Conversational Recommender Systems Created from User Behaviors with LLMs",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.findings-acl.529"
+        }
+      }
+    },
+    {
+      "id": "pearl-a-review-driven-persona-knowledge-grounded-conversational-recomm-2024",
+      "source": "https://aclanthology.org/2024.findings-acl.65/",
+      "source_title": "Pearl: A Review-driven Persona-Knowledge Grounded Conversational Recommendation Dataset",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.findings-acl.65"
+        }
+      }
+    },
+    {
+      "id": "mitigating-matthew-effect-multi-hypergraph-boosted-multi-interest-self-2024",
+      "source": "https://aclanthology.org/2024.emnlp-main.86/",
+      "source_title": "Mitigating Matthew Effect: Multi-Hypergraph Boosted Multi-Interest Self-Supervised Learning for Conversational Recommendation",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.emnlp-main.86"
+        }
+      }
+    },
+    {
+      "id": "llm-based-conversational-recommendation-agents-with-collaborative-verb-2025",
+      "source": "https://aclanthology.org/2025.findings-emnlp.119/",
+      "source_title": "LLM-based Conversational Recommendation Agents with Collaborative Verbalized Experience",
+      "fields": {
+        "venue": {
+          "before": "EMNLP",
+          "after": "Findings EMNLP"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-emnlp.119"
+        }
+      }
+    },
+    {
+      "id": "empowering-retrieval-based-conversational-recommendation-with-contrast-2025",
+      "source": "https://aclanthology.org/2025.naacl-long.392/",
+      "source_title": "Empowering Retrieval-based Conversational Recommendation with Contrasting User Preferences",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.naacl-long.392"
+        }
+      }
+    },
+    {
+      "id": "decision-oriented-dialogue-for-human-ai-collaboration-2024",
+      "source": "https://aclanthology.org/2024.tacl-1.50/",
+      "source_title": "Decision-Oriented Dialogue for Human-AI Collaboration",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.1162/tacl_a_00679"
+        }
+      }
+    },
+    {
+      "id": "your-co-workers-matter-evaluating-collaborative-capabilities-of-langua-2024",
+      "source": "https://aclanthology.org/2024.findings-acl.294/",
+      "source_title": "Your Co-Workers Matter: Evaluating Collaborative Capabilities of Language Models in Blocks World",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.findings-acl.294"
+        }
+      }
+    },
+    {
+      "id": "exploring-collaboration-mechanisms-for-llm-agents-a-social-psychology-2024",
+      "source": "https://aclanthology.org/2024.acl-long.782/",
+      "source_title": "Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.acl-long.782"
+        }
+      }
+    },
+    {
+      "id": "think-twice-perspective-taking-improves-large-language-models-theory-o-2024",
+      "source": "https://aclanthology.org/2024.acl-long.451/",
+      "source_title": "Think Twice: Perspective-Taking Improves Large Language Models’ Theory-of-Mind Capabilities",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.acl-long.451"
+        }
+      }
+    },
+    {
+      "id": "machine-theory-of-mind-needs-machine-validation-2025",
+      "source": "https://aclanthology.org/2025.findings-acl.951/",
+      "source_title": "Machine Theory of Mind Needs Machine Validation",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "paper_url": {
+          "before": "https://aclanthology.org/2025.findings-acl.951.pdf",
+          "after": "https://aclanthology.org/2025.findings-acl.951/"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-acl.951"
+        }
+      }
+    },
+    {
+      "id": "theory-of-mind-in-large-language-models-assessment-and-enhancement-2025",
+      "source": "https://aclanthology.org/2025.acl-long.1522/",
+      "source_title": "Theory of Mind in Large Language Models: Assessment and Enhancement",
+      "fields": {
+        "paper_url": {
+          "before": "https://aclanthology.org/2025.acl-long.1522.pdf",
+          "after": "https://aclanthology.org/2025.acl-long.1522/"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.1522"
+        }
+      }
+    },
+    {
+      "id": "metamind-modeling-human-social-thoughts-with-metacognitive-multi-agent-2025",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/257be12f31dfa7cc158dda99822c6fd1-Abstract-Conference.html",
+      "source_title": "MetaMind: Modeling Human Social Thoughts with Metacognitive Multi-Agent Systems",
+      "fields": {
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2505.18943",
+          "after": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/257be12f31dfa7cc158dda99822c6fd1-Abstract-Conference.html"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2505.18943"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.52202/085713-0881"
+        }
+      }
+    },
+    {
+      "id": "let-s-put-ourselves-in-sally-s-shoes-shoes-of-others-prefilling-improv-2026",
+      "source": "https://aclanthology.org/2026.findings-eacl.6/",
+      "source_title": "Let’s Put Ourselves in Sally’s Shoes: Shoes-of-Others Prefilling Improves Theory of Mind in Large Language Models",
+      "fields": {
+        "title": {
+          "before": "Let's Put Ourselves in Sally's Shoes: Shoes of Others Prefilling Improves Theory of Mind in LLMs",
+          "after": "Let’s Put Ourselves in Sally’s Shoes: Shoes-of-Others Prefilling Improves Theory of Mind in Large Language Models"
+        },
+        "venue": {
+          "before": "EACL",
+          "after": "Findings EACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.findings-eacl.6"
+        }
+      }
+    },
+    {
+      "id": "meld-a-multimodal-multi-party-dataset-for-emotion-recognition-in-conve-2019",
+      "source": "https://aclanthology.org/P19-1050/",
+      "source_title": "MELD: A Multimodal Multi-Party Dataset for Emotion Recognition in Conversations",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/P19-1050"
+        }
+      }
+    },
+    {
+      "id": "telme-teacher-leading-multimodal-fusion-network-for-emotion-recognitio-2024",
+      "source": "https://aclanthology.org/2024.naacl-long.5/",
+      "source_title": "TelME: Teacher-leading Multimodal Fusion Network for Emotion Recognition in Conversation",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.naacl-long.5"
+        }
+      }
+    },
+    {
+      "id": "coe-a-clue-of-emotion-framework-for-emotion-recognition-in-conversatio-2025",
+      "source": "https://aclanthology.org/2025.acl-long.1148/",
+      "source_title": "CoE: A Clue of Emotion Framework for Emotion Recognition in Conversations",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.1148"
+        }
+      }
+    },
+    {
+      "id": "social-chemistry-101-learning-to-reason-about-social-and-moral-norms-2020",
+      "source": "https://aclanthology.org/2020.emnlp-main.48/",
+      "source_title": "Social Chemistry 101: Learning to Reason about Social and Moral Norms",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2020.emnlp-main.48"
+        }
+      }
+    },
+    {
+      "id": "normad-a-framework-for-measuring-the-cultural-adaptability-of-large-la-2025",
+      "source": "https://aclanthology.org/2025.naacl-long.120/",
+      "source_title": "NormAd: A Framework for Measuring the Cultural Adaptability of Large Language Models",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.naacl-long.120"
+        }
+      }
+    },
+    {
+      "id": "archer-training-language-model-agents-via-hierarchical-multi-turn-rl-2024",
+      "source": "https://proceedings.mlr.press/v235/zhou24t.html",
+      "source_title": "ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL",
+      "fields": {
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2402.19446",
+          "after": "https://proceedings.mlr.press/v235/zhou24t.html"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2402.19446"
+        }
+      }
+    },
+    {
+      "id": "mca-model-based-causal-rl-for-efficient-dialogue-policy-2025",
+      "source": "https://aclanthology.org/2025.coling-main.490/",
+      "source_title": "An Efficient Dialogue Policy Agent with Model-Based Causal Reinforcement Learning",
+      "fields": {
+        "title": {
+          "before": "MCA-Model-Based Causal RL for Efficient Dialogue Policy",
+          "after": "An Efficient Dialogue Policy Agent with Model-Based Causal Reinforcement Learning"
+        }
+      }
+    },
+    {
+      "id": "dream-to-chat-model-based-reinforcement-learning-on-dialogues-with-use-2025",
+      "source": "https://aclanthology.org/2025.findings-emnlp.256/",
+      "source_title": "Dream to Chat: Model-based Reinforcement Learning on Dialogues with User Belief Modeling",
+      "fields": {
+        "venue": {
+          "before": "EMNLP",
+          "after": "Findings EMNLP"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2508.16876",
+          "after": "https://aclanthology.org/2025.findings-emnlp.256/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2508.16876"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-emnlp.256"
+        }
+      }
+    },
+    {
+      "id": "platolm-teaching-llms-in-multi-round-dialogue-via-a-user-simulator-2024",
+      "source": "https://aclanthology.org/2024.acl-long.424/",
+      "source_title": "PlatoLM: Teaching LLMs in Multi-Round Dialogue via a User Simulator",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.acl-long.424"
+        }
+      }
+    },
+    {
+      "id": "generating-diverse-personas-for-user-simulators-to-test-interview-dial-2025",
+      "source": "https://aclanthology.org/2025.sigdial-1.54/",
+      "source_title": "Generating Diverse Personas for User Simulators to Test Interview Dialogue Systems",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.sigdial-1.54"
+        }
+      }
+    },
+    {
+      "id": "goal-alignment-in-llm-based-user-simulators-for-conversational-ai-2025",
+      "source": "https://aclanthology.org/2026.tacl-1.38/",
+      "source_title": "Goal Alignment in LLM-Based User Simulators for Conversational AI",
+      "fields": {
+        "year": {
+          "before": 2025,
+          "after": 2026
+        },
+        "venue": {
+          "before": "NeurIPS",
+          "after": "TACL"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2507.20152",
+          "after": "https://aclanthology.org/2026.tacl-1.38/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2507.20152"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.1162/tacl.a.687"
+        }
+      }
+    },
+    {
+      "id": "fantom-a-benchmark-for-stress-testing-machine-theory-of-mind-in-intera-2023",
+      "source": "https://aclanthology.org/2023.emnlp-main.890/",
+      "source_title": "FANToM: A Benchmark for Stress-testing Machine Theory of Mind in Interactions",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2023.emnlp-main.890"
+        }
+      }
+    },
+    {
+      "id": "evaluating-intention-detection-capability-of-large-language-models-in-2024",
+      "source": "https://aclanthology.org/2024.acl-long.90/",
+      "source_title": "Evaluating Intention Detection Capability of Large Language Models in Persuasive Dialogues",
+      "fields": {
+        "paper_url": {
+          "before": "https://aclanthology.org/2024.acl-long.90.pdf",
+          "after": "https://aclanthology.org/2024.acl-long.90/"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.acl-long.90"
+        }
+      }
+    },
+    {
+      "id": "evaluating-very-long-term-conversational-memory-of-llm-agents-2024",
+      "source": "https://aclanthology.org/2024.acl-long.747/",
+      "source_title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.acl-long.747"
+        }
+      }
+    },
+    {
+      "id": "mm-soc-benchmarking-multimodal-large-language-models-in-social-media-p-2024",
+      "source": "https://aclanthology.org/2024.findings-acl.370/",
+      "source_title": "MM-SOC: Benchmarking Multimodal Large Language Models in Social Media Platforms",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.findings-acl.370"
+        }
+      }
+    },
+    {
+      "id": "mmtom-qa-multimodal-theory-of-mind-question-answering-2024",
+      "source": "https://aclanthology.org/2024.acl-long.851/",
+      "source_title": "MMToM-QA: Multimodal Theory of Mind Question Answering",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.acl-long.851"
+        }
+      }
+    },
+    {
+      "id": "opentom-a-comprehensive-benchmark-for-evaluating-theory-of-mind-reason-2024",
+      "source": "https://aclanthology.org/2024.acl-long.466/",
+      "source_title": "OpenToM: A Comprehensive Benchmark for Evaluating Theory-of-Mind Reasoning Capabilities of Large Language Models",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.acl-long.466"
+        }
+      }
+    },
+    {
+      "id": "socialbench-sociality-evaluation-of-role-playing-conversational-agents-2024",
+      "source": "https://aclanthology.org/2024.findings-acl.125/",
+      "source_title": "SocialBench: Sociality Evaluation of Role-Playing Conversational Agents",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.findings-acl.125"
+        }
+      }
+    },
+    {
+      "id": "tombench-benchmarking-theory-of-mind-in-large-language-models-2024",
+      "source": "https://aclanthology.org/2024.acl-long.847/",
+      "source_title": "ToMBench: Benchmarking Theory of Mind in Large Language Models",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.acl-long.847"
+        }
+      }
+    },
+    {
+      "id": "towards-dynamic-theory-of-mind-evaluating-llm-adaptation-to-temporal-e-2025",
+      "source": "https://aclanthology.org/2025.acl-long.1171/",
+      "source_title": "Towards Dynamic Theory of Mind: Evaluating LLM Adaptation to Temporal Evolution of Human States",
+      "fields": {
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2505.17663",
+          "after": "https://aclanthology.org/2025.acl-long.1171/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2505.17663"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.1171"
+        }
+      }
+    },
+    {
+      "id": "moment-s-a-comprehensive-multimodal-benchmark-for-theory-of-mind-2025",
+      "source": "https://aclanthology.org/2025.findings-emnlp.1230/",
+      "source_title": "MoMentS: A Comprehensive Multimodal Benchmark for Theory of Mind",
+      "fields": {
+        "venue": {
+          "before": "EMNLP",
+          "after": "Findings EMNLP"
+        },
+        "paper_url": {
+          "before": "https://aclanthology.org/2025.findings-emnlp.1230.pdf",
+          "after": "https://aclanthology.org/2025.findings-emnlp.1230/"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-emnlp.1230"
+        }
+      }
+    },
+    {
+      "id": "communication-makes-perfect-persuasion-dataset-construction-via-multi-2025",
+      "source": "https://aclanthology.org/2025.naacl-long.203/",
+      "source_title": "Communication Makes Perfect: Persuasion Dataset Construction via Multi-LLM Communication",
+      "fields": {
+        "paper_url": {
+          "before": "https://aclanthology.org/2025.naacl-main.287/",
+          "after": "https://aclanthology.org/2025.naacl-long.203/"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.naacl-long.203"
+        },
+        "legacy_ids": {
+          "before": null,
+          "after": [
+            "communication-is-all-you-need-persuasion-dataset-construct-2025"
+          ]
+        }
+      }
+    },
+    {
+      "id": "in-search-of-the-lost-arch-in-dialogue-a-dependency-dialogue-acts-corp-2025",
+      "source": "https://aclanthology.org/2025.findings-acl.1032/",
+      "source_title": "In Search of the Lost Arch in Dialogue: A Dependency Dialogue Acts Corpus for Multi-Party Dialogues",
+      "fields": {
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-acl.1032"
+        }
+      }
+    },
+    {
+      "id": "whow-a-cross-domain-approach-for-analysing-conversation-moderation-2025",
+      "source": "https://aclanthology.org/2025.naacl-long.105/",
+      "source_title": "WHoW: A Cross-domain Approach for Analysing Conversation Moderation",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.naacl-long.105"
+        }
+      }
+    },
+    {
+      "id": "measuring-and-benchmarking-large-language-models-capabilit-2025",
+      "source": "https://aclanthology.org/2025.naacl-long.506/",
+      "source_title": "Measuring and Benchmarking Large Language Models’ Capabilities to Generate Persuasive Language",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.naacl-long.506"
+        }
+      }
+    },
+    {
+      "id": "the-pursuit-of-empathy-evaluating-small-language-models-fo-2025",
+      "source": "https://aclanthology.org/2025.emnlp-main.1573/",
+      "source_title": "The Pursuit of Empathy: Evaluating Small Language Models for PTSD Dialogue Support",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.emnlp-main.1573"
+        }
+      }
+    },
+    {
+      "id": "look-beyond-feeling-unveiling-latent-needs-from-implicit-e-2025",
+      "source": "https://aclanthology.org/2025.emnlp-main.1094/",
+      "source_title": "Look Beyond Feeling: Unveiling Latent Needs from Implicit Expressions for Proactive Emotional Support",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.emnlp-main.1094"
+        }
+      }
+    },
+    {
+      "id": "feel-the-difference-a-comparative-analysis-of-emotional-ar-2025",
+      "source": "https://aclanthology.org/2025.findings-emnlp.1089/",
+      "source_title": "Feel the Difference? A Comparative Analysis of Emotional Arcs in Real and LLM-Generated CBT Sessions",
+      "fields": {
+        "venue": {
+          "before": "EMNLP",
+          "after": "Findings EMNLP"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2508.20764",
+          "after": "https://aclanthology.org/2025.findings-emnlp.1089/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2508.20764"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-emnlp.1089"
+        }
+      }
+    },
+    {
+      "id": "multiple-llm-agents-debate-for-equitable-cultural-alignmen-2025",
+      "source": "https://aclanthology.org/2025.acl-long.1210/",
+      "source_title": "Multiple LLM Agents Debate for Equitable Cultural Alignment",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.1210"
+        }
+      }
+    },
+    {
+      "id": "mind-the-value-action-gap-do-llms-act-in-alignment-with-th-2025",
+      "source": "https://aclanthology.org/2025.emnlp-main.154/",
+      "source_title": "Mind the Value-Action Gap: Do LLMs Act in Alignment with Their Values?",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.emnlp-main.154"
+        }
+      }
+    },
+    {
+      "id": "the-discordance-between-embedded-ethics-and-cultural-infer-2025",
+      "source": "https://aclanthology.org/2025.emnlp-main.743/",
+      "source_title": "The discordance between embedded ethics and cultural inference in large language models",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.emnlp-main.743"
+        }
+      }
+    },
+    {
+      "id": "in-prospect-and-retrospect-reflective-memory-management-fo-2025",
+      "source": "https://aclanthology.org/2025.acl-long.413/",
+      "source_title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.413"
+        }
+      }
+    },
+    {
+      "id": "hello-again-llm-powered-personalized-agent-for-long-term-d-2025",
+      "source": "https://aclanthology.org/2025.naacl-long.272/",
+      "source_title": "Hello Again! LLM-powered Personalized Agent for Long-term Dialogue",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.naacl-long.272"
+        }
+      }
+    },
+    {
+      "id": "share-shared-memory-aware-open-domain-long-term-dialogue-d-2025",
+      "source": "https://aclanthology.org/2025.acl-long.704/",
+      "source_title": "SHARE: Shared Memory-Aware Open-Domain Long-Term Dialogue Dataset Constructed from Movie Script",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.704"
+        }
+      }
+    },
+    {
+      "id": "know-you-first-and-be-you-better-modeling-human-like-user-2025",
+      "source": "https://aclanthology.org/2025.acl-long.1025/",
+      "source_title": "Know You First and Be You Better: Modeling Human-Like User Simulators via Implicit Profiles",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.1025"
+        }
+      }
+    },
+    {
+      "id": "socialeval-evaluating-social-intelligence-of-large-languag-2025",
+      "source": "https://aclanthology.org/2025.acl-long.1496/",
+      "source_title": "SocialEval: Evaluating Social Intelligence of Large Language Models",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-long.1496"
+        }
+      }
+    },
+    {
+      "id": "humanlm-simulating-users-with-state-alignment-beats-respon-2026",
+      "source": "https://proceedings.mlr.press/v306/wu26k.html",
+      "source_title": "HumanLM: Simulating Users with State Alignment Beats Response Imitation",
+      "fields": {
+        "venue": {
+          "before": "arXiv",
+          "after": "ICML"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2603.03303",
+          "after": "https://proceedings.mlr.press/v306/wu26k.html"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2603.03303"
+        }
+      }
+    },
+    {
+      "id": "does-theory-of-mind-improvement-really-benefit-human-ai-in-2026",
+      "source": "https://aclanthology.org/2026.findings-acl.2125/",
+      "source_title": "Does Theory of Mind Improvement Really Benefit Human-AI Interactions? Empirical Findings from Interactive Evaluations",
+      "fields": {
+        "venue": {
+          "before": "arXiv",
+          "after": "Findings ACL"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2605.15205",
+          "after": "https://aclanthology.org/2026.findings-acl.2125/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2605.15205"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.findings-acl.2125"
+        }
+      }
+    },
+    {
+      "id": "opponent-modeling-in-negotiation-dialogues-by-related-data-2022",
+      "source": "https://aclanthology.org/2022.findings-naacl.50/",
+      "source_title": "Opponent Modeling in Negotiation Dialogues by Related Data Adaptation",
+      "fields": {
+        "venue": {
+          "before": "arXiv",
+          "after": "Findings NAACL"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2205.00344",
+          "after": "https://aclanthology.org/2022.findings-naacl.50/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2205.00344"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2022.findings-naacl.50"
+        }
+      }
+    },
+    {
+      "id": "improving-dialog-systems-for-negotiation-with-personality-2020",
+      "source": "https://aclanthology.org/2021.acl-long.56/",
+      "source_title": "Improving Dialog Systems for Negotiation with Personality Modeling",
+      "fields": {
+        "year": {
+          "before": 2020,
+          "after": 2021
+        },
+        "venue": {
+          "before": "arXiv",
+          "after": "ACL"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2010.09954",
+          "after": "https://aclanthology.org/2021.acl-long.56/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2010.09954"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2021.acl-long.56"
+        }
+      }
+    },
+    {
+      "id": "psyprobe-proactive-and-interpretable-dialogue-through-user-2026",
+      "source": "https://aclanthology.org/2026.findings-eacl.336/",
+      "source_title": "PsyProbe: Proactive and Interpretable Dialogue through User State Modeling for Exploratory Counseling",
+      "fields": {
+        "venue": {
+          "before": "arXiv",
+          "after": "Findings EACL"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2601.19096",
+          "after": "https://aclanthology.org/2026.findings-eacl.336/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2601.19096"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.findings-eacl.336"
+        }
+      }
+    },
+    {
+      "id": "simulated-students-in-tutoring-dialogues-substance-or-illu-2026",
+      "source": "https://aclanthology.org/2026.acl-long.1960/",
+      "source_title": "Simulated Students in Tutoring Dialogues: Substance or Illusion?",
+      "fields": {
+        "venue": {
+          "before": "arXiv",
+          "after": "ACL"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2601.04025",
+          "after": "https://aclanthology.org/2026.acl-long.1960/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2601.04025"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.acl-long.1960"
+        }
+      }
+    },
+    {
+      "id": "deep-dyna-q-integrating-planning-for-task-completion-dialo-2018",
+      "source": "https://aclanthology.org/P18-1203/",
+      "source_title": "Deep Dyna-Q: Integrating Planning for Task-Completion Dialogue Policy Learning",
+      "fields": {
+        "venue": {
+          "before": "arXiv",
+          "after": "ACL"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/1801.06176",
+          "after": "https://aclanthology.org/P18-1203/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/1801.06176"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/P18-1203"
+        }
+      }
+    },
+    {
+      "id": "training-turn-by-turn-verifiers-for-dialogue-tutoring-agen-2025",
+      "source": "https://aclanthology.org/2025.findings-acl.642/",
+      "source_title": "Training Turn-by-Turn Verifiers for Dialogue Tutoring Agents: The Curious Case of LLMs as Your Coding Tutors",
+      "fields": {
+        "venue": {
+          "before": "arXiv",
+          "after": "Findings ACL"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2502.13311",
+          "after": "https://aclanthology.org/2025.findings-acl.642/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2502.13311"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-acl.642"
+        }
+      }
+    },
+    {
+      "id": "a-survey-on-llm-based-conversational-user-simulation-2026",
+      "source": "https://aclanthology.org/2026.eacl-long.200/",
+      "source_title": "A Survey on LLM-based Conversational User Simulation",
+      "fields": {
+        "venue": {
+          "before": "arXiv",
+          "after": "EACL"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2604.24977",
+          "after": "https://aclanthology.org/2026.eacl-long.200/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2604.24977"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.eacl-long.200"
+        }
+      }
+    },
+    {
+      "id": "evaluating-large-language-models-as-generative-user-simula-2024",
+      "source": "https://aclanthology.org/2024.naacl-long.83/",
+      "source_title": "Evaluating Large Language Models as Generative User Simulators for Conversational Recommendation",
+      "fields": {
+        "venue": {
+          "before": "arXiv",
+          "after": "NAACL"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2403.09738",
+          "after": "https://aclanthology.org/2024.naacl-long.83/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2403.09738"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.naacl-long.83"
+        }
+      }
+    },
+    {
+      "id": "prompt-based-monte-carlo-tree-search-for-goal-oriented-dia-2023",
+      "source": "https://aclanthology.org/2023.emnlp-main.439/",
+      "source_title": "Prompt-Based Monte-Carlo Tree Search for Goal-oriented Dialogue Policy Planning",
+      "fields": {
+        "venue": {
+          "before": "arXiv",
+          "after": "EMNLP"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2305.13660",
+          "after": "https://aclanthology.org/2023.emnlp-main.439/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2305.13660"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2023.emnlp-main.439"
+        }
+      }
+    },
+    {
+      "id": "interpretable-difficulty-aware-knowledge-tracing-in-tutor-2026",
+      "source": "https://aclanthology.org/2026.bea-1.43/",
+      "source_title": "Interpretable Difficulty-Aware Knowledge Tracing in Tutor-Student Dialogues",
+      "fields": {
+        "venue": {
+          "before": "arXiv",
+          "after": "BEA"
+        },
+        "paper_url": {
+          "before": "https://arxiv.org/abs/2605.01097",
+          "after": "https://aclanthology.org/2026.bea-1.43/"
+        },
+        "preprint_url": {
+          "before": null,
+          "after": "https://arxiv.org/abs/2605.01097"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.bea-1.43"
+        }
+      }
+    },
+    {
+      "id": "beyond-words-integrating-theory-of-mind-into-conversationa-2025",
+      "source": "https://aclanthology.org/2025.findings-acl.287/",
+      "source_title": "Beyond Words: Integrating Theory of Mind into Conversational Agents for Human-Like Belief, Desire, and Intention Alignment",
+      "fields": {
+        "venue": {
+          "before": "Findings of ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-acl.287"
+        }
+      }
+    },
+    {
+      "id": "minddial-enhancing-conversational-agents-with-theory-of-mi-2024",
+      "source": "https://aclanthology.org/2024.sigdial-1.63/",
+      "source_title": "MindDial: Enhancing Conversational Agents with Theory-of-Mind for Common Ground Alignment and Negotiation",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2024.sigdial-1.63"
+        }
+      }
+    },
+    {
+      "id": "small-agents-big-gains-journey-aware-and-critic-guided-sim-2026",
+      "source": "https://aclanthology.org/2026.acl-industry.39/",
+      "source_title": "Small Agents, Big Gains: Journey-Aware and Critic-Guided Simulation for Long-Horizon Shopping Dialogues",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.acl-industry.39"
+        }
+      }
+    },
+    {
+      "id": "foundations-of-peers-assessing-llm-role-performance-in-edu-2025",
+      "source": "https://aclanthology.org/2025.acl-srw.66/",
+      "source_title": "Foundations of PEERS: Assessing LLM Role Performance in Educational Simulations",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.acl-srw.66"
+        }
+      }
+    },
+    {
+      "id": "stop-playing-the-guessing-game-evaluating-conversational-r-2025",
+      "source": "https://aclanthology.org/2025.findings-emnlp.1067/",
+      "source_title": "Stop Playing the Guessing Game! Evaluating Conversational Recommender Systems via Target-free User Simulation",
+      "fields": {
+        "venue": {
+          "before": "Findings of EMNLP",
+          "after": "Findings EMNLP"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-emnlp.1067"
+        }
+      }
+    },
+    {
+      "id": "emotion-trajectory-aware-retrieval-for-markov-driven-emoti-2026",
+      "source": "https://aclanthology.org/2026.findings-acl.2127/",
+      "source_title": "Emotion Trajectory-aware Retrieval for Markov-driven Emotion Anticipation in LLM-based Emotional Support Conversation",
+      "fields": {
+        "venue": {
+          "before": "Findings of ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.findings-acl.2127"
+        }
+      }
+    },
+    {
+      "id": "planning-guided-tutoring-with-assessment-driven-memory-for-2026",
+      "source": "https://aclanthology.org/2026.acl-long.325/",
+      "source_title": "Planning-Guided Tutoring with Assessment-Driven Memory for Pedagogical LLM Tutors",
+      "fields": {
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.acl-long.325"
+        }
+      }
+    },
+    {
+      "id": "ma2p-a-meta-cognitive-autonomous-intelligent-agents-framew-2026",
+      "source": "https://aclanthology.org/2026.findings-acl.1550/",
+      "source_title": "MA2P: A Meta-Cognitive Autonomous Intelligent Agents Framework for Complex Persuasion",
+      "fields": {
+        "venue": {
+          "before": "Findings of ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2026.findings-acl.1550"
+        }
+      }
+    },
+    {
+      "id": "dice-bench-evaluating-the-tool-use-capabilities-of-large-language-mode-2025",
+      "source": "https://aclanthology.org/2025.findings-acl.1375/",
+      "source_title": "DICE-BENCH- Evaluating the Tool-Use Capabilities of Large Language Models in Multi-Round, Multi-Party Dialogues",
+      "fields": {
+        "paper_url": {
+          "before": null,
+          "after": "https://aclanthology.org/2025.findings-acl.1375/"
+        },
+        "venue": {
+          "before": "ACL",
+          "after": "Findings ACL"
+        },
+        "doi": {
+          "before": null,
+          "after": "10.18653/v1/2025.findings-acl.1375"
+        }
+      }
+    }
+  ],
+  "merges": [
+    {
+      "canonical_id": "communication-makes-perfect-persuasion-dataset-construction-via-multi-2025",
+      "removed_id": "communication-is-all-you-need-persuasion-dataset-construct-2025",
+      "source": "https://aclanthology.org/2025.naacl-long.203/",
+      "previous_record": {
+        "title": "Communication Makes Perfect: Persuasion Dataset Construction via Multi-LLM Communication",
+        "year": 2025,
+        "venue": "NAACL",
+        "paper_url": "https://aclanthology.org/2025.naacl-long.203/",
+        "code_url": "https://github.com/HF-heaven/LLM-based_persuasion_simulator",
+        "summary_path": null,
+        "primary_section": "influence-negotiation",
+        "review_status": "auto_extracted",
+        "abstract_fetch_attempted_at": "2026-10-04",
+        "abstract": "Large Language Models (LLMs) have shown proficiency in generating persuasive dialogue, yet concerns about the fluency and sophistication of their outputs persist. This paper presents a multi-LLM communication framework designed to enhance the generation of persuasive data automatically. This framework facilitates the efficient production of high-quality, diverse linguistic content with minimal human oversight. Through extensive evaluations, we demonstrate that the generated data excels in naturalness, linguistic diversity, and the strategic use of persuasion, even in complex scenarios involving social taboos. The framework also proves adept at generalizing across novel contexts. Our results highlight the framework’s potential to significantly advance research in both computational and social science domains concerning persuasive communication.",
+        "abstract_source": "https://aclanthology.org/2025.naacl-long.203/",
+        "abstract_retrieved_at": "2026-10-04",
+        "type": "Method",
+        "goal": "Influence",
+        "horizon": "Unspecified",
+        "capabilities": [
+          "Social Context"
+        ],
+        "contexts": [
+          "Norms & Morality"
+        ],
+        "approaches": [
+          "User Simulation"
+        ],
+        "annotated_by": "llm-abstract-extractor-v2",
+        "llm_tagging": {
+          "model": "deepseek-v4-pro",
+          "source_type": "abstract",
+          "source_url": "https://aclanthology.org/2025.naacl-long.203/",
+          "tagged_at": "2026-10-05"
+        },
+        "field_evidence": [
+          {
+            "field": "primary_section",
+            "rationale": "Preserved legacy browse section during LLM reclassification.",
+            "source": "legacy README"
+          },
+          {
+            "field": "type",
+            "source": "abstract",
+            "rationale": "Source quote: 'multi-LLM communication framework'.",
+            "quote_offset": [
+              185,
+              218
+            ]
+          },
+          {
+            "field": "goal",
+            "source": "abstract",
+            "rationale": "Source quote: 'persuasive dialogue'.",
+            "quote_offset": [
+              66,
+              85
+            ]
+          },
+          {
+            "field": "horizon",
+            "source": "abstract",
+            "rationale": "No explicit interaction-duration evidence in source; conservative default."
+          }
+        ],
+        "evidence": [
+          {
+            "tag": "Social Context",
+            "source": "abstract",
+            "rationale": "Source quote: 'complex scenarios involving social taboos'.",
+            "quote_offset": [
+              574,
+              615
+            ]
+          },
+          {
+            "tag": "Norms & Morality",
+            "source": "abstract",
+            "rationale": "Source quote: 'social taboos'.",
+            "quote_offset": [
+              602,
+              615
+            ]
+          },
+          {
+            "tag": "User Simulation",
+            "source": "abstract",
+            "rationale": "Source quote: 'multi-LLM communication'.",
+            "quote_offset": [
+              185,
+              208
+            ]
+          }
+        ],
+        "doi": "10.18653/v1/2025.naacl-long.203"
+      }
+    }
+  ],
+  "pending": []
+}
