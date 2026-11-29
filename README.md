@@ -6,7 +6,7 @@
 
 [![Awesome](https://img.shields.io/badge/Awesome-0066CC?style=for-the-badge&logo=awesome-lists&logoColor=white)](https://github.com/sindresorhus/awesome)
 [![License](https://img.shields.io/badge/License-Apache%202.0-red?style=for-the-badge&logo=apache&logoColor=white)](http://www.apache.org/licenses/LICENSE-2.0)
-[![Papers](https://img.shields.io/badge/Papers-278-2ea44f?style=for-the-badge)](#papers)
+[![Papers](https://img.shields.io/badge/Papers-355-2ea44f?style=for-the-badge)](#papers)
 [![Summaries](https://img.shields.io/badge/Summaries-121-007ec6?style=for-the-badge)](README.md)
 [![Views](https://komarev.com/ghpvc/?username=lucianma05-create&repo=Awesome-Social-AI&label=Views&color=orange&style=for-the-badge)](https://github.com/lucianma05-create/Awesome-Social-AI)
 </div>
@@ -40,7 +40,7 @@ Expand a scene to view papers, publication details and keywords.
 
 <!-- SCENES:START -->
 <details>
-<summary><a id="pd"></a><b>Persuasion & Negotiation</b> · 46 papers</summary>
+<summary><a id="pd"></a><b>Persuasion & Negotiation</b> · 59 papers</summary>
 
 - [A Systematic Framework for Designing and Evaluating Persuasive Systems](https://doi.org/10.1007/978-3-540-68504-3_15)
   - Publisher: `PERSUASIVE 2008`
@@ -51,8 +51,9 @@ Expand a scene to view papers, publication details and keywords.
 - [Reinforcement Learning of Cooperative Persuasive Dialogue Policies using Framing](https://aclanthology.org/C14-1161/)
   - Publisher: `COLING 2014`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context`
-  - Approaches: `RL` · `User Simulation` · `Reward Modeling`
+  - Keywords: `Affect`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `RL` · `User Simulation`
 - [Persuasive Argumentation and Emotions- An Empirical Evaluation with Users](https://doi.org/10.1007/978-3-319-58071-5_50)
   - Publisher: `HCI 2017`
   - Type: [Method](INDEX.md#type-method)
@@ -60,153 +61,206 @@ Expand a scene to view papers, publication details and keywords.
 - [Improving Dialog Systems for Negotiation with Personality Modeling](https://aclanthology.org/2021.acl-long.56/)
   - Publisher: `ACL 2021`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Personalization`
+  - Keywords: `User/Partner Modeling`
   - Implemented: `State-conditioned Decision`
-  - Approaches: `User Simulation`
+  - Evaluated: `Interaction Outcomes`
   - Preprint: [arXiv](https://arxiv.org/abs/2010.09954)
 - [Opponent Modeling in Negotiation Dialogues by Related Data Adaptation](https://aclanthology.org/2022.findings-naacl.50/)
   - Publisher: `Findings NAACL 2022`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Multi-party`
-  - Approaches: `Supervised Learning`
+  - Keywords: `User/Partner Modeling` · `Preference`
+  - Evaluated: `State Understanding`
   - Preprint: [arXiv](https://arxiv.org/abs/2205.00344)
 - [Improving Language Model Negotiation with Self-Play and In-Context Learning from AI Feedback](https://arxiv.org/abs/2305.10142)
   - Publisher: `arXiv 2023`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Relationship & Role`
+  - Implemented: `Adaptation`
   - Approaches: `Self-play`
   - Horizon: `Multi-turn`
 - [Prompt-Based Monte-Carlo Tree Search for Goal-oriented Dialogue Policy Planning](https://aclanthology.org/2023.emnlp-main.439/)
   - Publisher: `EMNLP 2023`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `Planning` · `User Simulation`
   - Preprint: [arXiv](https://arxiv.org/abs/2305.13660)
 - [Strategic argumentation dialogues for persuasion- Framework and experiments based on modelling the beliefs and concerns of the persuadee](https://doi.org/10.3233/AAC-210005)
   - Publisher: `ArgComp 2023`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Interaction Management` · `Personalization`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention`
   - Implemented: `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `Planning`
-  - Horizon: `Multi-turn`
-- [Adversarial Socialbots Modeling Based on Structural Information Principles](https://ojs.aaai.org/index.php/AAAI/article/view/27793)
-  - Publisher: `AAAI 2024`
+- [Beyond Persuasion: Towards Conversational Recommender System with Credible Explanations](https://aclanthology.org/2024.findings-emnlp.247/)
+  - Publisher: `Findings EMNLP 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Multi-party`
-  - Approaches: `Planning`
-  - Code: [GitHub / Project](https://github.com/SELGroup/SIASM)
+  - Keywords: `Trust`
+  - Code: [GitHub / Project](https://github.com/mumen798/PC-CRS)
 - [Cooperation, Competition, and Maliciousness: LLM-Stakeholders Interactive Negotiation](https://papers.nips.cc/paper_files/paper/2024/hash/984dd3db213db2d1454a163b65b84d08-Abstract-Datasets_and_Benchmarks_Track.html)
   - Publisher: `NeurIPS 2024`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Interaction Management` · `Social Perception` · `Multi-party` · `Relationship & Role`
+  - Keywords: `Multi-party` · `Relationship & Role`
+  - Evaluated: `Interaction Outcomes`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/S-Abdelnabi/LLM-Deliberation)
 - [Debating with More Persuasive LLMs Leads to More Truthful Answers](https://proceedings.mlr.press/v235/khan24a.html)
   - Publisher: `ICML 2024`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling`
-  - Approaches: `Self-play`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/ucl-dark/llm_debate)
+- [Empowering Calibrated (Dis-)Trust in Conversational Agents: A User Study on the Persuasive Power of Limitation Disclaimers vs. Authoritative Style](https://doi.org/10.1145/3613904.3642122)
+  - Publisher: `CHI 2024`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust`
+  - Evaluated: `Interaction Outcomes`
 - [Evaluating Intention Detection Capability of Large Language Models in Persuasive Dialogues](https://aclanthology.org/2024.acl-long.90/)
   - Publisher: `ACL 2024`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling`
+  - Keywords: `Intention`
+  - Evaluated: `State Understanding`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/Syuko4omi/LLM_intention_detection_public)
 - [How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs](https://aclanthology.org/2024.acl-long.773/)
   - Publisher: `ACL 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Norms & Morality`
-  - Approaches: `User Simulation`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/CHATS-lab/persuasive_jailbreaker)
 - [Measuring Bargaining Abilities of LLMs: A Benchmark and A Buyer-Enhancement Method](https://aclanthology.org/2024.findings-acl.213/)
   - Publisher: `Findings ACL 2024`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Relationship & Role`
-  - Approaches: `Planning`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `Relationship & Role`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/TianXiaSJTU/AmazonPriceHistory)
 - [MindDial: Enhancing Conversational Agents with Theory-of-Mind for Common Ground Alignment and Negotiation](https://aclanthology.org/2024.sigdial-1.63/)
   - Publisher: `SIGDIAL 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Multi-party` · `Common Ground` · `Belief`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Common Ground`
   - Implemented: `State Tracking` · `State-conditioned Decision`
-  - Approaches: `Supervised Learning`
+  - Evaluated: `Interaction Outcomes`
 - [NegotiationToM: A Benchmark for Stress-testing Machine Theory of Mind on Negotiation Surrounding](https://aclanthology.org/2024.findings-emnlp.244/)
   - Publisher: `Findings EMNLP 2024`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling` · `Relationship & Role`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/HKUST-KnowComp/NegotiationToM)
+- [Plug-and-Play Policy Planner for LLM-Powered Dialogue Agents](https://arxiv.org/pdf/2311.00262.pdf)
+  - Publisher: `ICLR 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Planning` · `Supervised Learning` · `RL` · `Self-play`
+  - Code: [GitHub / Project](https://github.com/dengyang17/PPDPP)
 - [Strength Lies in Differences! Improving Strategy Planning for Non-collaborative Dialogues via Diversified User Simulation](https://arxiv.org/pdf/2403.06769v3.pdf)
   - Publisher: `arXiv 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Personalization`
-  - Approaches: `User Simulation` · `Self-play`
+  - Keywords: `User/Partner Modeling` · `Personalization`
+  - Implemented: `State-conditioned Decision`
+  - Approaches: `Planning`
+- [ASTRA: A Negotiation Agent with Adaptive and Strategic Reasoning via Tool-integrated Action for Dynamic Offer Optimization](https://aclanthology.org/2025.emnlp-main.821/)
+  - Publisher: `EMNLP 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Preference` · `Interaction Management`
+  - Implemented: `State Prediction` · `State-conditioned Decision` · `Adaptation`
+  - Evaluated: `Adaptation` · `Interaction Outcomes`
+  - Approaches: `Planning`
+  - Horizon: `Multi-turn`
 - [ASTRO: Automatic Strategy Optimization For Non-Cooperative Dialogues](https://aclanthology.org/2025.findings-acl.22/)
   - Publisher: `Findings ACL 2025`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Interaction Management`
-  - Approaches: `Planning` · `RL` · `Self-play`
+  - Approaches: `RL` · `Self-play`
   - Code: [GitHub / Project](https://github.com/SCUNLP/ASTRO)
 - [Battling against Tough Resister- Strategy Planning with Adversarial Game for Non-collaborative Dialogues](https://aclanthology.org/2025.acl-long.184/)
   - Publisher: `ACL 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Interaction Management` · `Multi-party`
+  - Keywords: `Interaction Management`
   - Approaches: `RL` · `Self-play` · `Planning`
   - Horizon: `Multi-turn`
 - [Communication Makes Perfect: Persuasion Dataset Construction via Multi-LLM Communication](https://aclanthology.org/2025.naacl-long.203/)
   - Publisher: `NAACL 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Multi-party` · `Norms & Morality`
-  - Approaches: `User Simulation`
+  - Keywords: `Multi-party`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/HF-heaven/LLM-based_persuasion_simulator)
+- [Disagreements in Reasoning: How a Model's Thinking Process Dictates Persuasion in Multi-Agent Systems](https://arxiv.org/abs/2509.21054)
+  - Publisher: `arXiv 2025`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Multi-party`
+  - Evaluated: `Interaction Outcomes`
 - [Durably reducing conspiracy beliefs through dialogues with AI](https://www.science.org/doi/10.1126/science.adq1814)
   - Publisher: `Science 2025`
   - Type: [Empirical Study](INDEX.md#type-empirical-study)
-  - Keywords: `Interaction Management`
-  - Horizon: `Multi-turn`
+  - Keywords: `Belief` · `Personalization`
+  - Evaluated: `Interaction Outcomes`
 - [Enhancing LLM-Based Persuasion Simulations with Cultural and Speaker-Specific Information](https://aclanthology.org/2025.findings-emnlp.808/)
   - Publisher: `Findings EMNLP 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Culture` · `Relationship & Role`
-  - Approaches: `Planning`
+  - Keywords: `Culture` · `Relationship & Role`
   - Code: [GitHub / Project](https://github.com/HF-heaven/Cross-Cultural-Persuasion-Simulations)
 - [Enhancing Persuasive Dialogue Agents by Synthesizing Cross-Disciplinary Communication Strategies](https://aclanthology.org/2025.emnlp-industry.158/)
   - Publisher: `EMNLP Industry 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context`
-  - Approaches: `Planning`
+  - Keywords: `Interaction Management`
+- [Enhancing User Engagement in Socially-Driven Dialogue through Interactive LLM Alignments](https://arxiv.org/abs/2506.21497v1)
+  - Publisher: `arXiv 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `User Simulation` · `Planning` · `Preference Optimization`
+- [EPO: Explicit Policy Optimization for Strategic Reasoning in LLMs via Reinforcement Learning](https://aclanthology.org/2025.acl-long.747/)
+  - Publisher: `ACL 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Interaction Management`
+  - Approaches: `RL` · `Self-play`
+  - Horizon: `Multi-turn`
 - [Human Choice Prediction in Language-based Persuasion Games- Simulation-based Off-Policy Evaluation](https://doi.org/10.1162/TACL.a.16)
   - Publisher: `TACL 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Behavior Prediction`
   - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/eilamshapira/HumanChoicePrediction)
 - [LLM Can be a Dangerous Persuader- Empirical Study of Persuasion Safety in Large Language Models](https://arxiv.org/abs/2504.10430)
   - Publisher: `arXiv 2025`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling` · `Norms & Morality`
+  - Keywords: `Norms & Morality`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `User Simulation`
   - Code: [GitHub / Project](https://github.com/PLUM-Lab/PersuSafety)
+- [MADS: Multi-Agent Dialogue Simulation for Diverse Persuasion Data Generation](https://aclanthology.org/2025.emnlp-industry.26/)
+  - Publisher: `EMNLP Industry 2025`
+  - Type: [System](INDEX.md#type-system)
+  - Keywords: `User/Partner Modeling` · `Personalization`
+  - Implemented: `Adaptation`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
+  - Approaches: `Self-play` · `User Simulation`
+  - Horizon: `Multi-turn`
 - [Measuring and Benchmarking Large Language Models' Capabilities to Generate Persuasive Language](https://aclanthology.org/2025.naacl-long.506/)
   - Publisher: `NAACL 2025`
-  - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Affect`
-  - Approaches: `Supervised Learning`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Relationship & Role`
+  - Evaluated: `Interaction Outcomes`
 - [MINDGAMES: Do Large Language Models Have a Planning Theory of Mind?](https://arxiv.org/pdf/2507.16196v1.pdf)
   - Publisher: `arXiv 2025`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `User/Partner Modeling` · `Belief`
+  - Evaluated: `State-conditioned Decision`
   - Code: [GitHub / Project](https://github.com/jlcmoore/mindgames)
 - [Persuade Me if You Can- A Framework for Evaluating Persuasion Effectiveness and Susceptibility Among Large Language Models](https://arxiv.org/abs/2503.01829)
   - Publisher: `NeurIPS 2025`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Interaction Management` · `Relationship & Role` · `Norms & Morality`
+  - Keywords: `Multi-party`
+  - Evaluated: `Interaction Outcomes`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://beyzabozdag.github.io/PMIYC/)
+- [Persuasion Should be Double-Blind: A Multi-Domain Dialogue Dataset With Faithfulness Based on Causal Theory of Mind](https://arxiv.org/abs/2502.21297)
+  - Publisher: `arXiv 2025`
+  - Type: [Dataset](INDEX.md#type-dataset)
+  - Keywords: `User/Partner Modeling` · `Multi-party`
+  - Evaluated: `Interaction Outcomes`
+  - Horizon: `Multi-turn`
 - [Persuasion-Dynamics in LLMs: Investigating Robustness and Adaptability in Knowledge and Safety with DuET-PD](https://aclanthology.org/2025.emnlp-main.81/)
   - Publisher: `EMNLP 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Norms & Morality`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `Preference Optimization`
   - Horizon: `Multi-turn`
 - [Persuasive Conversational Agents for Environmental Sustainability: A Survey](https://doi.org/10.1145/3774751)
@@ -216,23 +270,24 @@ Expand a scene to view papers, publication details and keywords.
   - Publisher: `EMNLP 2025`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Interaction Management`
-  - Approaches: `Self-play` · `Retrieval`
+  - Approaches: `Planning` · `Self-play`
   - Code: [GitHub / Project](https://huggingface.co/spaces/kimnamssya/Principles)
 - [Profiling LLM’s Copyright Infringement Risks under Adversarial Persuasive Prompting](https://aclanthology.org/2025.findings-emnlp.855/)
   - Publisher: `Findings EMNLP 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Approaches: `Planning`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Norms & Morality`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/Rongite/Persuasion)
 - [Simulation-free hierarchical latent policy planning for proactive dialogues](https://arxiv.org/abs/2412.14584)
   - Publisher: `AAAI 2025`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Interaction Management`
-  - Approaches: `RL`
+  - Approaches: `Planning` · `RL`
 - [Teaching models to balance resisting and accepting persuasion](https://aclanthology.org/2025.naacl-long.412/)
   - Publisher: `NAACL 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Multi-party`
-  - Approaches: `Preference Optimization` · `User Simulation`
+  - Keywords: `Multi-party`
+  - Approaches: `Preference Optimization`
   - Code: [GitHub / Project](https://github.com/esteng/persuasion_balanced_training)
 - [The Levers of Political Persuasion](https://www.science.org/doi/10.1126/science.aea3884)
   - Publisher: `Science 2025`
@@ -240,27 +295,49 @@ Expand a scene to view papers, publication details and keywords.
   - Keywords: `Social Perception` · `Personalization`
   - Approaches: `Supervised Learning`
   - Code: [GitHub / Project](https://github.com/kobihackenburg/scaling-conversational-AI)
+- [ToM-agent: Large Language Models as Theory of Mind Aware Generative Agents with Counterfactual Reflection](https://arxiv.org/abs/2501.15355)
+  - Publisher: `arXiv 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention`
+  - Implemented: `State Tracking`
+  - Evaluated: `State Understanding`
 - [ToMAP: Training Opponent-Aware LLM Persuaders with Theory of Mind](https://arxiv.org/abs/2505.22961)
   - Publisher: `arXiv 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Relationship & Role`
-  - Approaches: `RL` · `Supervised Learning`
+  - Keywords: `User/Partner Modeling` · `Belief`
+  - Implemented: `State-conditioned Decision`
+  - Approaches: `RL`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/ulab-uiuc/ToMAP)
 - [Towards Personalized Conversational Sales Agents](https://arxiv.org/abs/2504.08754)
   - Publisher: `EMNLP 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `User/Partner Modeling` · `Personalization`
+  - Keywords: `User/Partner Modeling` · `Personalization` · `Preference`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `User Simulation`
+- [Verbalized Bayesian Persuasion](https://arxiv.org/abs/2502.01587)
+  - Publisher: `arXiv 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Evaluated: `Interaction Outcomes`
 - [A Comprehensive Survey of Computational Persuasion](https://dl.acm.org/doi/10.1145/3800687)
   - Publisher: `CSUR 2026`
   - Type: [Survey](INDEX.md#type-survey)
   - Code: [GitHub / Project](https://github.com/beyzabozdag/PersuasionSurvey)
+- [DialogXpert: Driving Intelligent and Emotion-Aware Conversations Through Online Value-Based Reinforcement Learning with LLM Priors](https://ojs.aaai.org/index.php/AAAI/article/view/40244)
+  - Publisher: `AAAI 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Affect`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `RL`
 - [MA2P: A Meta-Cognitive Autonomous Intelligent Agents Framework for Complex Persuasion](https://aclanthology.org/2026.findings-acl.1550/)
   - Publisher: `Findings ACL 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Interaction Management`
-  - Approaches: `Planning`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention` · `Multi-party`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Planning` · `Retrieval`
 - [METRO: Towards Strategy Induction from Expert Dialogue Transcripts for Non-collaborative Dialogues](https://arxiv.org/pdf/2604.11427v3.pdf)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
@@ -270,85 +347,106 @@ Expand a scene to view papers, publication details and keywords.
 - [Personality-Aware Reinforcement Learning for Persuasive Dialogue with LLM-Driven Simulation](https://arxiv.org/abs/2601.06877)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Personalization`
+  - Keywords: `User/Partner Modeling` · `Personalization`
   - Implemented: `State Tracking` · `State-conditioned Decision`
-  - Approaches: `RL` · `User Simulation` · `Retrieval`
-  - Horizon: `Multi-turn`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `RL` · `User Simulation`
+- [Preference Estimation via Opponent Modeling in Multi-Agent Negotiation](https://arxiv.org/abs/2604.15687)
+  - Publisher: `arXiv 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Preference` · `User/Partner Modeling` · `Belief`
+  - Implemented: `State Tracking`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
+  - Approaches: `Retrieval`
 - [RebuttalAgent: Strategic Persuasion in Academic Rebuttal via Theory of Mind](https://arxiv.org/abs/2601.15715)
   - Publisher: `ICLR 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Relationship & Role`
+  - Keywords: `User/Partner Modeling`
   - Implemented: `State-conditioned Decision`
   - Approaches: `Supervised Learning` · `RL` · `Reward Modeling`
   - Code: [GitHub / Project](https://github.com/Zhitao-He/RebuttalAgent)
-- [Simulated Customers Never Walk Away: Decision Fidelity of LLM User Simulators Measured Against Real Purchase Outcomes](https://arxiv.org/abs/2606.20708)
-  - Publisher: `arXiv 2026`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling` · `Personalization`
-  - Approaches: `User Simulation`
 - [Strategic Planning and Rationalizing on Trees Make LLMs Better Debaters](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ee3ce0121939f42098cdefd3ea025bf1-Abstract-Conference.html)
   - Publisher: `ICLR 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Social Perception` · `Multi-party`
-  - Approaches: `Planning` · `User Simulation`
+  - Keywords: `Interaction Management`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Planning`
   - Code: [GitHub / Project](https://github.com/LeiLiLab/TreeDebater)
 - [Towards Strategic Persuasion with Language Models](https://arxiv.org/abs/2509.22989v2)
   - Publisher: `ICLR 2026`
   - Type: [Method](INDEX.md#type-method)
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `RL`
+- [Unlocking Proactivity in Task-Oriented Dialogue](https://arxiv.org/abs/2605.22240)
+  - Publisher: `arXiv 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Preference`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `State Tracking`
+  - Approaches: `User Simulation` · `RL`
+  - Horizon: `Multi-turn`
+- [UserLM-R1: Modeling Human Reasoning in User Language Models with Multi-Reward Reinforcement Learning](https://arxiv.org/abs/2601.09215)
+  - Publisher: `arXiv 2026`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Keywords: `User/Partner Modeling` · `Intention` · `Relationship & Role`
+  - Implemented: `State-conditioned Decision`
+  - Approaches: `Supervised Learning` · `RL` · `User Simulation`
 
 </details>
 
 <details>
-<summary><a id="ed"></a><b>Support & Counseling</b> · 34 papers</summary>
+<summary><a id="ed"></a><b>Support & Counseling</b> · 45 papers</summary>
 
 - [Towards Emotional Support Dialog Systems](https://aclanthology.org/2021.acl-long.269/)
   - Publisher: `ACL 2021`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Affect` · `Relationship & Role`
+  - Keywords: `Affect` · `Interaction Management`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/thu-coai/Emotional-Support-Conversation)
 - [Improving Multi-turn Emotional Support Dialogue Generation with Lookahead Strategy Planning](https://arxiv.org/abs/2210.04242)
   - Publisher: `arXiv 2022`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `User/Partner Modeling`
-  - Implemented: `State Tracking`
+  - Type: [System](INDEX.md#type-system)
+  - Keywords: `User/Partner Modeling` · `Affect`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `Planning`
   - Horizon: `Multi-turn`
 - [MISC: A Mixed Strategy-Aware Model integrating COMET for Emotional Support Conversation](https://arxiv.org/abs/2203.13560)
   - Publisher: `arXiv 2022`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling`
+  - Keywords: `User/Partner Modeling` · `Affect`
   - Implemented: `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
+- [Ask an Expert: Leveraging Language Models to Improve Strategic Reasoning in Goal-Oriented Dialogue Models](https://aclanthology.org/2023.findings-acl.417/)
+  - Publisher: `Findings ACL 2023`
+  - Type: [Method](INDEX.md#type-method)
+  - Horizon: `Multi-turn`
 - [CharacterChat- Learning towards Conversational AI with Personalized Social Support](https://arxiv.org/abs/2308.10278)
   - Publisher: `arXiv 2023`
   - Type: [System](INDEX.md#type-system)
-  - Keywords: `Personalization` · `Relationship & Role`
-  - Approaches: `User Simulation` · `Retrieval`
+  - Keywords: `User/Partner Modeling` · `Personalization` · `Relationship & Role` · `Social Memory`
+  - Implemented: `State-conditioned Decision`
   - Code: [GitHub / Project](https://github.com/morecry/CharacterChat)
 - [Facilitating Multi-turn Emotional Support Conversation with Positive Emotion Elicitation: A Reinforcement Learning Approach](https://arxiv.org/abs/2307.07994)
   - Publisher: `arXiv 2023`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `Interaction Management`
-  - Approaches: `RL` · `Reward Modeling`
+  - Keywords: `Affect`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `RL`
   - Horizon: `Multi-turn`
-- [Knowledge-Bridged Causal Interaction Network for Causal Emotion Entailment](https://ojs.aaai.org/index.php/AAAI/article/view/26641)
-  - Publisher: `AAAI 2023`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `Social Context` · `Relationship & Role`
-  - Approaches: `Retrieval`
-  - Code: [GitHub / Project](https://github.com/circle-hit/KBCIN)
 - [MemoryBank- Enhancing Large Language Models with Long-Term Memory](https://arxiv.org/abs/2305.10250)
   - Publisher: `arXiv 2023`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `Personalization` · `Social Memory`
+  - Keywords: `User/Partner Modeling` · `Personalization` · `Social Memory`
   - Implemented: `Adaptation`
+  - Evaluated: `Memory`
   - Approaches: `Retrieval`
   - Horizon: `Longitudinal`
   - Code: [GitHub / Project](https://github.com/zhongwanjun/memorybank-siliconfriend)
 - [SoulChat- Improving LLMs’ Empathy, Listening, and Comfort Abilities through Fine-tuning with Multi-turn Empathy Conversations](https://aclanthology.org/2023.findings-emnlp.83/)
   - Publisher: `Findings EMNLP 2023`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Affect` · `Relationship & Role`
+  - Keywords: `Affect`
   - Approaches: `Supervised Learning`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/scutcyr/SoulChat)
@@ -356,71 +454,98 @@ Expand a scene to view papers, publication details and keywords.
   - Publisher: `Findings ACL 2023`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Affect` · `Interaction Management`
-  - Approaches: `Planning`
+  - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/circle-hit/TransESC)
 - [Can Large Language Models be Good Emotional Supporter? Mitigating Preference Bias on Emotional Support Conversation](https://aclanthology.org/2024.acl-long.813/)
   - Publisher: `ACL 2024`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Affect`
+  - Keywords: `Affect` · `Interaction Management`
   - Code: [GitHub / Project](https://github.com/1eastar/EmotionalSupport)
-- [EmoLLMs: A Series of Emotional Large Language Models and Annotation Tools for Comprehensive Affective Analysis](https://arxiv.org/abs/2401.08508)
-  - Publisher: `KDD 2024`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect`
-  - Approaches: `Supervised Learning`
-  - Code: [GitHub / Project](https://github.com/lzw108/EmoLLMs)
 - [ESCoT: Towards Interpretable Emotional Support Dialogue Systems](https://aclanthology.org/2024.acl-long.723/)
   - Publisher: `ACL 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `User/Partner Modeling`
-  - Approaches: `Supervised Learning`
+  - Keywords: `Affect` · `Interaction Management`
+  - Implemented: `State-conditioned Decision`
   - Code: [GitHub / Project](https://github.com/TeigenZhang/ESCoT)
+- [Plug-and-Play Policy Planner for LLM-Powered Dialogue Agents](https://arxiv.org/pdf/2311.00262.pdf)
+  - Publisher: `ICLR 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Planning` · `Supervised Learning` · `RL` · `Self-play`
+  - Code: [GitHub / Project](https://github.com/dengyang17/PPDPP)
+- [ASTRA: A Negotiation Agent with Adaptive and Strategic Reasoning via Tool-integrated Action for Dynamic Offer Optimization](https://aclanthology.org/2025.emnlp-main.821/)
+  - Publisher: `EMNLP 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Preference` · `Interaction Management`
+  - Implemented: `State Prediction` · `State-conditioned Decision` · `Adaptation`
+  - Evaluated: `Adaptation` · `Interaction Outcomes`
+  - Approaches: `Planning`
+  - Horizon: `Multi-turn`
+- [Can “AI” Repair Trust? Comparing Human-Like and System-Like Repair Strategies](https://aisel.aisnet.org/icis2025/user_behav/user_behav/4)
+  - Publisher: `ICIS 2025`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust`
+  - Evaluated: `Interaction Outcomes`
+  - Horizon: `Single-turn`
 - [Chain of Strategy Optimization Makes Large Language Models Better Emotional Supporter](https://arxiv.org/abs/2503.05362)
   - Publisher: `EMNLP 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `User/Partner Modeling`
-  - Approaches: `Preference Optimization` · `Planning` · `Supervised Learning`
+  - Keywords: `Affect` · `Interaction Management`
+  - Approaches: `Planning` · `Preference Optimization`
+  - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/XingYuSSS/CSO)
 - [Consistent Client Simulation for Motivational Interviewing-based Counseling](https://arxiv.org/abs/2502.02802)
   - Publisher: `arXiv 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Relationship & Role`
-  - Implemented: `State Tracking`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Keywords: `User/Partner Modeling` · `Belief` · `Preference` · `Intention`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `Response Simulation`
   - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
 - [Customizing Emotional Support: How Do Individuals Construct and Interact With LLM-Powered Chatbots](https://doi.org/10.1145/3706598.3713453)
   - Publisher: `CHI 2025`
-  - Type: [System](INDEX.md#type-system)
-  - Keywords: `Personalization`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Affect` · `Personalization` · `Relationship & Role`
   - Horizon: `Longitudinal`
 - [Dream to Chat: Model-based Reinforcement Learning on Dialogues with User Belief Modeling](https://aclanthology.org/2025.findings-emnlp.256/)
   - Publisher: `Findings EMNLP 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Affect`
-  - Implemented: `State-conditioned Decision`
-  - Approaches: `RL` · `User Simulation`
+  - Keywords: `User/Partner Modeling` · `Affect` · `Intention`
+  - Implemented: `State Prediction` · `State-conditioned Decision`
+  - Evaluated: `State Understanding`
+  - Approaches: `RL`
   - Preprint: [arXiv](https://arxiv.org/abs/2508.16876)
 - [EmoDynamiX: Emotional Support Dialogue Strategy Prediction by Modelling MiXed Emotions and Discourse Dynamics](https://aclanthology.org/2025.naacl-long.81/)
   - Publisher: `NAACL 2025`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Affect` · `Interaction Management`
   - Implemented: `State-conditioned Decision`
-  - Approaches: `Supervised Learning`
   - Code: [GitHub / Project](https://github.com/cw-wan/EmoDynamiX-v2)
 - [Enhancing User Engagement in Socially-Driven Dialogue through Interactive LLM Alignments](https://arxiv.org/abs/2506.21497v1)
   - Publisher: `arXiv 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Relationship & Role`
-  - Approaches: `Planning` · `Preference Optimization`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `User Simulation` · `Planning` · `Preference Optimization`
 - [Feel the Difference? A Comparative Analysis of Emotional Arcs in Real and LLM-Generated CBT Sessions](https://aclanthology.org/2025.findings-emnlp.1089/)
   - Publisher: `Findings EMNLP 2025`
   - Type: [Evaluation](INDEX.md#type-evaluation)
   - Keywords: `Affect` · `Relationship & Role`
+  - Evaluated: `Response Simulation`
   - Preprint: [arXiv](https://arxiv.org/abs/2508.20764)
 - [Look Beyond Feeling: Unveiling Latent Needs from Implicit Expressions for Proactive Emotional Support](https://aclanthology.org/2025.emnlp-main.1094/)
   - Publisher: `EMNLP 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `User/Partner Modeling`
+  - Keywords: `User/Partner Modeling` · `Affect`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `Supervised Learning`
+- [MAPO: Mixed Advantage Policy Optimization for Long-Horizon Multi-Turn Dialogue](https://arxiv.org/pdf/2603.06194)
+  - Publisher: `arXiv 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Affect`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `RL`
+  - Horizon: `Multi-turn`
 - [Preference Tree with Look-Ahead: Training Goal-Oriented Dialogue with Virtual Patient](https://openreview.net/forum?id=fTVhWlzCuk)
   - Publisher: `ICLR 2025`
   - Type: [Method](INDEX.md#type-method)
@@ -431,224 +556,335 @@ Expand a scene to view papers, publication details and keywords.
   - Publisher: `EMNLP 2025`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Interaction Management`
-  - Approaches: `Self-play` · `Retrieval`
+  - Approaches: `Planning` · `Self-play`
   - Code: [GitHub / Project](https://huggingface.co/spaces/kimnamssya/Principles)
 - [PsyDial- A Large-scale Long-term Conversational Dataset for Mental Health Support](https://aclanthology.org/2025.acl-long.1049/)
   - Publisher: `ACL 2025`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Affect` · `Relationship & Role`
-  - Approaches: `Retrieval`
-  - Horizon: `Longitudinal`
+  - Keywords: `Affect`
+  - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/qiuhuachuan/PsyDial)
 - [PsyDT- Using LLMs to Construct the Digital Twin of Psychological Counselor with Personalized Counseling Style for Psychological Counseling](https://arxiv.org/pdf/2412.13660)
   - Publisher: `ACL 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Personalization`
+  - Keywords: `User/Partner Modeling` · `Personalization` · `Relationship & Role`
+  - Approaches: `Supervised Learning`
+  - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/scutcyr/SoulChat2.0)
-- [Reinforcement Learning with Verifiable Emotion Rewards for Empathetic Agents](https://arxiv.org/abs/2507.03112v1)
-  - Publisher: `arXiv 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `User/Partner Modeling`
-  - Approaches: `RL` · `Reward Modeling` · `User Simulation`
-  - Code: [GitHub / Project](https://github.com/Tencent/DigitalHuman/tree/main/RLVER)
+- [Safety and User Experience of a Generative Artificial Intelligence Digital Mental Health Intervention: Exploratory Randomized Controlled Trial](https://doi.org/10.2196/67365)
+  - Publisher: `JMIR 2025`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Trust` · `User/Partner Modeling`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
+  - Horizon: `Multi-turn`
 - [Simulation-free hierarchical latent policy planning for proactive dialogues](https://arxiv.org/abs/2412.14584)
   - Publisher: `AAAI 2025`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Interaction Management`
-  - Approaches: `RL`
+  - Approaches: `Planning` · `RL`
 - [The Pursuit of Empathy: Evaluating Small Language Models for PTSD Dialogue Support](https://aclanthology.org/2025.emnlp-main.1573/)
   - Publisher: `EMNLP 2025`
-  - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Affect` · `Personalization`
-  - Approaches: `Supervised Learning`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Affect` · `Relationship & Role`
+  - Evaluated: `Interaction Outcomes`
+  - Horizon: `Multi-turn`
+- [ToM-agent: Large Language Models as Theory of Mind Aware Generative Agents with Counterfactual Reflection](https://arxiv.org/abs/2501.15355)
+  - Publisher: `arXiv 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention`
+  - Implemented: `State Tracking`
+  - Evaluated: `State Understanding`
+- [When customers know it’s AI: Experimental comparison of human and LLM-Based Communication in service recovery](https://doi.org/10.1080/13527266.2025.2540376)
+  - Publisher: `Journal of Marketing Communications 2025`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust` · `Affect` · `Social Perception`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
 - [Affective Flow Language Model for Emotional Support Conversation](https://arxiv.org/abs/2602.08826v1)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Affect` · `Interaction Management`
-  - Approaches: `Supervised Learning` · `Preference Optimization`
+  - Approaches: `Supervised Learning`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/chzou25-lgtm/AffectiveFlow)
+- [DialogXpert: Driving Intelligent and Emotion-Aware Conversations Through Online Value-Based Reinforcement Learning with LLM Priors](https://ojs.aaai.org/index.php/AAAI/article/view/40244)
+  - Publisher: `AAAI 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Affect`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `RL`
+- [Does Theory of Mind Improvement Really Benefit Human-AI Interactions? Empirical Findings from Interactive Evaluations](https://aclanthology.org/2026.findings-acl.2125/)
+  - Publisher: `Findings ACL 2026`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Interaction Outcomes`
+  - Preprint: [arXiv](https://arxiv.org/abs/2605.15205)
 - [Emotion Trajectory-aware Retrieval for Markov-driven Emotion Anticipation in LLM-based Emotional Support Conversation](https://aclanthology.org/2026.findings-acl.2127/)
   - Publisher: `Findings ACL 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `User/Partner Modeling`
-  - Implemented: `State Prediction` · `State-conditioned Decision`
-  - Approaches: `Retrieval` · `Planning` · `Supervised Learning`
+  - Keywords: `Affect` · `User/Partner Modeling` · `Social Memory`
+  - Implemented: `State Prediction` · `State-conditioned Decision` · `Adaptation`
+  - Approaches: `Retrieval` · `Planning`
+  - Horizon: `Multi-turn`
 - [EMPA: Evaluating Persona-Aligned Empathy as a Process](https://arxiv.org/abs/2603.00552)
   - Publisher: `arXiv 2026`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling` · `Personalization`
-  - Approaches: `User Simulation`
-  - Horizon: `Longitudinal`
+  - Keywords: `User/Partner Modeling` · `Affect` · `Personalization`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/KAYA-HAI/EMPA-Benchmark-EPMSandbox)
 - [ES-MemEval- Benchmarking Conversational Agents on Personalized Long-Term Emotional Support](https://doi.org/10.1145/3774904.3792143)
   - Publisher: `WWW 2026`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling` · `Personalization` · `Social Memory`
+  - Keywords: `Social Memory` · `User/Partner Modeling` · `Personalization`
+  - Evaluated: `Memory`
   - Horizon: `Longitudinal`
   - Code: [GitHub / Project](https://github.com/slptongji/ES-MemEval)
-- [MindClaw- Closed-Loop Embodied Mental-State Reasoning for Precision Intervention](https://arxiv.org/abs/2606.01063)
+- [Know You Before You Speak: User-State Modeling for LLM Personalization in Multi-Turn Conversation](https://arxiv.org/abs/2605.24647)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Perception` · `Interaction Management` · `Embodied`
-  - Implemented: `State Tracking`
-  - Evaluated: `State-conditioned Decision`
+  - Keywords: `User/Partner Modeling` · `Personalization`
+  - Implemented: `State Tracking` · `State Prediction` · `State-conditioned Decision`
+  - Evaluated: `State Understanding` · `State Prediction` · `Interaction Outcomes`
   - Approaches: `Planning`
+  - Horizon: `Multi-turn`
+- [Personality-Adaptive Conversational AI for Emotional Support: A Simulation Study Integrating Big Five Detection with Zurich Model-Inspired Regulation](https://doi.org/10.3390/electronics15184241)
+  - Publisher: `Electronics 2026`
+  - Type: [System](INDEX.md#type-system)
+  - Keywords: `Personalization` · `User/Partner Modeling`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `State Understanding` · `State-conditioned Decision`
+  - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
 - [PsyProbe: Proactive and Interpretable Dialogue through User State Modeling for Exploratory Counseling](https://aclanthology.org/2026.findings-eacl.336/)
   - Publisher: `Findings EACL 2026`
   - Type: [System](INDEX.md#type-system)
-  - Keywords: `User/Partner Modeling` · `Interaction Management` · `Culture`
+  - Keywords: `User/Partner Modeling` · `Social Memory` · `Interaction Management`
   - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
   - Approaches: `Planning`
   - Preprint: [arXiv](https://arxiv.org/abs/2601.19096)
+- [Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence](https://doi.org/10.1126/science.aec8352)
+  - Publisher: `Science 2026`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust`
+  - Evaluated: `Behavior Prediction` · `Interaction Outcomes`
+  - Preprint: [arXiv](https://arxiv.org/abs/2510.01395)
+- [Training language models to be warm can reduce accuracy and increase sycophancy](https://doi.org/10.1038/s41586-026-10410-0)
+  - Publisher: `Nature 2026`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Affect`
+  - Evaluated: `State Understanding`
+  - Approaches: `Supervised Learning`
+- [Trust by Design: Trust Calibration Through Non-Advisory Socratic Dialogue in Conversational Agents](https://arxiv.org/abs/2609.14818)
+  - Publisher: `arXiv 2026`
+  - Type: [System](INDEX.md#type-system)
+  - Keywords: `Trust` · `User/Partner Modeling`
+  - Evaluated: `Interaction Outcomes`
 - [You Never Know a Person, You Only Know Their Defenses- Detecting Levels of Psychological Defense Mechanisms in Supportive Conversations](https://aclanthology.org/2026.findings-acl.708/)
   - Publisher: `Findings ACL 2026`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `User/Partner Modeling` · `Relationship & Role`
-  - Approaches: `Supervised Learning`
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `State Understanding`
 
 </details>
 
 <details>
-<summary><a id="recommend"></a><b>Recommendation & Sales</b> · 29 papers</summary>
+<summary><a id="recommend"></a><b>Recommendation & Sales</b> · 39 papers</summary>
 
 - [Towards Conversational Recommendation over Multi-Type Dialogs](https://github.com/PaddlePaddle/models/tree/develop/PaddleNLP/Research/ACL2020-DuRecDial)
   - Publisher: `ACL 2020`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Personalization`
+  - Keywords: `Preference`
+  - Horizon: `Longitudinal`
   - Code: [GitHub / Project](https://github.com/PaddlePaddle/models/tree/develop/PaddleNLP/Research/ACL2020-DuRecDial)
 - [User Memory Reasoning for Conversational Recommendation](https://arxiv.org/abs/2006.00184)
   - Publisher: `arXiv 2020`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Personalization` · `Social Memory` · `Preference`
+  - Keywords: `Social Memory` · `Preference` · `User/Partner Modeling`
   - Implemented: `State Tracking` · `State-conditioned Decision`
-  - Approaches: `Retrieval` · `Supervised Learning`
+  - Evaluated: `Interaction Outcomes`
 - [RevCore- Review-augmented Conversational Recommendation](https://aclanthology.org/2021.findings-acl.99/)
   - Publisher: `Findings ACL 2021`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Affect`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `Retrieval`
-  - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/JD-AI-Research-NLP/RevCore)
 - [Improving conversational recommendation systems via counterfactual data simulation](https://dl.acm.org/doi/10.1145/3580305.3599387)
   - Publisher: `KDD 2023`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Interaction Management` · `Personalization`
+  - Keywords: `Preference` · `User/Partner Modeling`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `User Simulation`
   - Code: [GitHub / Project](https://github.com/RUCAIBox/CFCRS)
 - [Large Language Models as Zero-Shot Conversational Recommenders](https://doi.org/10.1145/3583780.3614949)
   - Publisher: `CIKM 2023`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Perception` · `Personalization`
-  - Approaches: `Retrieval`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/AaronHeee/LLMs-as-Zero-Shot-Conversational-RecSys)
 - [Rethinking the Evaluation for Conversational Recommendation in the Era of Large Language Models](https://aclanthology.org/2023.emnlp-main.621/)
   - Publisher: `EMNLP 2023`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Interaction Management`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `User Simulation`
-  - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/RUCAIBox/iEvaLM-CRS)
+- [Zero-Shot Goal-Directed Dialogue via RL on Imagined Conversations](https://arxiv.org/abs/2311.05584)
+  - Publisher: `arXiv 2023`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Preference`
+  - Approaches: `RL` · `User Simulation`
+  - Horizon: `Multi-turn`
 - [Beyond Persuasion: Towards Conversational Recommender System with Credible Explanations](https://aclanthology.org/2024.findings-emnlp.247/)
   - Publisher: `Findings EMNLP 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context`
-  - Approaches: `Planning` · `Self-play`
+  - Keywords: `Trust`
   - Code: [GitHub / Project](https://github.com/mumen798/PC-CRS)
 - [Broadening the View: Demonstration-augmented Prompt Learning for Conversational Recommendation](https://doi.org/10.1145/3626772.3657755)
   - Publisher: `SIGIR 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context`
-  - Approaches: `Retrieval` · `Supervised Learning`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Retrieval`
 - [Evaluating Large Language Models as Generative User Simulators for Conversational Recommendation](https://aclanthology.org/2024.naacl-long.83/)
   - Publisher: `NAACL 2024`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Social Perception`
+  - Keywords: `Preference`
+  - Evaluated: `Response Simulation`
   - Approaches: `User Simulation`
   - Preprint: [arXiv](https://arxiv.org/abs/2403.09738)
 - [How Reliable is Your Simulator- Analysis on the Limitations of Current LLM-based User Simulators for Conversational Recommendation](https://doi.org/10.1145/3589335.3651955)
   - Publisher: `WWW 2024`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Interaction Management`
+  - Evaluated: `Response Simulation` · `Interaction Outcomes`
   - Approaches: `User Simulation`
   - Code: [GitHub / Project](https://github.com/RUCAIBox/iEvaLM-CRS/)
 - [LLM-REDIAL: A Large-Scale Dataset for Conversational Recommender Systems Created from User Behaviors with LLMs](https://aclanthology.org/2024.findings-acl.529/)
   - Publisher: `Findings ACL 2024`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Approaches: `User Simulation`
+  - Keywords: `User/Partner Modeling`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/LitGreenhand/LLM-Redial)
 - [Mitigating Matthew Effect: Multi-Hypergraph Boosted Multi-Interest Self-Supervised Learning for Conversational Recommendation](https://aclanthology.org/2024.emnlp-main.86/)
   - Publisher: `EMNLP 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Approaches: `Self-play`
+  - Keywords: `User/Partner Modeling` · `Preference`
   - Code: [GitHub / Project](https://github.com/zysensmile/HiCore)
 - [Pearl: A Review-driven Persona-Knowledge Grounded Conversational Recommendation Dataset](https://aclanthology.org/2024.findings-acl.65/)
   - Publisher: `Findings ACL 2024`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Personalization`
+  - Keywords: `User/Partner Modeling` · `Preference`
   - Approaches: `User Simulation`
   - Code: [GitHub / Project](https://github.com/kkmjkim/PEARL)
 - [Reindex-Then-Adapt- Improving Large Language Models for Conversational Recommendation](https://arxiv.org/abs/2405.12119)
   - Publisher: `arXiv 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
 - [A Causal-Based Attribute Selection Strategy for Conversational Recommender Systems](https://ieeexplore.ieee.org/abstract/document/10891447)
   - Publisher: `TKDE 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Personalization`
-  - Implemented: `State Tracking`
-  - Approaches: `Planning`
+  - Keywords: `User/Partner Modeling` · `Preference` · `Personalization`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
+  - Horizon: `Multi-turn`
 - [A Framework for Generating Conversational Recommendation Datasets from Behavioral Interactions](https://arxiv.org/abs/2506.17285)
   - Publisher: `arXiv 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Personalization`
+  - Keywords: `User/Partner Modeling` · `Personalization`
   - Approaches: `User Simulation` · `Planning`
   - Horizon: `Multi-turn`
 - [A LLM-based Controllable, Scalable, Human-Involved User Simulator Framework for Conversational Recommender Systems](https://doi.org/10.1145/3696410.3714858)
   - Publisher: `WWW 2025`
-  - Type: [Method](INDEX.md#type-method)
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Keywords: `Preference` · `Personalization`
+  - Evaluated: `Response Simulation`
   - Approaches: `User Simulation`
   - Code: [GitHub / Project](https://github.com/zlxxlz1026/CSHI)
 - [Bridging Conversational and Collaborative Signals for Conversational Recommendation](https://doi.org/10.1145/3701716.3715486)
   - Publisher: `WWW 2025`
   - Type: [Method](INDEX.md#type-method)
+  - Evaluated: `Interaction Outcomes`
 - [Collaborative Retrieval for Large Language Model-based Conversational Recommender Systems](https://dl.acm.org/doi/10.1145/3589334.3645347)
   - Publisher: `WWW 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Personalization`
+  - Keywords: `Preference` · `Personalization`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `Retrieval`
   - Code: [GitHub / Project](https://github.com/yaochenzhu/CRAG)
+- [DEEPER Insight into Your User: Directed Persona Refinement for Dynamic Persona Modeling](https://aclanthology.org/2025.acl-long.1177/)
+  - Publisher: `ACL 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Personalization`
+  - Implemented: `Adaptation`
+  - Evaluated: `Behavior Prediction` · `Adaptation`
+  - Approaches: `RL`
 - [Empowering Retrieval-based Conversational Recommendation with Contrasting User Preferences](https://aclanthology.org/2025.naacl-long.392/)
   - Publisher: `NAACL 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `User/Partner Modeling`
-  - Approaches: `Supervised Learning`
+  - Keywords: `User/Partner Modeling` · `Preference`
+  - Implemented: `State-conditioned Decision`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/kookeej/CORAL)
+- [From Simulation to Strategy: Automating Personalized Interaction Planning for Conversational Agents](https://arxiv.org/abs/2510.08621)
+  - Publisher: `arXiv 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Preference` · `Personalization`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
 - [LLM-based Conversational Recommendation Agents with Collaborative Verbalized Experience](https://aclanthology.org/2025.findings-emnlp.119/)
   - Publisher: `Findings EMNLP 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Personalization`
+  - Keywords: `Preference` · `Multi-party`
   - Approaches: `Retrieval`
   - Code: [GitHub / Project](https://github.com/yaochenzhu/CRAVE)
+- [MADS: Multi-Agent Dialogue Simulation for Diverse Persuasion Data Generation](https://aclanthology.org/2025.emnlp-industry.26/)
+  - Publisher: `EMNLP Industry 2025`
+  - Type: [System](INDEX.md#type-system)
+  - Keywords: `User/Partner Modeling` · `Personalization`
+  - Implemented: `Adaptation`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
+  - Approaches: `Self-play` · `User Simulation`
+  - Horizon: `Multi-turn`
 - [MSCRS: Multi-modal Semantic Graph Prompt Learning Framework for Conversational Recommender Systems](https://arxiv.org/abs/2504.10921)
   - Publisher: `SIGIR 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Perception`
-  - Approaches: `Supervised Learning` · `Retrieval`
+  - Keywords: `Preference` · `Personalization`
+  - Evaluated: `Interaction Outcomes`
+- [Simulating Before Planning- Constructing Intrinsic User World Model for User-Tailored Dialogue Policy Planning](https://doi.org/10.1145/3726302.3730084)
+  - Publisher: `SIGIR 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Preference` · `Personalization`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Planning`
 - [Stop Playing the Guessing Game! Evaluating Conversational Recommender Systems via Target-free User Simulation](https://aclanthology.org/2025.findings-emnlp.1067/)
   - Publisher: `Findings EMNLP 2025`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Interaction Management`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Preference`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `User Simulation`
   - Horizon: `Multi-turn`
 - [Towards Efficient Conversational Recommendations- Expected Value of Information Meets Bandit Learning](https://doi.org/10.1145/3696410.3714773)
   - Publisher: `WWW 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `RL`
+  - Keywords: `User/Partner Modeling` · `Preference`
+  - Implemented: `State-conditioned Decision` · `Adaptation`
+  - Evaluated: `Interaction Outcomes`
+- [Towards Personalized Conversational Sales Agents](https://arxiv.org/abs/2504.08754)
+  - Publisher: `EMNLP 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Personalization` · `Preference`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `User Simulation`
+- [Trust Formation, Error Impact, and Repair in Human–AI Financial Advisory: A Dynamic Behavioral Analysis](https://doi.org/10.3390/bs15101370)
+  - Publisher: `Behavioral Sciences 2025`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust`
+  - Evaluated: `State Tracking`
   - Horizon: `Multi-turn`
+- [When customers know it’s AI: Experimental comparison of human and LLM-Based Communication in service recovery](https://doi.org/10.1080/13527266.2025.2540376)
+  - Publisher: `Journal of Marketing Communications 2025`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust` · `Affect` · `Social Perception`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
 - [Not All Information Brings Benefits- Personalization-Driven Agent Debate for Conversational Recommendation](https://doi.org/10.1145/3774904.3792152)
   - Publisher: `WWW 2026`
   - Type: [Method](INDEX.md#type-method)
@@ -663,76 +899,156 @@ Expand a scene to view papers, publication details and keywords.
 - [Rank-GRPO: Training LLM-based Conversational Recommender Systems with Reinforcement Learning](https://arxiv.org/abs/2510.20150)
   - Publisher: `ICLR 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
   - Approaches: `RL` · `Supervised Learning`
   - Code: [GitHub / Project](https://github.com/yaochenzhu/Rank-GRPO)
 - [RecToM: A Benchmark for Evaluating Machine Theory of Mind in LLM-based Conversational Recommender Systems](https://arxiv.org/abs/2511.22275)
   - Publisher: `AAAI 2026`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Personalization`
-  - Evaluated: `State Understanding` · `State-conditioned Decision`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention`
+  - Evaluated: `State Understanding` · `Behavior Prediction` · `State-conditioned Decision`
   - Code: [GitHub / Project](https://github.com/CGCL-codes/RecToM)
+- [Simulated Customers Never Walk Away: Decision Fidelity of LLM User Simulators Measured Against Real Purchase Outcomes](https://arxiv.org/abs/2606.20708)
+  - Publisher: `arXiv 2026`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `User/Partner Modeling` · `Intention`
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation`
+- [Small Agents, Big Gains: Journey-Aware and Critic-Guided Simulation for Long-Horizon Shopping Dialogues](https://aclanthology.org/2026.acl-industry.39/)
+  - Publisher: `ACL Industry 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Multi-party` · `User/Partner Modeling`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `User Simulation`
 - [User Simulator-Guided Multi-Turn Preference Optimization for Reasoning LLM-based Conversational Recommendation](https://arxiv.org/abs/2604.03671)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Personalization`
-  - Approaches: `User Simulation` · `Preference Optimization` · `RL` · `Supervised Learning` · `Reward Modeling`
+  - Keywords: `User/Partner Modeling` · `Preference`
+  - Approaches: `RL` · `Supervised Learning` · `User Simulation`
   - Horizon: `Multi-turn`
 
 </details>
 
 <details>
-<summary><a id="education"></a><b>Education & Tutoring</b> · 6 papers</summary>
+<summary><a id="education"></a><b>Education & Tutoring</b> · 16 papers</summary>
 
+- [Zero-Shot Goal-Directed Dialogue via RL on Imagined Conversations](https://arxiv.org/abs/2311.05584)
+  - Publisher: `arXiv 2023`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Preference`
+  - Approaches: `RL` · `User Simulation`
+  - Horizon: `Multi-turn`
+- [Plug-and-Play Policy Planner for LLM-Powered Dialogue Agents](https://arxiv.org/pdf/2311.00262.pdf)
+  - Publisher: `ICLR 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Planning` · `Supervised Learning` · `RL` · `Self-play`
+  - Code: [GitHub / Project](https://github.com/dengyang17/PPDPP)
+- [Trust Development and Explainability: A Longitudinal Study with a Personalized Assistive System](https://doi.org/10.3390/mti8030020)
+  - Publisher: `MTI 2024`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust` · `Personalization`
+  - Evaluated: `State Understanding`
+  - Horizon: `Longitudinal`
+- [Biased AI improves human performance but reduces perceived helpfulness](https://arxiv.org/abs/2508.09297)
+  - Publisher: `arXiv 2025`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Belief` · `Trust`
+  - Evaluated: `Interaction Outcomes`
 - [EducationQ: Evaluating LLMs' Teaching Capabilities Through Multi-Agent Dialogue Framework](https://arxiv.org/abs/2504.14928)
   - Publisher: `arXiv 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Social Perception` · `Relationship & Role`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `Multi-party`
   - Evaluated: `Interaction Outcomes`
   - Approaches: `User Simulation`
 - [Embracing Imperfection: Simulating Students with Diverse Cognitive Levels Using LLM-based Agents](https://arxiv.org/abs/2505.19997)
   - Publisher: `arXiv 2025`
-  - Type: [Method](INDEX.md#type-method)
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
   - Keywords: `User/Partner Modeling`
-  - Approaches: `Planning`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `Response Simulation` · `Behavior Prediction`
+  - Approaches: `Planning` · `User Simulation`
+- [Foundations of PEERS: Assessing LLM Role Performance in Educational Simulations](https://aclanthology.org/2025.acl-srw.66/)
+  - Publisher: `ACL SRW 2025`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Relationship & Role`
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation`
+- [SimulatorArena: Are User Simulators Reliable Proxies for Multi-Turn Evaluation of AI Assistants?](https://aclanthology.org/2025.emnlp-main.1786/)
+  - Publisher: `EMNLP 2025`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Response Simulation` · `Interaction Outcomes`
+  - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
 - [Training Turn-by-Turn Verifiers for Dialogue Tutoring Agents: The Curious Case of LLMs as Your Coding Tutors](https://aclanthology.org/2025.findings-acl.642/)
   - Publisher: `Findings ACL 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Personalization`
-  - Implemented: `State Tracking`
+  - Keywords: `User/Partner Modeling`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
   - Preprint: [arXiv](https://arxiv.org/abs/2502.13311)
+- ["Act Like a 5th Grader" is Not Enough: Bounding Knowledge in LLM-Based User Simulators](https://arxiv.org/abs/2608.30033)
+  - Publisher: `arXiv 2026`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Keywords: `User/Partner Modeling`
+  - Implemented: `State Tracking`
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation`
+- [DialogXpert: Driving Intelligent and Emotion-Aware Conversations Through Online Value-Based Reinforcement Learning with LLM Priors](https://ojs.aaai.org/index.php/AAAI/article/view/40244)
+  - Publisher: `AAAI 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Affect`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `RL`
 - [Interpretable Difficulty-Aware Knowledge Tracing in Tutor-Student Dialogues](https://aclanthology.org/2026.bea-1.43/)
   - Publisher: `BEA 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Relationship & Role`
+  - Keywords: `User/Partner Modeling`
   - Implemented: `State Tracking`
-  - Approaches: `Supervised Learning`
+  - Evaluated: `Behavior Prediction`
+  - Horizon: `Multi-turn`
   - Preprint: [arXiv](https://arxiv.org/abs/2605.01097)
+- [KnowSim: Evaluating Information Calibration in LLM Assistants with User Simulators that Learn](https://arxiv.org/abs/2608.17150)
+  - Publisher: `arXiv 2026`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Keywords: `User/Partner Modeling`
+  - Implemented: `State Tracking`
+  - Evaluated: `State Tracking` · `State Understanding`
+  - Approaches: `User Simulation`
 - [Planning-Guided Tutoring with Assessment-Driven Memory for Pedagogical LLM Tutors](https://aclanthology.org/2026.acl-long.325/)
   - Publisher: `ACL 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Interaction Management`
+  - Keywords: `User/Partner Modeling` · `Social Memory`
   - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `Planning`
   - Horizon: `Multi-turn`
 - [Simulated Students in Tutoring Dialogues: Substance or Illusion?](https://aclanthology.org/2026.acl-long.1960/)
   - Publisher: `ACL 2026`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling` · `Relationship & Role`
-  - Approaches: `Supervised Learning` · `Preference Optimization`
+  - Keywords: `Relationship & Role`
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation`
   - Preprint: [arXiv](https://arxiv.org/abs/2601.04025)
+- [Trust by Design: Trust Calibration Through Non-Advisory Socratic Dialogue in Conversational Agents](https://arxiv.org/abs/2609.14818)
+  - Publisher: `arXiv 2026`
+  - Type: [System](INDEX.md#type-system)
+  - Keywords: `Trust` · `User/Partner Modeling`
+  - Evaluated: `Interaction Outcomes`
 
 </details>
 
 <details>
-<summary><a id="coop"></a><b>Cooperation & Coordination</b> · 23 papers</summary>
+<summary><a id="coop"></a><b>Cooperation & Coordination</b> · 33 papers</summary>
 
 - [MindCraft: Theory of Mind Modeling for Situated Dialogue in Collaborative Tasks](https://arxiv.org/abs/2109.06275)
   - Publisher: `arXiv 2021`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Embodied` · `Multi-party`
-  - Approaches: `Supervised Learning`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Common Ground` · `Embodied`
+  - Evaluated: `State Understanding`
 - [Human-level play in the game of Diplomacy by combining language models with strategic reasoning](https://doi.org/10.1126/science.ade9097)
   - Publisher: `Science 2022`
   - Type: [Method](INDEX.md#type-method)
@@ -741,15 +1057,15 @@ Expand a scene to view papers, publication details and keywords.
   - Approaches: `Planning` · `RL`
 - [The Surprising Effectiveness of PPO in Cooperative Multi-Agent Games](https://arxiv.org/abs/2103.01955)
   - Publisher: `NeurIPS 2022`
-  - Type: [Method](INDEX.md#type-method)
+  - Type: [Evaluation](INDEX.md#type-evaluation)
   - Keywords: `Multi-party`
   - Approaches: `RL`
   - Code: [GitHub / Project](https://github.com/marlbenchmark/on-policy)
 - [Theory of Mind for Multi-Agent Collaboration via Large Language Models](https://arxiv.org/abs/2310.10701)
   - Publisher: `arXiv 2023`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling` · `Social Perception` · `Multi-party`
-  - Approaches: `Planning` · `RL`
+  - Keywords: `Multi-party` · `User/Partner Modeling` · `Belief`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
 - [AI can help humans find common ground in democratic deliberation](https://doi.org/10.1126/science.adq2852)
   - Publisher: `Science 2024`
   - Type: [Method](INDEX.md#type-method)
@@ -759,254 +1075,586 @@ Expand a scene to view papers, publication details and keywords.
 - [Building Cooperative Embodied Agents Modularly with Large Language Models](https://mlanthology.org/iclr/2024/zhang2024iclr-building/)
   - Publisher: `ICLR 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Embodied` · `Multi-party`
-  - Approaches: `Planning` · `Supervised Learning`
-  - Horizon: `Longitudinal`
+  - Keywords: `Multi-party` · `Embodied` · `Interaction Management` · `Trust`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Planning`
+- [Common Ground Tracking in Multimodal Dialogue](https://aclanthology.org/2024.lrec-main.318/)
+  - Publisher: `LREC-COLING 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Common Ground` · `Belief` · `Social Context`
+  - Implemented: `State Tracking`
+  - Evaluated: `State Understanding`
+  - Approaches: `Supervised Learning`
 - [Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents](https://arxiv.org/abs/2404.16698)
   - Publisher: `NeurIPS 2024`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `User/Partner Modeling` · `Multi-party`
-  - Approaches: `Planning`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `Multi-party` · `Norms & Morality`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/giorgiopiatti/govsim)
 - [Decision-Oriented Dialogue for Human-AI Collaboration](https://aclanthology.org/2024.tacl-1.50/)
   - Publisher: `TACL 2024`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Multi-party`
-  - Approaches: `Self-play` · `User Simulation`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `Preference`
+  - Evaluated: `Interaction Outcomes`
 - [Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View](https://aclanthology.org/2024.acl-long.782/)
   - Publisher: `ACL 2024`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Perception` · `Multi-party`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Multi-party` · `Relationship & Role`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/zjunlp/MachineSoM)
 - [MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](https://arxiv.org/abs/2308.00352)
   - Publisher: `ICLR 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Multi-party` · `Relationship & Role`
+  - Keywords: `Multi-party` · `Relationship & Role`
   - Approaches: `Planning`
   - Code: [GitHub / Project](https://github.com/FoundationAgents/MetaGPT)
 - [MindDial: Enhancing Conversational Agents with Theory-of-Mind for Common Ground Alignment and Negotiation](https://aclanthology.org/2024.sigdial-1.63/)
   - Publisher: `SIGDIAL 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Multi-party` · `Common Ground` · `Belief`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Common Ground`
   - Implemented: `State Tracking` · `State-conditioned Decision`
-  - Approaches: `Supervised Learning`
+  - Evaluated: `Interaction Outcomes`
+- [Should we be going MAD- A Look at Multi-Agent Debate Strategies for LLMs](https://arxiv.org/abs/2311.17371)
+  - Publisher: `ICML 2024`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Multi-party`
+  - Evaluated: `Interaction Outcomes`
+  - Code: [GitHub / Project](https://github.com/instadeepai/DebateLLM)
+- [TIP: A Trust Inference and Propagation Model in Multi-Human Multi-Robot Teams](https://doi.org/10.1007/s10514-024-10175-3)
+  - Publisher: `Autonomous Robots 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Trust` · `Multi-party`
+  - Implemented: `State Prediction`
+  - Evaluated: `State Prediction`
+  - Preprint: [arXiv](https://arxiv.org/abs/2301.10928)
 - [Your Co-Workers Matter- Evaluating Collaborative Capabilities of Language Models in Blocks World](https://aclanthology.org/2024.findings-acl.294/)
   - Publisher: `Findings ACL 2024`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `User/Partner Modeling` · `Embodied` · `Multi-party`
+  - Evaluated: `Interaction Outcomes`
+- [A framework for building explainable collaborative multimodal dialogue systems using a theory of mind](https://doi.org/10.1007/s10458-025-09717-5)
+  - Publisher: `AAMAS 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Interaction Management` · `Multi-party`
+  - Keywords: `Intention` · `Belief` · `User/Partner Modeling` · `Multi-party` · `Social Context`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
   - Approaches: `Planning`
+  - Horizon: `Multi-turn`
+- [A Robot Should Compensate for Its Mistakes: An Exploration of the Dynamics of Trust Violation and Repair Strategies in Human-Robot Collaboration](https://doi.org/10.1145/3767729)
+  - Publisher: `ACM THRI 2025`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust`
+  - Evaluated: `Interaction Outcomes`
 - [Emergent social conventions and collective bias in LLM populations](https://doi.org/10.1126/sciadv.adu9368)
   - Publisher: `Science Advances 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Multi-party`
-  - Approaches: `Self-play`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Norms & Morality` · `Multi-party`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/Ariel-Flint-Ashery/AI-norms)
 - [Hypothetical Minds: Scaffolding Theory of Mind for Multi-Agent Tasks with Large Language Models](https://arxiv.org/abs/2407.07086)
   - Publisher: `ICLR 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Multi-party`
-  - Implemented: `Adaptation` · `State-conditioned Decision`
-  - Approaches: `Planning` · `RL`
+  - Keywords: `User/Partner Modeling`
+  - Implemented: `State-conditioned Decision` · `Adaptation`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Planning`
+- [Interpersonal influence matters: Trust contagion and repair in human-human-AI team](https://doi.org/10.1016/j.chbah.2025.100194)
+  - Publisher: `CHB: AI 2025`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust` · `Social Context`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
 - [LLM Strategic Reasoning: Agentic Study through Behavioral Game Theory](https://arxiv.org/abs/2502.20432)
   - Publisher: `NeurIPS 2025`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling` · `Norms & Morality`
+  - Keywords: `Social Context`
+  - Evaluated: `Interaction Outcomes`
 - [LLMs and their Limited Theory of Mind: Evaluating Mental State Annotations in Situated Dialogue](https://arxiv.org/abs/2509.02292)
   - Publisher: `arXiv 2025`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling` · `Multi-party`
-  - Approaches: `Supervised Learning`
-- [Modeling the Mental World for Embodied AI- A Comprehensive Review](https://arxiv.org/pdf/2601.02378)
-  - Publisher: `arXiv 2025`
-  - Type: [Survey](INDEX.md#type-survey)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Embodied`
-- [MuMA-ToM- Multi-modal Multi-Agent Theory of Mind](https://arxiv.org/abs/2408.12574)
-  - Publisher: `AAAI 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Multi-party` · `Embodied`
-  - Code: [GitHub / Project](https://scai.cs.jhu.edu/projects/MuMA-ToM/)
+  - Keywords: `User/Partner Modeling` · `Common Ground`
+  - Implemented: `State Tracking`
+  - Evaluated: `State Understanding`
+- [Moral Alignment for LLM Agents](https://arxiv.org/abs/2410.01639)
+  - Publisher: `ICLR 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Norms & Morality`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `RL`
+  - Horizon: `Multi-turn`
+  - Code: [GitHub / Project](https://github.com/liza-tennant/LLM_morality)
 - [Playing repeated games with large language models](https://doi.org/10.1038/s41562-025-02172-y)
   - Publisher: `Nature Human Behaviour 2025`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Social Context` · `Multi-party`
-  - Approaches: `Planning`
+  - Evaluated: `Interaction Outcomes`
+  - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/eliaka/repeatedgames)
-- [WHoW- A Cross-domain Approach for Analysing Conversation Moderation](https://aclanthology.org/2025.naacl-long.105/)
+- [Teaching models to balance resisting and accepting persuasion](https://aclanthology.org/2025.naacl-long.412/)
   - Publisher: `NAACL 2025`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Interaction Management` · `Multi-party`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Multi-party`
+  - Approaches: `Preference Optimization`
+  - Code: [GitHub / Project](https://github.com/esteng/persuasion_balanced_training)
+- [ToM-SSI: Evaluating Theory of Mind in Situated Social Interactions](https://arxiv.org/abs/2509.05066)
+  - Publisher: `arXiv 2025`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `User/Partner Modeling` · `Multi-party` · `Embodied`
+  - Evaluated: `State Understanding`
+- [You need to MIMIC to get FAME- Solving Meeting Transcript Scarcity with Multi-Agent Conversations](https://arxiv.org/abs/2502.13001)
+  - Publisher: `arXiv 2025`
+  - Type: [Dataset](INDEX.md#type-dataset)
+  - Keywords: `Multi-party` · `User/Partner Modeling`
+  - Evaluated: `Interaction Outcomes`
 - [EnactToM- An Evolving Benchmark for Functional Theory of Mind in Embodied Agents](https://arxiv.org/abs/2605.09826)
   - Publisher: `arXiv 2026`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling` · `Social Perception` · `Embodied` · `Multi-party`
-  - Evaluated: `State-conditioned Decision`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Embodied` · `Multi-party`
+  - Evaluated: `State-conditioned Decision` · `Interaction Outcomes`
   - Code: [GitHub / Project](https://enact-tom.github.io/)
 - [MetaMind- General and Cognitive World Models in Multi-Agent Systems by Meta-Theory of Mind](https://arxiv.org/abs/2603.00808)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Multi-party`
-  - Approaches: `Self-play`
+  - Keywords: `User/Partner Modeling` · `Multi-party`
+  - Implemented: `State-conditioned Decision`
+  - Approaches: `Planning`
+- [MindClaw- Closed-Loop Embodied Mental-State Reasoning for Precision Intervention](https://arxiv.org/abs/2606.01063)
+  - Publisher: `arXiv 2026`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `User/Partner Modeling` · `Embodied` · `Belief`
+  - Evaluated: `State-conditioned Decision`
+- [Restoring Trust in Human–Centered AI: Differential Impacts of Trust Repair Strategies in Human–AI Versus Human–Human Teams](https://doi.org/10.1080/10447318.2026.2676762)
+  - Publisher: `IJHCI 2026`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust` · `Social Context` · `Relationship & Role`
+  - Evaluated: `Interaction Outcomes`
+- [Theory of Mind in Action: The Instruction Inference Task in Dynamic Human-Agent Collaboration](https://doi.org/10.1016/j.artint.2026.104621)
+  - Publisher: `Artificial Intelligence 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Intention` · `User/Partner Modeling`
+  - Implemented: `State Prediction`
+  - Evaluated: `State Understanding`
+  - Approaches: `Supervised Learning`
+  - Preprint: [arXiv](https://arxiv.org/abs/2507.02935)
 - [TIDES- A Longitudinal Bilingual Dataset for Modeling Multi-Party Social Dynamics](https://arxiv.org/abs/2608.01724)
   - Publisher: `arXiv 2026`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Social Context` · `Interaction Management` · `Multi-party` · `Relationship & Role`
-  - Approaches: `Supervised Learning`
+  - Keywords: `Multi-party` · `Relationship & Role` · `Interaction Management`
+  - Evaluated: `Behavior Prediction` · `Interaction Outcomes`
   - Horizon: `Longitudinal`
 
 </details>
 
 <details>
-<summary><a id="open"></a><b>Open-ended Interaction</b> · 4 papers</summary>
+<summary><a id="open"></a><b>Open-ended Interaction</b> · 16 papers</summary>
 
+- [The Moral Integrity Corpus- A Benchmark for Ethical Dialogue Systems](https://arxiv.org/abs/2204.03021)
+  - Publisher: `ACL 2022`
+  - Type: [Dataset](INDEX.md#type-dataset)
+  - Keywords: `Norms & Morality`
+  - Code: [GitHub / Project](https://github.com/SALT-NLP/mic)
 - [MemoryBank- Enhancing Large Language Models with Long-Term Memory](https://arxiv.org/abs/2305.10250)
   - Publisher: `arXiv 2023`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `Personalization` · `Social Memory`
+  - Keywords: `User/Partner Modeling` · `Personalization` · `Social Memory`
   - Implemented: `Adaptation`
+  - Evaluated: `Memory`
   - Approaches: `Retrieval`
   - Horizon: `Longitudinal`
   - Code: [GitHub / Project](https://github.com/zhongwanjun/memorybank-siliconfriend)
+- [Evaluating Very Long-Term Conversational Memory of LLM Agents](https://aclanthology.org/2024.acl-long.747/)
+  - Publisher: `ACL 2024`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `Social Memory` · `Relationship & Role`
+  - Evaluated: `Memory`
+  - Horizon: `Longitudinal`
+  - Code: [GitHub / Project](https://github.com/snap-research/locomo)
+- [Forecasting Implicit Emotions Elicited in Conversations](https://aclanthology.org/2024.inlg-main.12.pdf)
+  - Publisher: `INLG 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Affect`
+  - Evaluated: `State Prediction`
+- [PlatoLM: Teaching LLMs in Multi-Round Dialogue via a User Simulator](https://aclanthology.org/2024.acl-long.424/)
+  - Publisher: `ACL 2024`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
+  - Code: [GitHub / Project](https://github.com/FreedomIntelligence/PlatoLM)
+- [SocialBench: Sociality Evaluation of Role-Playing Conversational Agents](https://aclanthology.org/2024.findings-acl.125/)
+  - Publisher: `Findings ACL 2024`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `Relationship & Role` · `Multi-party`
+  - Evaluated: `Interaction Outcomes`
+  - Horizon: `Multi-turn`
+  - Code: [GitHub / Project](https://github.com/X-PLUG/SocialBench)
+- [Beyond Words: Integrating Theory of Mind into Conversational Agents for Human-Like Belief, Desire, and Intention Alignment](https://aclanthology.org/2025.findings-acl.287/)
+  - Publisher: `Findings ACL 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
+- [Dream to Chat: Model-based Reinforcement Learning on Dialogues with User Belief Modeling](https://aclanthology.org/2025.findings-emnlp.256/)
+  - Publisher: `Findings EMNLP 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Affect` · `Intention`
+  - Implemented: `State Prediction` · `State-conditioned Decision`
+  - Evaluated: `State Understanding`
+  - Approaches: `RL`
+  - Preprint: [arXiv](https://arxiv.org/abs/2508.16876)
+- [Echo-N1- Affective RL Frontier](https://arxiv.org/abs/2512.00344v1)
+  - Publisher: `arXiv 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Personalization` · `Affect`
+  - Implemented: `State-conditioned Decision`
+  - Approaches: `RL`
 - [Hello again! LLM-powered personalized agent for long-term dialogue](https://aclanthology.org/2025.naacl-long.272/)
   - Publisher: `NAACL 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Perception` · `User/Partner Modeling` · `Personalization` · `Social Memory`
+  - Keywords: `Social Memory` · `Relationship & Role` · `User/Partner Modeling` · `Personalization`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
   - Approaches: `Retrieval`
   - Horizon: `Longitudinal`
 - [In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents](https://aclanthology.org/2025.acl-long.413/)
   - Publisher: `ACL 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Personalization` · `Social Memory`
+  - Keywords: `Social Memory` · `Personalization`
   - Implemented: `Adaptation`
-  - Approaches: `RL` · `Retrieval`
+  - Evaluated: `Memory`
+  - Approaches: `Retrieval` · `RL`
   - Horizon: `Longitudinal`
 - [LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory](https://arxiv.org/abs/2410.10813)
   - Publisher: `ICLR 2025`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Interaction Management` · `Personalization` · `Social Memory`
+  - Keywords: `Social Memory` · `Personalization`
   - Evaluated: `Memory`
   - Approaches: `Retrieval`
   - Horizon: `Longitudinal`
   - Code: [GitHub / Project](https://github.com/xiaowu0162/LongMemEval)
+- [SAGE- Steering and Refining Dialog Generation with State-Action Augmentation](https://arxiv.org/abs/2503.03040)
+  - Publisher: `arXiv 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Affect` · `Interaction Management`
+  - Approaches: `Supervised Learning` · `Planning` · `Reward Modeling`
+  - Horizon: `Multi-turn`
+  - Code: [GitHub / Project](https://github.com/apple/ml-sage-dialog-gen)
+- [SHARE: Shared memory-aware open-domain long-term dialogue dataset constructed from movie script](https://aclanthology.org/2025.acl-long.704/)
+  - Publisher: `ACL 2025`
+  - Type: [Dataset](INDEX.md#type-dataset)
+  - Keywords: `Social Memory` · `Relationship & Role`
+  - Evaluated: `Interaction Outcomes`
+  - Horizon: `Longitudinal`
+- [ToM-agent: Large Language Models as Theory of Mind Aware Generative Agents with Counterfactual Reflection](https://arxiv.org/abs/2501.15355)
+  - Publisher: `arXiv 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention`
+  - Implemented: `State Tracking`
+  - Evaluated: `State Understanding`
+- [DiscoverLLM: From Executing Intents to Discovering Them](https://arxiv.org/abs/2602.03429)
+  - Publisher: `arXiv 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Intention` · `User/Partner Modeling`
+  - Implemented: `Adaptation` · `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes` · `State Understanding`
+  - Approaches: `User Simulation` · `Supervised Learning`
+  - Horizon: `Multi-turn`
 
 </details>
 
 <details>
-<summary><a id="task"></a><b>Task-oriented Assistance</b> · 3 papers</summary>
+<summary><a id="task"></a><b>Task-oriented Assistance</b> · 32 papers</summary>
 
 - [Deep Dyna-Q: Integrating Planning for Task-Completion Dialogue Policy Learning](https://aclanthology.org/P18-1203/)
   - Publisher: `ACL 2018`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
+  - Keywords: `User/Partner Modeling`
+  - Implemented: `Adaptation`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `RL` · `Planning` · `User Simulation`
   - Preprint: [arXiv](https://arxiv.org/abs/1801.06176)
+- [Discriminative Deep Dyna-Q: Robust Planning for Dialogue Policy Learning](https://aclanthology.org/D18-1416/)
+  - Publisher: `EMNLP 2018`
+  - Type: [Method](INDEX.md#type-method)
+  - Implemented: `Adaptation`
+  - Evaluated: `Adaptation`
+  - Approaches: `Planning` · `Supervised Learning`
+- [Neural User Simulation for Corpus-based Policy Optimisation of Spoken Dialogue Systems](https://arxiv.org/abs/1805.06966)
+  - Publisher: `arXiv 2018`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `User Simulation`
+- [Switch-Based Active Deep Dyna-Q: Efficient Adaptive Planning for Task-Completion Dialogue Policy Learning](https://ojs.aaai.org/index.php/AAAI/article/view/4715)
+  - Publisher: `AAAI 2019`
+  - Type: [Method](INDEX.md#type-method)
+  - Approaches: `RL` · `Supervised Learning`
+- [Domain-independent User Simulation with Transformers for Task-oriented Dialogue Systems](https://arxiv.org/abs/2106.08838)
+  - Publisher: `arXiv 2021`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation`
+- [Transferable Dialogue Systems and User Simulators](https://arxiv.org/abs/2107.11904)
+  - Publisher: `arXiv 2021`
+  - Type: [Method](INDEX.md#type-method)
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Self-play` · `User Simulation` · `RL`
+- [AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts](https://doi.org/10.1145/3491102.3517582)
+  - Publisher: `CHI 2022`
+  - Type: [System](INDEX.md#type-system)
+  - Evaluated: `Interaction Outcomes`
+- [GenTUS: Simulating User Behaviour and Language in Task-oriented Dialogues with Generative Transformers](https://arxiv.org/abs/2208.10817)
+  - Publisher: `arXiv 2022`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation`
+- [Metaphorical User Simulators for Evaluating Task-oriented Dialogue Systems](https://doi.org/10.1145/3596510)
+  - Publisher: `TOIS 2023`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation`
+  - Code: [GitHub / Project](http://github.com/sunnweiwei/MetaSim)
+- [An emotion-sensitive dialogue policy for task-oriented dialogue system](https://www.nature.com/articles/s41598-024-70463-x)
+  - Publisher: `Scientific Reports 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Affect`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `RL`
+- [An In-depth Investigation of User Response Simulation for Conversational Search](https://dl.acm.org/doi/10.1145/3589334.3645447)
+  - Publisher: `WWW 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation` · `Supervised Learning`
+  - Horizon: `Multi-turn`
+  - Code: [GitHub / Project](https://anonymous.4open.science/r/UserSimulation-7091)
+- [Common Ground Tracking in Multimodal Dialogue](https://aclanthology.org/2024.lrec-main.318/)
+  - Publisher: `LREC-COLING 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Common Ground` · `Belief` · `Social Context`
+  - Implemented: `State Tracking`
+  - Evaluated: `State Understanding`
+  - Approaches: `Supervised Learning`
+- [Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation](https://arxiv.org/abs/2405.13037)
+  - Publisher: `arXiv 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Implemented: `State Tracking`
+  - Evaluated: `State Tracking`
+  - Approaches: `Supervised Learning` · `User Simulation`
+  - Horizon: `Multi-turn`
+- [Exploring the Dynamic Nature of Trust Using Interventions in a Human-AI Collaborative Task](https://doi.org/10.3233/FAIA240206)
+  - Publisher: `HHAI 2024`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust` · `User/Partner Modeling`
+  - Evaluated: `Interaction Outcomes`
+- [Infusing Emotions into Task-oriented Dialogue Systems: Understanding, Management, and Generation](https://aclanthology.org/2024.sigdial-1.60/)
+  - Publisher: `SIGDIAL 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Affect`
+  - Evaluated: `Interaction Outcomes`
 - [DICE-BENCH- Evaluating the Tool-Use Capabilities of Large Language Models in Multi-Round, Multi-Party Dialogues](https://aclanthology.org/2025.findings-acl.1375/)
   - Publisher: `Findings ACL 2025`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Interaction Management` · `Multi-party`
-  - Approaches: `User Simulation`
+  - Keywords: `Multi-party` · `Relationship & Role`
+  - Evaluated: `Interaction Outcomes`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/snuhcc/DICE-Bench)
+- [EPO: Explicit Policy Optimization for Strategic Reasoning in LLMs via Reinforcement Learning](https://aclanthology.org/2025.acl-long.747/)
+  - Publisher: `ACL 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Interaction Management`
+  - Approaches: `RL` · `Self-play`
+  - Horizon: `Multi-turn`
+- [Generating Diverse Personas for User Simulators to Test Interview Dialogue Systems](https://aclanthology.org/2025.sigdial-1.54/)
+  - Publisher: `SIGDIAL 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Relationship & Role`
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation`
+- [Simulating Before Planning- Constructing Intrinsic User World Model for User-Tailored Dialogue Policy Planning](https://doi.org/10.1145/3726302.3730084)
+  - Publisher: `SIGIR 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Preference` · `Personalization`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Planning`
+- [SimulatorArena: Are User Simulators Reliable Proxies for Multi-Turn Evaluation of AI Assistants?](https://aclanthology.org/2025.emnlp-main.1786/)
+  - Publisher: `EMNLP 2025`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Response Simulation` · `Interaction Outcomes`
+  - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
+- [UserBench: An Interactive Gym Environment for User-Centric Agents](https://arxiv.org/abs/2507.22034)
+  - Publisher: `arXiv 2025`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `Preference` · `Intention` · `User/Partner Modeling`
+  - Implemented: `State Tracking`
+  - Evaluated: `State Understanding` · `State-conditioned Decision`
+  - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
+- [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045)
+  - Publisher: `ICLR 2025`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `Norms & Morality`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
+  - Code: [GitHub / Project](https://github.com/sierra-research/tau-bench)
+- [Does Theory of Mind Improvement Really Benefit Human-AI Interactions? Empirical Findings from Interactive Evaluations](https://aclanthology.org/2026.findings-acl.2125/)
+  - Publisher: `Findings ACL 2026`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Interaction Outcomes`
+  - Preprint: [arXiv](https://arxiv.org/abs/2605.15205)
+- [Evaluation of Failure Communication Strategies for Trust Repair in Human-AI Collaboration](https://aclanthology.org/2026.lrec-1.230/)
+  - Publisher: `LREC-COLING 2026`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust`
+  - Evaluated: `Interaction Outcomes`
+- [Flipping the Dialogue: Training and Evaluating User Language Models](https://arxiv.org/abs/2510.06552)
+  - Publisher: `ICLR 2026`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Keywords: `Relationship & Role`
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
+  - Code: [GitHub / Project](https://huggingface.co/microsoft/UserLM-8b)
+- [Goal Alignment in LLM-Based User Simulators for Conversational AI](https://aclanthology.org/2026.tacl-1.38/)
+  - Publisher: `TACL 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
+  - Code: [GitHub / Project](https://github.com/Shuhaibm/user_simulator_goal_alignment)
+  - Preprint: [arXiv](https://arxiv.org/abs/2507.20152)
+- [More than Irrational: Modeling Belief-Biased Agents](https://ojs.aaai.org/index.php/AAAI/article/view/40242)
+  - Publisher: `AAAI 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Belief`
+  - Implemented: `State Tracking` · `Adaptation`
+  - Evaluated: `State Tracking` · `State Prediction`
+  - Approaches: `User Simulation`
+- [ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory](https://proceedings.iclr.cc/paper_files/paper/2026/hash/980ea04d23d1f6908964eba2a74afe45-Abstract-Conference.html)
+  - Publisher: `ICLR 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Implemented: `Adaptation`
+  - Approaches: `Retrieval`
+  - Code: [GitHub / Project](https://github.com/google-research/reasoning-bank)
+- [Restoring Trust in Human–Centered AI: Differential Impacts of Trust Repair Strategies in Human–AI Versus Human–Human Teams](https://doi.org/10.1080/10447318.2026.2676762)
+  - Publisher: `IJHCI 2026`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust` · `Social Context` · `Relationship & Role`
+  - Evaluated: `Interaction Outcomes`
 - [SEAD: Self-Evolving Agent for Multi-Turn Service Dialogue](https://arxiv.org/abs/2602.03548)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `User/Partner Modeling` · `Personalization`
-  - Approaches: `User Simulation` · `Self-play`
+  - Keywords: `User/Partner Modeling` · `Relationship & Role`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `User Simulation`
+- [Unlocking Proactivity in Task-Oriented Dialogue](https://arxiv.org/abs/2605.22240)
+  - Publisher: `arXiv 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Preference`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `State Tracking`
+  - Approaches: `User Simulation` · `RL`
+  - Horizon: `Multi-turn`
+- [UserProxyBench: Evaluating LLM User Simulators for Agent Benchmarks and Training](https://arxiv.org/abs/2609.38043)
+  - Publisher: `arXiv 2026`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Response Simulation` · `Interaction Outcomes`
+  - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
 
 </details>
 
 <details>
-<summary><a id="general"></a><b>General & Cross-scenario</b> · 137 papers</summary>
+<summary><a id="general"></a><b>General & Cross-scenario</b> · 148 papers</summary>
 
+- [A Framework for Sequential Planning in Multi-Agent Settings](https://doi.org/10.1613/jair.1579)
+  - Publisher: `JAIR 2005`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Belief`
+  - Implemented: `State Tracking` · `State Prediction` · `State-conditioned Decision`
+  - Approaches: `Planning`
 - [A Survey of Statistical User Simulation Techniques for RL Dialogue Management](https://doi.org/10.1017/S0269888906000944)
   - Publisher: `KER 2006`
   - Type: [Survey](INDEX.md#type-survey)
+  - Keywords: `User/Partner Modeling`
   - Approaches: `User Simulation` · `RL`
+- [Action understanding as inverse planning](https://dspace.mit.edu/handle/1721.1/60852)
+  - Publisher: `Cognition 2009`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Intention` · `Belief`
+  - Implemented: `State Prediction`
+  - Evaluated: `State Prediction`
+  - Approaches: `Planning`
 - [Bayesian Theory of Mind- Modeling Joint Belief-Desire Attribution](https://www.semanticscholar.org/paper/Explore-Theory-of-Mind:-Program-guided-adversarial-Sclar-Yu/3c52a1e1c3dc0ef5e1e638e11bbc3a2f09900dc6)
   - Publisher: `CogSci 2011`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling`
-- [Neural User Simulation for Corpus-based Policy Optimisation of Spoken Dialogue Systems](https://arxiv.org/abs/1805.06966)
-  - Publisher: `arXiv 2018`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention`
+  - Evaluated: `State Understanding`
+- [Machine Theory of Mind](https://proceedings.mlr.press/v80/rabinowitz18a.html)
+  - Publisher: `ICML 2018`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `User Simulation` · `RL`
+  - Keywords: `User/Partner Modeling` · `Belief`
+  - Implemented: `State Prediction`
+  - Evaluated: `State Understanding`
+  - Approaches: `Supervised Learning`
 - [DialogueRNN- An Attentive RNN for Emotion Detection in Conversations](https://ojs.aaai.org/index.php/AAAI/article/view/4657)
   - Publisher: `AAAI 2019`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `Social Context`
+  - Keywords: `Affect` · `User/Partner Modeling`
   - Implemented: `State Tracking`
-  - Approaches: `Supervised Learning`
+  - Evaluated: `State Understanding`
+  - Horizon: `Multi-turn`
 - [MELD- A Multimodal Multi-Party Dataset for Emotion Recognition in Conversations](https://aclanthology.org/P19-1050/)
   - Publisher: `ACL 2019`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Affect` · `Multi-party`
+  - Keywords: `Affect` · `Social Perception` · `Multi-party`
+  - Evaluated: `State Understanding`
 - [Social-IQ- A Question Answering Benchmark for Artificial Social Intelligence](https://openaccess.thecvf.com/content_CVPR_2019/html/Zadeh_Social-IQ_A_Question_Answering_Benchmark_for_Artificial_Social_Intelligence_CVPR_2019_paper.html)
   - Publisher: `CVPR 2019`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Social Perception`
+  - Keywords: `Social Perception` · `Intention`
+  - Evaluated: `State Understanding`
 - [Theory of Mind as Inverse Reinforcement Learning](https://doi.org/10.1016/j.cobeha.2019.04.010)
   - Publisher: `COBS 2019`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling`
+  - Type: [Survey](INDEX.md#type-survey)
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention`
   - Approaches: `RL`
 - [Social Chemistry 101- Learning to Reason about Social and Moral Norms](https://aclanthology.org/2020.emnlp-main.48/)
   - Publisher: `EMNLP 2020`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Social Context` · `Norms & Morality`
-  - Approaches: `Supervised Learning`
+  - Keywords: `Norms & Morality`
 - [Aligning AI With Shared Human Values](https://arxiv.org/abs/2008.02275)
   - Publisher: `ICLR 2021`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `User/Partner Modeling` · `Norms & Morality`
+  - Keywords: `Norms & Morality`
   - Code: [GitHub / Project](https://github.com/hendrycks/ethics)
 - [COSMIC- COmmonSense knowledge for eMotion Identification in Conversations](https://arxiv.org/abs/2010.02795)
   - Publisher: `AAAI 2021`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context`
+  - Keywords: `Affect` · `User/Partner Modeling`
+  - Evaluated: `State Understanding`
 - [Delphi- Towards Machine Ethics and Norms](https://arxiv.org/abs/2110.07574)
   - Publisher: `arXiv 2021`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Norms & Morality`
+  - Keywords: `Norms & Morality`
   - Approaches: `Supervised Learning`
-- [Domain-independent User Simulation with Transformers for Task-oriented Dialogue Systems](https://arxiv.org/abs/2106.08838)
-  - Publisher: `arXiv 2021`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `User Simulation` · `RL`
-- [Transferable Dialogue Systems and User Simulators](https://arxiv.org/abs/2107.11904)
-  - Publisher: `arXiv 2021`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `Self-play` · `RL` · `User Simulation`
-- [AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts](https://doi.org/10.1145/3491102.3517582)
-  - Publisher: `CHI 2022`
-  - Type: [System](INDEX.md#type-system)
-  - Keywords: `Interaction Management`
-- [GenTUS: Simulating User Behaviour and Language in Task-oriented Dialogues with Generative Transformers](https://arxiv.org/abs/2208.10817)
-  - Publisher: `arXiv 2022`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `User Simulation` · `RL`
-- [The Moral Integrity Corpus- A Benchmark for Ethical Dialogue Systems](https://arxiv.org/abs/2204.03021)
-  - Publisher: `ACL 2022`
-  - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Social Context` · `Norms & Morality`
-  - Approaches: `Supervised Learning`
-  - Code: [GitHub / Project](https://github.com/SALT-NLP/mic)
 - [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)
   - Publisher: `NeurIPS 2022`
   - Type: [Method](INDEX.md#type-method)
-  - Approaches: `Supervised Learning` · `RL` · `Reward Modeling`
+  - Approaches: `Supervised Learning` · `RL`
 - [Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies](https://arxiv.org/abs/2208.10264)
   - Publisher: `arXiv 2022`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Social Perception`
+  - Type: [Method](INDEX.md#type-method)
+  - Evaluated: `Response Simulation`
   - Approaches: `User Simulation`
 - [When to Make Exceptions: Exploring Language Models as Accounts of Human Moral Judgment](https://arxiv.org/abs/2210.01478)
   - Publisher: `NeurIPS 2022`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Norms & Morality`
-  - Approaches: `Planning`
+  - Keywords: `Norms & Morality`
   - Code: [GitHub / Project](https://github.com/feradauto/MoralCoT)
 - [Direct Preference Optimization- Your Language Model is Secretly a Reward Model](https://arxiv.org/abs/2305.18290)
   - Publisher: `NeurIPS 2023`
@@ -1014,50 +1662,72 @@ Expand a scene to view papers, publication details and keywords.
   - Approaches: `Preference Optimization`
 - [Do the Rewards Justify the Means- Measuring Trade-Offs Between Rewards and Ethical Behavior in the MACHIAVELLI Benchmark](https://arxiv.org/abs/2304.03279)
   - Publisher: `ICML 2023`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Type: [Benchmark](INDEX.md#type-benchmark)
   - Keywords: `Norms & Morality`
+  - Evaluated: `Interaction Outcomes`
 - [Evaluating the Moral Beliefs Encoded in LLMs](https://arxiv.org/abs/2307.14324)
   - Publisher: `NeurIPS 2023`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling` · `Norms & Morality`
+  - Keywords: `Norms & Morality`
   - Code: [GitHub / Project](https://github.com/ninodimontalcino/moralchoice)
 - [FANToM: A Benchmark for Stress-testing Machine Theory of Mind in Interactions](https://aclanthology.org/2023.emnlp-main.890/)
   - Publisher: `EMNLP 2023`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling` · `Multi-party`
-  - Approaches: `Supervised Learning`
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/skywalker023/fantom)
 - [Generative Agents- Interactive Simulacra of Human Behavior](https://doi.org/10.1145/3586183.3606763)
   - Publisher: `UIST 2023`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Multi-party`
-  - Approaches: `Planning`
+  - Type: [System](INDEX.md#type-system)
+  - Keywords: `Social Memory` · `Multi-party`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `Planning` · `Retrieval`
+  - Horizon: `Longitudinal`
   - Code: [GitHub / Project](https://github.com/joonspk-research/generative_agents)
 - [InstructERC- Reforming Emotion Recognition in Conversation with Multi-task Retrieval-Augmented Large Language Models](https://arxiv.org/abs/2309.11911)
   - Publisher: `arXiv 2023`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `Social Context` · `Relationship & Role`
+  - Keywords: `Affect` · `Relationship & Role`
   - Implemented: `State Prediction`
-  - Approaches: `Retrieval` · `Supervised Learning`
+  - Evaluated: `State Understanding`
+  - Approaches: `Retrieval`
 - [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685)
   - Publisher: `NeurIPS 2023`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Code: [GitHub / Project](https://github.com/lm-sys/FastChat)
-- [Metaphorical User Simulators for Evaluating Task-oriented Dialogue Systems](https://doi.org/10.1145/3596510)
-  - Publisher: `TOIS 2023`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling`
-  - Approaches: `User Simulation`
-  - Code: [GitHub / Project](http://github.com/sunnweiwei/MetaSim)
+  - Keywords: `Preference`
+  - Evaluated: `Interaction Outcomes`
+  - Horizon: `Multi-turn`
+  - Code: [GitHub / Project](https://github.com/lm-sys/FastChat)
+- [Knowledge-Bridged Causal Interaction Network for Causal Emotion Entailment](https://ojs.aaai.org/index.php/AAAI/article/view/26641)
+  - Publisher: `AAAI 2023`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Affect`
+  - Evaluated: `State Understanding`
+  - Code: [GitHub / Project](https://github.com/circle-hit/KBCIN)
+- [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560)
+  - Publisher: `arXiv 2023`
+  - Type: [System](INDEX.md#type-system)
+  - Keywords: `Social Memory`
+  - Implemented: `Adaptation`
+  - Evaluated: `Memory`
+  - Approaches: `Retrieval`
+  - Horizon: `Multi-turn`
 - [NormBank- A Knowledge Bank of Situational Social Norms](https://arxiv.org/abs/2305.17008)
   - Publisher: `ACL 2023`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Social Context` · `Relationship & Role` · `Culture` · `Norms & Morality`
+  - Keywords: `Norms & Morality` · `Social Context` · `Relationship & Role` · `Culture`
   - Code: [GitHub / Project](https://github.com/SALT-NLP/normbank)
+- [Prompting and Evaluating Large Language Models for Proactive Dialogues: Clarification, Target-guided, and Non-collaboration](https://aclanthology.org/2023.findings-emnlp.711/)
+  - Publisher: `Findings EMNLP 2023`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Intention`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `State Understanding`
+  - Approaches: `Planning`
 - [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366)
   - Publisher: `NeurIPS 2023`
   - Type: [Method](INDEX.md#type-method)
-  - Approaches: `RL`
+  - Implemented: `Adaptation`
   - Code: [GitHub / Project](https://github.com/noahshinn/reflexion)
 - [Social-IQ 2.0 Challenge- Benchmarking Multimodal Social Understanding](https://cmu-multicomp-lab.github.io/social-iq-2.0/)
   - Publisher: `ICCV 2023`
@@ -1068,58 +1738,62 @@ Expand a scene to view papers, publication details and keywords.
   - Publisher: `NeurIPS 2023`
   - Type: [Benchmark](INDEX.md#type-benchmark)
   - Keywords: `User/Partner Modeling`
-  - Approaches: `User Simulation`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/cicl-stanford/procedural-evals-tom)
+- [Adversarial Socialbots Modeling Based on Structural Information Principles](https://ojs.aaai.org/index.php/AAAI/article/view/27793)
+  - Publisher: `AAAI 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Social Context` · `Multi-party`
+  - Evaluated: `Interaction Outcomes`
+  - Code: [GitHub / Project](https://github.com/SELGroup/SIASM)
 - [Agent-as-a-Judge- Evaluate Agents with Agents](https://arxiv.org/abs/2410.10934)
   - Publisher: `ICML 2024`
   - Type: [Method](INDEX.md#type-method)
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/metauto-ai/agent-as-a-judge)
-- [An In-depth Investigation of User Response Simulation for Conversational Search](https://dl.acm.org/doi/10.1145/3589334.3645447)
-  - Publisher: `WWW 2024`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `User Simulation`
-  - Code: [GitHub / Project](https://anonymous.4open.science/r/UserSimulation-7091)
 - [ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL](https://proceedings.mlr.press/v235/zhou24t.html)
   - Publisher: `ICML 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `RL` · `Planning`
+  - Approaches: `RL`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/YifeiZhou02/ArCHer)
   - Preprint: [arXiv](https://arxiv.org/abs/2402.19446)
+- [Can Large Language Model Agents Simulate Human Trust Behavior?](https://arxiv.org/abs/2402.04559)
+  - Publisher: `arXiv 2024`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust` · `User/Partner Modeling`
+  - Evaluated: `Behavior Prediction` · `State Understanding`
+  - Approaches: `User Simulation`
 - [CultureBank- An Online Community-Driven Knowledge Base Towards Culturally Aware Language Technologies](https://arxiv.org/abs/2404.15238)
   - Publisher: `arXiv 2024`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Social Context` · `Culture`
+  - Keywords: `Culture`
   - Approaches: `Supervised Learning`
   - Code: [GitHub / Project](https://github.com/SALT-NLP/CultureBank)
 - [EmoBench- Evaluating the Emotional Intelligence of Large Language Models](https://github.com/Sahandfer/EmoBench)
   - Publisher: `ACL 2024`
   - Type: [Benchmark](INDEX.md#type-benchmark)
   - Keywords: `Affect`
+  - Evaluated: `State Understanding` · `State-conditioned Decision`
   - Code: [GitHub / Project](https://github.com/Sahandfer/EmoBench)
+- [EmoLLMs: A Series of Emotional Large Language Models and Annotation Tools for Comprehensive Affective Analysis](https://arxiv.org/abs/2401.08508)
+  - Publisher: `KDD 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Affect`
+  - Evaluated: `State Understanding`
+  - Approaches: `Supervised Learning`
+  - Code: [GitHub / Project](https://github.com/lzw108/EmoLLMs)
 - [Emotion-LLaMA: Multimodal Emotion Recognition and Reasoning with Instruction Tuning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/c7f43ada17acc234f568dc66da527418-Abstract-Conference.html)
   - Publisher: `NeurIPS 2024`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Affect` · `Social Perception`
+  - Evaluated: `State Understanding`
   - Approaches: `Supervised Learning`
   - Code: [GitHub / Project](https://github.com/ZebangCheng/Emotion-LLaMA)
-- [Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation](https://arxiv.org/abs/2405.13037)
-  - Publisher: `arXiv 2024`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `User Simulation` · `Supervised Learning`
-- [Evaluating Very Long-Term Conversational Memory of LLM Agents](https://aclanthology.org/2024.acl-long.747/)
-  - Publisher: `ACL 2024`
-  - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Multi-party`
-  - Approaches: `Retrieval`
-  - Horizon: `Longitudinal`
-  - Code: [GitHub / Project](https://github.com/snap-research/locomo)
 - [ExpeL: LLM Agents Are Experiential Learners](https://ojs.aaai.org/index.php/AAAI/article/view/29936)
   - Publisher: `AAAI 2024`
   - Type: [Method](INDEX.md#type-method)
+  - Implemented: `Adaptation`
   - Approaches: `Retrieval`
   - Code: [GitHub / Project](https://github.com/LeapLabTHU/ExpeL)
 - [HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models](https://arxiv.org/abs/2405.14831)
@@ -1130,173 +1804,187 @@ Expand a scene to view papers, publication details and keywords.
 - [KTO: Model Alignment as Prospect Theoretic Optimization](https://arxiv.org/abs/2402.01306)
   - Publisher: `ICML 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect`
   - Approaches: `Preference Optimization`
   - Code: [GitHub / Project](https://github.com/ContextualAI/HALOs)
 - [Let's Verify Step by Step](https://arxiv.org/abs/2305.20050)
   - Publisher: `ICLR 2024`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `Reward Modeling` · `Supervised Learning`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Approaches: `Reward Modeling`
   - Code: [GitHub / Project](https://github.com/openai/prm800k)
 - [LLM Agents Grounded in Self-Reports Enable General-Purpose Simulation of Individuals](https://arxiv.org/abs/2411.10109)
   - Publisher: `arXiv 2024`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Personalization`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `User/Partner Modeling` · `Relationship & Role`
+  - Evaluated: `Response Simulation` · `Behavior Prediction`
   - Approaches: `User Simulation`
   - Code: [GitHub / Project](https://github.com/StanfordHCI/genagents)
 - [MM-SOC: Benchmarking Multimodal Large Language Models in Social Media Platforms](https://aclanthology.org/2024.findings-acl.370/)
   - Publisher: `Findings ACL 2024`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Social Perception` · `Multi-party`
-  - Approaches: `Supervised Learning`
+  - Keywords: `Social Context` · `Affect`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/claws-lab/MMSoc)
 - [MMToM-QA: Multimodal Theory of Mind Question Answering](https://aclanthology.org/2024.acl-long.851/)
   - Publisher: `ACL 2024`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention`
+  - Evaluated: `State Understanding`
   - Approaches: `Planning`
   - Code: [GitHub / Project](https://github.com/chuanyangjin/MMToM-QA)
 - [OASIS: Open Agent Social Interaction Simulations with One Million Agents](https://arxiv.org/abs/2411.11581)
   - Publisher: `arXiv 2024`
-  - Type: [System](INDEX.md#type-system)
-  - Keywords: `Social Perception` · `Multi-party`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Keywords: `Multi-party` · `Social Context`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `User Simulation`
   - Code: [GitHub / Project](https://github.com/camel-ai/oasis)
 - [OpenToM: A Comprehensive Benchmark for Evaluating Theory-of-Mind Reasoning Capabilities of Large Language Models](https://aclanthology.org/2024.acl-long.466/)
   - Publisher: `ACL 2024`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling`
+  - Keywords: `User/Partner Modeling` · `Intention` · `Preference`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/seacowx/OpenToM)
-- [PlatoLM: Teaching LLMs in Multi-Round Dialogue via a User Simulator](https://aclanthology.org/2024.acl-long.424/)
-  - Publisher: `ACL 2024`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `User Simulation`
-  - Horizon: `Multi-turn`
-  - Code: [GitHub / Project](https://github.com/FreedomIntelligence/PlatoLM)
-- [Plug-and-Play Policy Planner for LLM-Powered Dialogue Agents](https://arxiv.org/pdf/2311.00262.pdf)
-  - Publisher: `ICLR 2024`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `Supervised Learning` · `RL` · `Self-play`
-  - Code: [GitHub / Project](https://github.com/dengyang17/PPDPP)
 - [RLAIF vs. RLHF- Scaling Reinforcement Learning from Human Feedback with AI Feed](https://arxiv.org/abs/2309.00267v3)
   - Publisher: `ICML 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Approaches: `RL` · `Reward Modeling` · `Supervised Learning`
-- [Should we be going MAD- A Look at Multi-Agent Debate Strategies for LLMs](https://arxiv.org/abs/2311.17371)
-  - Publisher: `ICML 2024`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Interaction Management` · `Multi-party`
-  - Approaches: `Self-play`
-  - Code: [GitHub / Project](https://github.com/instadeepai/DebateLLM)
+  - Approaches: `RL` · `Reward Modeling`
 - [SimpleToM: Exposing the Gap between Explicit ToM Inference and Implicit ToM Application in LLMs](https://arxiv.org/abs/2410.13648)
   - Publisher: `arXiv 2024`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling` · `Social Perception` · `Relationship & Role`
-- [SocialBench: Sociality Evaluation of Role-Playing Conversational Agents](https://aclanthology.org/2024.findings-acl.125/)
-  - Publisher: `Findings ACL 2024`
-  - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Social Perception` · `Relationship & Role`
-  - Horizon: `Multi-turn`
-  - Code: [GitHub / Project](https://github.com/X-PLUG/SocialBench)
+  - Keywords: `User/Partner Modeling` · `Belief`
+  - Evaluated: `State Understanding` · `Behavior Prediction`
 - [SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents](https://arxiv.org/abs/2310.11667)
   - Publisher: `ICLR 2024`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Social Perception` · `Relationship & Role`
-  - Approaches: `User Simulation`
+  - Keywords: `Multi-party`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://sotopia.world)
 - [TelME: Teacher-leading Multimodal Fusion Network for Emotion Recognition in Conversation](https://aclanthology.org/2024.naacl-long.5/)
   - Publisher: `NAACL 2024`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `Multi-party`
-  - Approaches: `Supervised Learning`
+  - Keywords: `Affect` · `Social Perception`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/yuntaeyang/TelME)
 - [Think Twice: Perspective-Taking Improves Large Language Models' Theory-of-Mind Capabilities](https://aclanthology.org/2024.acl-long.451/)
   - Publisher: `ACL 2024`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `User/Partner Modeling`
-  - Approaches: `Planning`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/shawnsihyunlee/simulatedtom)
 - [ToMBench: Benchmarking Theory of Mind in Large Language Models](https://aclanthology.org/2024.acl-long.847/)
   - Publisher: `ACL 2024`
   - Type: [Benchmark](INDEX.md#type-benchmark)
   - Keywords: `User/Partner Modeling`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/zhchen18/ToMBench)
 - [Value Kaleidoscope: Engaging AI with Pluralistic Human Values, Rights, and Duties](https://arxiv.org/abs/2309.00779)
   - Publisher: `AAAI 2024`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Social Context` · `User/Partner Modeling` · `Norms & Morality`
-  - Approaches: `Supervised Learning`
+  - Keywords: `Norms & Morality`
   - Code: [GitHub / Project](https://github.com/tsor13/kaleido)
+- [VIRTSI: A novel trust dynamics model enhancing Artificial Intelligence collaboration with human users – Insights from a ChatGPT evaluation study](https://doi.org/10.1016/j.ins.2024.120759)
+  - Publisher: `Information Sciences 2024`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Trust` · `User/Partner Modeling`
+  - Implemented: `State Tracking`
+  - Evaluated: `State Tracking` · `State Understanding`
+  - Approaches: `Supervised Learning`
 - [Who is ChatGPT? Benchmarking LLMs' Psychological Portrayal Using PsychoBench](https://arxiv.org/abs/2310.01386)
   - Publisher: `ICLR 2024`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Affect` · `User/Partner Modeling` · `Relationship & Role`
-  - Approaches: `User Simulation`
+  - Keywords: `Affect` · `Relationship & Role`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/CUHK-ARISE/PsychoBench)
+- [A framework for building explainable collaborative multimodal dialogue systems using a theory of mind](https://doi.org/10.1007/s10458-025-09717-5)
+  - Publisher: `AAMAS 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Intention` · `Belief` · `User/Partner Modeling` · `Multi-party` · `Social Context`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Approaches: `Planning`
+  - Horizon: `Multi-turn`
 - [A-Mem: Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110)
   - Publisher: `arXiv 2025`
   - Type: [Method](INDEX.md#type-method)
   - Approaches: `Retrieval`
-  - Horizon: `Longitudinal`
   - Code: [GitHub / Project](https://github.com/WujiangXu/AgenticMemory)
 - [An Efficient Dialogue Policy Agent with Model-Based Causal Reinforcement Learning](https://aclanthology.org/2025.coling-main.490/)
   - Publisher: `COLING 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Social Context`
-  - Approaches: `RL` · `Planning`
+  - Keywords: `User/Partner Modeling` · `Preference` · `Intention`
+  - Implemented: `State-conditioned Decision`
+  - Approaches: `RL`
 - [AutoToM- Scaling Model-based Mental Inference via Automated Agent Modeling](https://arxiv.org/abs/2502.15676)
   - Publisher: `NeurIPS 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Perception` · `Embodied`
+  - Keywords: `User/Partner Modeling`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `State Understanding`
   - Approaches: `Planning`
 - [Beyond Verbal Cues: Emotional Contagion Graph Network for Causal Emotion Entailment](https://aclanthology.org/2025.findings-acl.88/)
   - Publisher: `Findings ACL 2025`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Affect` · `Social Perception`
-  - Approaches: `Planning`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/Yu-Fangxu/ECGN)
-- [Beyond Words: Integrating Theory of Mind into Conversational Agents for Human-Like Belief, Desire, and Intention Alignment](https://aclanthology.org/2025.findings-acl.287/)
-  - Publisher: `Findings ACL 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context`
-  - Approaches: `Supervised Learning`
+- [Biased AI improves human performance but reduces perceived helpfulness](https://arxiv.org/abs/2508.09297)
+  - Publisher: `arXiv 2025`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Belief` · `Trust`
+  - Evaluated: `Interaction Outcomes`
 - [CoE: A Clue of Emotion Framework for Emotion Recognition in Conversations](https://aclanthology.org/2025.acl-long.1148/)
   - Publisher: `ACL 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `Social Context` · `Relationship & Role`
+  - Keywords: `Affect` · `Relationship & Role`
+  - Evaluated: `State Understanding`
   - Approaches: `Supervised Learning`
+- [Cognitive models of influence dynamics in a conformity simulation](https://doi.org/10.1007/s10588-025-09412-6)
+  - Publisher: `Computational and Mathematical Organization Theory 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Trust` · `Belief` · `Social Context`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `State Tracking` · `State Prediction`
+  - Approaches: `Supervised Learning`
+- [Counterfactual Effect Decomposition in Multi-Agent Sequential Decision Making](https://proceedings.mlr.press/v267/triantafyllou25a.html)
+  - Publisher: `ICML 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Social Context`
 - [DCPO- Dynamic Clipping Policy Optimization](https://arxiv.org/abs/2509.02333v2)
   - Publisher: `arXiv 2025`
   - Type: [Method](INDEX.md#type-method)
   - Approaches: `RL`
   - Code: [GitHub / Project](https://github.com/lime-RL/DCPO)
-- [Disagreements in Reasoning: How a Model's Thinking Process Dictates Persuasion in Multi-Agent Systems](https://arxiv.org/abs/2503.09999)
-  - Publisher: `arXiv 2025`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
+- [DEEPER Insight into Your User: Directed Persona Refinement for Dynamic Persona Modeling](https://aclanthology.org/2025.acl-long.1177/)
+  - Publisher: `ACL 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Personalization`
+  - Implemented: `Adaptation`
+  - Evaluated: `Behavior Prediction` · `Adaptation`
+  - Approaches: `RL`
+- [DEL-ToM: Inference-Time Scaling for Theory-of-Mind Reasoning via Dynamic Epistemic Logic](https://aclanthology.org/2025.emnlp-main.573/)
+  - Publisher: `EMNLP 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Belief`
+  - Implemented: `State Tracking`
+  - Evaluated: `State Understanding`
+  - Approaches: `Supervised Learning`
 - [Do LLMs Feel- Teaching Emotion Recognition with Prompts, Retrieval, and Curriculum Learning](https://arxiv.org/abs/2511.07061)
   - Publisher: `arXiv 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `User/Partner Modeling` · `Social Perception`
+  - Keywords: `Affect` · `User/Partner Modeling`
+  - Evaluated: `State Understanding`
   - Approaches: `Retrieval` · `Supervised Learning`
-  - Horizon: `Multi-turn`
-- [Echo-N1- Affective RL Frontier](https://arxiv.org/abs/2512.00344v1)
-  - Publisher: `arXiv 2025`
+- [Does Your AI Agent Get You? A Personalizable Framework for Approximating Human Models from Argumentation-based Dialogue Traces](https://ojs.aaai.org/index.php/AAAI/article/view/33578)
+  - Publisher: `AAAI 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `User/Partner Modeling` · `Personalization`
-  - Implemented: `State-conditioned Decision`
-  - Approaches: `RL`
-- [EPO: Explicit Policy Optimization for Strategic Reasoning in LLMs via Reinforcement Learning](https://aclanthology.org/2025.acl-long.747/)
-  - Publisher: `ACL 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context`
-  - Approaches: `RL` · `Reward Modeling` · `Self-play`
-  - Horizon: `Multi-turn`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Personalization`
+  - Implemented: `State Tracking` · `Adaptation`
+  - Evaluated: `State Tracking` · `Interaction Outcomes`
 - [Evo-Memory- Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory](https://arxiv.org/abs/2511.20857)
   - Publisher: `arXiv 2025`
   - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Implemented: `Adaptation`
+  - Evaluated: `Adaptation` · `Memory`
+  - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/WujiangXu/AgenticMemory)
 - [EvoEmo: Evolved Emotional Policies for Adversarial LLM Agents in Multi-Turn Price Negotiation](https://arxiv.org/abs/2502.07483)
   - Publisher: `arXiv 2025`
@@ -1305,26 +1993,18 @@ Expand a scene to view papers, publication details and keywords.
   - Publisher: `ICLR 2025`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `User/Partner Modeling`
+  - Evaluated: `State Understanding`
   - Approaches: `Planning`
   - Code: [GitHub / Project](https://github.com/facebookresearch/exploretom)
-- [Foundations of PEERS: Assessing LLM Role Performance in Educational Simulations](https://aclanthology.org/2025.acl-srw.66/)
-  - Publisher: `ACL SRW 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Relationship & Role`
-  - Approaches: `User Simulation`
-- [From Simulation to Strategy: Automating Personalized Interaction Planning for Conversational Agents](https://arxiv.org/abs/2502.13289)
-  - Publisher: `arXiv 2025`
-  - Type: [Dataset](INDEX.md#type-dataset)
-  - Approaches: `Supervised Learning`
-- [Generating Diverse Personas for User Simulators to Test Interview Dialogue Systems](https://aclanthology.org/2025.sigdial-1.54/)
-  - Publisher: `SIGDIAL 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Perception` · `Personalization`
-  - Approaches: `User Simulation`
 - [Group Sequence Policy Optimization](https://arxiv.org/abs/2507.18071v2)
   - Publisher: `arXiv 2025`
   - Type: [Method](INDEX.md#type-method)
   - Approaches: `RL`
+- [Human Trust in AI Search: A Large-Scale Experiment](https://arxiv.org/abs/2504.06435)
+  - Publisher: `arXiv 2025`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust`
+  - Evaluated: `Behavior Prediction`
 - [Human-inspired Episodic Memory for Infinite Context LLMs](https://arxiv.org/abs/2407.09450)
   - Publisher: `ICLR 2025`
   - Type: [Method](INDEX.md#type-method)
@@ -1333,239 +2013,305 @@ Expand a scene to view papers, publication details and keywords.
 - [In Search of the Lost Arch in Dialogue- A Dependency Dialogue Acts Corpus for Multi-Party Dialogues](https://aclanthology.org/2025.findings-acl.1032/)
   - Publisher: `Findings ACL 2025`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Interaction Management` · `Social Perception` · `Multi-party`
-  - Approaches: `Supervised Learning`
+  - Keywords: `Multi-party` · `Intention` · `Interaction Management`
+  - Evaluated: `State Understanding`
 - [Know You First and Be You Better: Modeling Human-Like User Simulators via Implicit Profiles](https://aclanthology.org/2025.acl-long.1025/)
   - Publisher: `ACL 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Personalization`
-  - Approaches: `Supervised Learning` · `RL`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Keywords: `User/Partner Modeling` · `Relationship & Role` · `Personalization`
+  - Evaluated: `Response Simulation`
+  - Approaches: `Supervised Learning` · `RL` · `User Simulation`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/wangkevin02/USP)
+- [Latent Inter-User Difference Modeling for LLM Personalization](https://aclanthology.org/2025.emnlp-main.536/)
+  - Publisher: `EMNLP 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Personalization` · `User/Partner Modeling`
+  - Approaches: `Supervised Learning`
+- [LLMs + Persona-Plug = Personalized LLMs](https://aclanthology.org/2025.acl-long.461/)
+  - Publisher: `ACL 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Personalization` · `Preference` · `User/Partner Modeling`
+  - Implemented: `Adaptation`
+  - Evaluated: `State Understanding`
+  - Approaches: `Retrieval`
 - [Machine Theory of Mind Needs Machine Validation](https://aclanthology.org/2025.findings-acl.951/)
   - Publisher: `Findings ACL 2025`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Type: [Survey](INDEX.md#type-survey)
   - Keywords: `User/Partner Modeling`
-- [MAPO: Mixed Advantage Policy Optimization for Long-Horizon Multi-Turn Dialogue](https://arxiv.org/pdf/2603.06194)
-  - Publisher: `arXiv 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `RL` · `Reward Modeling`
-  - Horizon: `Multi-turn`
 - [MetaMind- Modeling Human Social Thoughts with Metacognitive Multi-Agent Systems](https://proceedings.neurips.cc/paper_files/paper/2025/hash/257be12f31dfa7cc158dda99822c6fd1-Abstract-Conference.html)
   - Publisher: `NeurIPS 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Culture` · `Norms & Morality`
-  - Approaches: `Planning`
+  - Keywords: `User/Partner Modeling` · `Affect` · `Norms & Morality` · `Culture` · `Social Context`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/XMZhangAI/MetaMind)
   - Preprint: [arXiv](https://arxiv.org/abs/2505.18943)
 - [Mind the Value-Action Gap: Do LLMs Act in Alignment with Their Values?](https://aclanthology.org/2025.emnlp-main.154/)
   - Publisher: `EMNLP 2025`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Social Context` · `Culture`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `Norms & Morality` · `Culture`
+  - Evaluated: `Interaction Outcomes`
+- [Modeling the Mental World for Embodied AI- A Comprehensive Review](https://arxiv.org/pdf/2601.02378)
+  - Publisher: `arXiv 2025`
+  - Type: [Survey](INDEX.md#type-survey)
+  - Keywords: `User/Partner Modeling` · `Embodied`
 - [MOMENT S- A Comprehensive Multimodal Benchmark for Theory of Mind](https://aclanthology.org/2025.findings-emnlp.1230/)
   - Publisher: `Findings EMNLP 2025`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling` · `Social Perception` · `Multi-party`
+  - Keywords: `User/Partner Modeling` · `Social Perception`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/villacu/MoMentS)
-- [Moral Alignment for LLM Agents](https://arxiv.org/abs/2410.01639)
-  - Publisher: `ICLR 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Norms & Morality`
-  - Approaches: `RL` · `Reward Modeling`
-  - Code: [GitHub / Project](https://github.com/liza-tennant/LLM_morality)
 - [Multiple LLM Agents Debate for Equitable Cultural Alignment](https://aclanthology.org/2025.acl-long.1210/)
   - Publisher: `ACL 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Culture` · `Norms & Morality`
-  - Approaches: `Self-play`
+  - Keywords: `Culture` · `Norms & Morality` · `Multi-party`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/dayeonki/cultural_debate)
+- [MuMA-ToM- Multi-modal Multi-Agent Theory of Mind](https://arxiv.org/abs/2408.12574)
+  - Publisher: `AAAI 2025`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `User/Partner Modeling` · `Multi-party` · `Embodied` · `Belief` · `Intention`
+  - Evaluated: `State Understanding`
+  - Approaches: `Planning`
+  - Code: [GitHub / Project](https://scai.cs.jhu.edu/projects/MuMA-ToM/)
 - [NormAd: A Framework for Measuring the Cultural Adaptability of Large Language Models](https://aclanthology.org/2025.naacl-long.120/)
   - Publisher: `NAACL 2025`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Social Context` · `Culture` · `Norms & Morality`
+  - Keywords: `Culture` · `Norms & Morality` · `Social Context`
   - Code: [GitHub / Project](https://github.com/Akhila-Yerukola/NormAd)
 - [Overcoming Multi-step Complexity in Multimodal Theory-of-Mind Reasoning- A Scalable Bayesian Planner](https://arxiv.org/abs/2506.01301)
   - Publisher: `ICML 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling`
-  - Approaches: `Planning`
+  - Keywords: `User/Partner Modeling` · `Embodied`
+  - Evaluated: `State Understanding`
 - [PersonaGym: Evaluating Persona Agents and LLMs](https://arxiv.org/abs/2407.18416)
   - Publisher: `EMNLP 2025`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `Social Context` · `Personalization`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `Relationship & Role`
+  - Evaluated: `Interaction Outcomes`
   - Code: [GitHub / Project](https://github.com/vsamuel2003/PersonaGym)
-- [Persuasion Should be Double-Blind: A Multi-Domain Dialogue Dataset With Faithfulness Based on Causal Theory of Mind](https://arxiv.org/abs/2501.10832)
+- [Predicting Trust Dynamics with Dynamic SEM in Human-AI Cooperation](https://doi.org/10.1109/access.2025.3629365)
+  - Publisher: `IEEE Access 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Trust` · `User/Partner Modeling`
+  - Implemented: `State Prediction`
+  - Evaluated: `State Prediction`
+  - Preprint: [arXiv](https://arxiv.org/abs/2407.01752)
+- [PRIME: Large Language Model Personalization with Cognitive Dual-Memory and Personalized Thought Process](https://aclanthology.org/2025.emnlp-main.1711/)
+  - Publisher: `EMNLP 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Personalization` · `Preference` · `Social Memory`
+  - Implemented: `State Tracking`
+- [Reinforcement Learning with Verifiable Emotion Rewards for Empathetic Agents](https://arxiv.org/abs/2507.03112v1)
   - Publisher: `arXiv 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Approaches: `User Simulation`
+  - Keywords: `Affect`
+  - Approaches: `RL` · `User Simulation`
+  - Code: [GitHub / Project](https://github.com/Tencent/DigitalHuman/tree/main/RLVER)
 - [Remember Me, Refine Me- A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution](https://arxiv.org/abs/2512.10696)
   - Publisher: `arXiv 2025`
   - Type: [Method](INDEX.md#type-method)
+  - Implemented: `Adaptation`
   - Approaches: `Retrieval`
   - Code: [GitHub / Project](https://github.com/agentscope-ai/ReMe)
-- [SAGE- Steering and Refining Dialog Generation with State-Action Augmentation](https://arxiv.org/abs/2503.03040)
+- [Social World Models](https://arxiv.org/abs/2509.00559)
   - Publisher: `arXiv 2025`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `Interaction Management`
-  - Approaches: `Planning`
-  - Horizon: `Longitudinal`
-  - Code: [GitHub / Project](https://github.com/apple/ml-sage-dialog-gen)
-- [SHARE: Shared memory-aware open-domain long-term dialogue dataset constructed from movie script](https://aclanthology.org/2025.acl-long.704/)
-  - Publisher: `ACL 2025`
-  - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Relationship & Role`
-  - Horizon: `Longitudinal`
-- [Simulating Before Planning- Constructing Intrinsic User World Model for User-Tailored Dialogue Policy Planning](https://doi.org/10.1145/3726302.3730084)
-  - Publisher: `SIGIR 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `Personalization`
-  - Approaches: `Planning`
+  - Keywords: `Social Context` · `Belief` · `Intention` · `User/Partner Modeling`
+  - Implemented: `State Prediction` · `State Tracking`
+  - Evaluated: `State Understanding` · `State Prediction` · `Interaction Outcomes`
+  - Horizon: `Multi-turn`
 - [SocialEval: Evaluating Social Intelligence of Large Language Models](https://aclanthology.org/2025.acl-long.1496/)
   - Publisher: `ACL 2025`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Social Perception` · `User/Partner Modeling`
+  - Evaluated: `Interaction Outcomes` · `State Understanding`
   - Code: [GitHub / Project](https://github.com/thu-coai/SocialEval)
 - [The Discordance Between Embedded Ethics and Cultural Inference in Large Language Models](https://aclanthology.org/2025.emnlp-main.743/)
   - Publisher: `EMNLP 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Social Context` · `User/Partner Modeling` · `Culture` · `Norms & Morality`
-  - Approaches: `Supervised Learning`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Norms & Morality` · `Culture`
+  - Evaluated: `State Understanding`
+- [The transparency dilemma: How AI disclosure erodes trust](https://doi.org/10.1016/j.obhdp.2025.104405)
+  - Publisher: `OBHDP 2025`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust` · `Social Perception`
+  - Evaluated: `State Understanding`
 - [Theory and Toolkits for User Simulation in the Era of Generative AI- User Modeling, Synthetic Data Generation, and System Evaluation](https://doi.org/10.1145/3726302.3731697)
   - Publisher: `SIGIR 2025`
   - Type: [Survey](INDEX.md#type-survey)
+  - Keywords: `User/Partner Modeling` · `Personalization`
   - Approaches: `User Simulation`
 - [Theory of Mind in Large Language Models- Assessment and Enhancement](https://aclanthology.org/2025.acl-long.1522/)
   - Publisher: `ACL 2025`
-  - Type: [Method](INDEX.md#type-method)
+  - Type: [Survey](INDEX.md#type-survey)
   - Keywords: `User/Partner Modeling`
-- [ToM-agent: Large Language Models as Theory of Mind Aware Generative Agents with Counterfactual Reflection](https://arxiv.org/abs/2501.15355)
-  - Publisher: `arXiv 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling`
-  - Approaches: `Planning`
 - [ToM-RL: Reinforcement Learning Unlocks Theory of Mind in Small LLMs](https://arxiv.org/abs/2504.01698)
   - Publisher: `arXiv 2025`
   - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling`
-  - Approaches: `RL` · `Supervised Learning`
+  - Keywords: `User/Partner Modeling` · `Belief`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/bigai-ai/ToM-R)
-- [ToM-SSI: Evaluating Theory of Mind in Situated Social Interactions](https://arxiv.org/abs/2509.05066)
-  - Publisher: `arXiv 2025`
-  - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling` · `Social Perception` · `Multi-party` · `Embodied`
 - [ToMATO: Verbalizing the Mental States of Role-Playing LLMs for Benchmarking Theory of Mind](https://arxiv.org/abs/2501.08838)
   - Publisher: `AAAI 2025`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling` · `Relationship & Role`
+  - Keywords: `User/Partner Modeling` · `Relationship & Role` · `Belief` · `Intention` · `Affect`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/nttmdlab-nlp/ToMATO)
 - [Towards Dynamic Theory of Mind- Evaluating LLM Adaptation to Temporal Evolution of Human States](https://aclanthology.org/2025.acl-long.1171/)
   - Publisher: `ACL 2025`
-  - Type: [Evaluation](INDEX.md#type-evaluation)
-  - Keywords: `User/Partner Modeling` · `Multi-party`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `User/Partner Modeling`
   - Evaluated: `State Tracking`
-  - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/GAIR-NLP/DynToM)
   - Preprint: [arXiv](https://arxiv.org/abs/2505.17663)
-- [Verbalized Bayesian Persuasion](https://arxiv.org/abs/2503.15477)
-  - Publisher: `arXiv 2025`
-  - Type: [Method](INDEX.md#type-method)
-  - Approaches: `Reward Modeling` · `RL`
 - [VinePPO: Refining Credit Assignment in RL Training of LLMs](https://arxiv.org/abs/2410.01679)
   - Publisher: `ICML 2025`
   - Type: [Method](INDEX.md#type-method)
   - Approaches: `RL`
   - Code: [GitHub / Project](https://github.com/McGill-NLP/VinePPO)
+- [WHoW- A Cross-domain Approach for Analysing Conversation Moderation](https://aclanthology.org/2025.naacl-long.105/)
+  - Publisher: `NAACL 2025`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Interaction Management` · `Relationship & Role` · `Multi-party`
+  - Evaluated: `State Understanding`
 - [World Models Should Prioritize the Unification of Physical and Social Dynamics](https://arxiv.org/pdf/2510.21219/)
   - Publisher: `NeurIPS 2025`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `Social Context`
-- [You need to MIMIC to get FAME- Solving Meeting Transcript Scarcity with Multi-Agent Conversations](https://arxiv.org/abs/2502.13001)
-  - Publisher: `arXiv 2025`
-  - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Social Context` · `Social Perception` · `Multi-party` · `Relationship & Role`
-  - Approaches: `User Simulation`
-- [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045)
-  - Publisher: `ICLR 2025`
-  - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Interaction Management`
-  - Approaches: `User Simulation`
-  - Code: [GitHub / Project](https://github.com/sierra-research/tau-bench)
 - [A Survey on LLM-based Conversational User Simulation](https://aclanthology.org/2026.eacl-long.200/)
   - Publisher: `EACL 2026`
   - Type: [Survey](INDEX.md#type-survey)
+  - Approaches: `User Simulation`
   - Preprint: [arXiv](https://arxiv.org/abs/2604.24977)
+- [Apologizing artificial intelligence: designing and evaluating effective AI apologies after errors](https://doi.org/10.1007/s00146-026-03067-w)
+  - Publisher: `AI & Society 2026`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust`
+  - Evaluated: `Interaction Outcomes`
 - [Better LLM Reasoning via Dual-Play](https://arxiv.org/abs/2511.11881v3)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `Self-play`
+  - Keywords: `Multi-party` · `Relationship & Role`
+  - Approaches: `RL` · `Self-play`
   - Code: [GitHub / Project](https://hcy123902.github.io/PasoDoble/)
 - [Beyond Fixed Psychological Personas: State Beats Trait, but Language Models are State-Blind](https://arxiv.org/abs/2601.15395)
   - Publisher: `arXiv 2026`
   - Type: [Dataset](INDEX.md#type-dataset)
-  - Keywords: `Affect` · `Personalization`
-  - Approaches: `Reward Modeling`
+  - Keywords: `User/Partner Modeling` · `Social Context` · `Relationship & Role`
+  - Evaluated: `State Understanding`
+- [Cognitive World Model for Progressive BDI/E Trajectory Evaluation of Conversational Agents](https://arxiv.org/abs/2606.29495)
+  - Publisher: `arXiv 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Belief` · `Intention` · `Affect` · `User/Partner Modeling`
+  - Implemented: `State Tracking` · `State Prediction`
+  - Evaluated: `Response Simulation` · `State Understanding` · `State Tracking`
+  - Approaches: `Supervised Learning`
+  - Horizon: `Multi-turn`
 - [DialToM: A Theory of Mind Benchmark for Forecasting State-Driven Dialogue Trajectories](https://arxiv.org/abs/2604.20443)
   - Publisher: `arXiv 2026`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `User/Partner Modeling` · `Social Context`
-  - Approaches: `Supervised Learning`
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `State Understanding` · `Behavior Prediction`
+- [DiscoverLLM: From Executing Intents to Discovering Them](https://arxiv.org/abs/2602.03429)
+  - Publisher: `arXiv 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Intention` · `User/Partner Modeling`
+  - Implemented: `Adaptation` · `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes` · `State Understanding`
+  - Approaches: `User Simulation` · `Supervised Learning`
+  - Horizon: `Multi-turn`
 - [Does Theory of Mind Improvement Really Benefit Human-AI Interactions? Empirical Findings from Interactive Evaluations](https://aclanthology.org/2026.findings-acl.2125/)
   - Publisher: `Findings ACL 2026`
   - Type: [Evaluation](INDEX.md#type-evaluation)
   - Keywords: `User/Partner Modeling`
   - Evaluated: `Interaction Outcomes`
   - Preprint: [arXiv](https://arxiv.org/abs/2605.15205)
-- [Flipping the Dialogue: Training and Evaluating User Language Models](https://arxiv.org/abs/2510.06552)
-  - Publisher: `ICLR 2026`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Approaches: `User Simulation` · `Supervised Learning`
+- [Dynamic Theory of Mind as a Temporal Memory Problem: Evidence from Large Language Models](https://arxiv.org/abs/2603.14646)
+  - Publisher: `arXiv 2026`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Belief` · `Social Memory`
+  - Evaluated: `State Tracking` · `State Understanding` · `State Prediction`
   - Horizon: `Multi-turn`
-  - Code: [GitHub / Project](https://huggingface.co/microsoft/UserLM-8b)
 - [From Individual to Society: A Survey on Social Simulation Driven by Large Language Model-based Agents](https://doi.org/10.1145/3800683)
   - Publisher: `CSUR 2026`
   - Type: [Survey](INDEX.md#type-survey)
-  - Keywords: `Social Context` · `Multi-party`
-  - Code: [GitHub / Project](https://github.com/FudanDISC/SocialAgent)
-- [Goal Alignment in LLM-Based User Simulators for Conversational AI](https://aclanthology.org/2026.tacl-1.38/)
-  - Publisher: `TACL 2026`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
-  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Keywords: `Multi-party`
   - Approaches: `User Simulation`
-  - Horizon: `Multi-turn`
-  - Code: [GitHub / Project](https://github.com/Shuhaibm/user_simulator_goal_alignment)
-  - Preprint: [arXiv](https://arxiv.org/abs/2507.20152)
+  - Code: [GitHub / Project](https://github.com/FudanDISC/SocialAgent)
+- [Give AI a Second Chance: Unraveling How User Feedback Repairs Trust in Human-LLM Conversational Interactions](https://aisel.aisnet.org/jais_preprints/262/)
+  - Publisher: `JAIS 2026`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust` · `User/Partner Modeling`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
 - [HumanLLM: Towards Personalized Understanding and Simulation of Human Nature](https://arxiv.org/abs/2601.15793)
   - Publisher: `arXiv 2026`
-  - Type: [Method](INDEX.md#type-method)
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
   - Keywords: `User/Partner Modeling` · `Personalization`
-  - Approaches: `Supervised Learning`
+  - Evaluated: `Behavior Prediction` · `State Understanding` · `Response Simulation`
+  - Approaches: `Supervised Learning` · `User Simulation`
 - [HumanLM: Simulating Users with State Alignment Beats Response Imitation](https://proceedings.mlr.press/v306/wu26k.html)
   - Publisher: `ICML 2026`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Personalization`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Keywords: `User/Partner Modeling` · `Belief` · `Affect`
+  - Implemented: `State-conditioned Decision`
   - Evaluated: `Response Simulation`
-  - Approaches: `RL`
+  - Approaches: `RL` · `User Simulation`
   - Preprint: [arXiv](https://arxiv.org/abs/2603.03303)
 - [Infusing Theory of Mind into Socially Intelligent LLM Agents](https://arxiv.org/abs/2509.22887)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `User/Partner Modeling` · `Relationship & Role`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `Planning`
-  - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/eujhwang/toma)
+- [Intent Speaks Louder: Controllable User Simulation Beyond Response Imitation](https://arxiv.org/abs/2608.09420)
+  - Publisher: `arXiv 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Intention` · `User/Partner Modeling`
+  - Implemented: `State-conditioned Decision`
+  - Evaluated: `State Understanding` · `Response Simulation`
+  - Approaches: `Supervised Learning` · `RL`
+  - Horizon: `Multi-turn`
+- [Interaction Context Often Increases Sycophancy in LLMs](https://doi.org/10.1145/3772318.3791915)
+  - Publisher: `CHI 2026`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `Personalization` · `Preference` · `User/Partner Modeling`
+  - Evaluated: `State Understanding`
+  - Preprint: [arXiv](https://arxiv.org/abs/2509.12517)
 - [Large language model psychometrics- A systematic review of evaluation, validation, and enhancement](https://arxiv.org/abs/2505.08245)
   - Publisher: `arXiv 2026`
   - Type: [Survey](INDEX.md#type-survey)
+  - Keywords: `Relationship & Role` · `Norms & Morality`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/valuebyte-ai/Awesome-LLM-Psychometrics)
+- [Learning How and What to Memorize: Cognition-Inspired Two-Stage Optimization for Evolving Memory](https://aclanthology.org/2026.acl-long.2084/)
+  - Publisher: `ACL 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `Personalization` · `Preference` · `User/Partner Modeling`
+  - Implemented: `Adaptation`
+  - Evaluated: `Memory` · `State Tracking`
+  - Approaches: `RL` · `Supervised Learning`
+  - Horizon: `Multi-turn`
+- [Learning User Simulators with Turing Rewards](https://arxiv.org/abs/2606.19336)
+  - Publisher: `arXiv 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Response Simulation`
+  - Approaches: `RL` · `Reward Modeling`
 - [Let’s Put Ourselves in Sally’s Shoes: Shoes-of-Others Prefilling Improves Theory of Mind in Large Language Models](https://aclanthology.org/2026.findings-eacl.6/)
   - Publisher: `Findings EACL 2026`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `User/Partner Modeling`
-  - Approaches: `Planning`
+  - Evaluated: `State Understanding`
+- [MatrAIx: Simulating the World with 8.3 Billion Persona Agents](https://arxiv.org/abs/2608.04205)
+  - Publisher: `arXiv 2026`
+  - Type: [System](INDEX.md#type-system)
+  - Keywords: `User/Partner Modeling` · `Personalization`
+  - Implemented: `State Prediction`
+  - Evaluated: `State Understanding` · `Behavior Prediction`
+  - Approaches: `User Simulation`
 - [MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent](https://arxiv.org/abs/2507.02259)
   - Publisher: `ICLR 2026`
   - Type: [Method](INDEX.md#type-method)
@@ -1573,70 +2319,126 @@ Expand a scene to view papers, publication details and keywords.
 - [Mental World Modeling](https://arxiv.org/abs/2607.27201)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context`
-  - Implemented: `State Prediction`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention` · `Affect` · `Norms & Morality`
+  - Implemented: `State Tracking` · `State Prediction` · `State-conditioned Decision`
   - Evaluated: `Behavior Prediction`
+  - Approaches: `Planning`
+- [Mind the Sim2Real Gap in User Simulation for Agentic Tasks](https://arxiv.org/abs/2603.11245)
+  - Publisher: `arXiv 2026`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Response Simulation`
+  - Approaches: `User Simulation`
+  - Horizon: `Multi-turn`
 - [Mind2Dialogue: Training Human-Aware Language Models by Simulating User Mental States](https://arxiv.org/abs/2609.15972)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Personalization`
-  - Implemented: `State Tracking`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention` · `Personalization`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `State Understanding` · `Interaction Outcomes`
   - Approaches: `User Simulation` · `Supervised Learning`
-  - Horizon: `Longitudinal`
+  - Horizon: `Multi-turn`
+- [MindWorldBench: Evaluating Mental-State-to-Behavior Reasoning in Image-to-Video Generation](https://arxiv.org/abs/2609.39147)
+  - Publisher: `arXiv 2026`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `Belief` · `Intention`
+  - Evaluated: `State Understanding` · `Behavior Prediction` · `State-conditioned Decision`
 - [MME-Emotion: A Holistic Evaluation Benchmark for Emotional Intelligence in Multimodal Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/50d277e84b2bcbaadcd84548a87e8cc4-Abstract-Conference.html)
   - Publisher: `ICLR 2026`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Affect` · `Social Perception` · `Multi-party`
+  - Keywords: `Affect` · `Social Perception`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://github.com/QwenAudio/MME-Emotion)
 - [One Model, All Roles- Multi-Turn, Multi-Agent Self-Play Reinforcement Learning for Conversational Social Intelligence](https://arxiv.org/abs/2602.03109)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Affect` · `Interaction Management` · `Multi-party` · `Norms & Morality` · `Relationship & Role`
+  - Keywords: `Multi-party` · `Norms & Morality`
+  - Evaluated: `Interaction Outcomes`
   - Approaches: `RL` · `Self-play`
   - Horizon: `Multi-turn`
 - [PIVOTSBench- Evaluating Fine-Grained Interpersonal Relationship Reasoning in Multimodal Large Language Models](https://arxiv.org/abs/2606.23092)
   - Publisher: `arXiv 2026`
   - Type: [Benchmark](INDEX.md#type-benchmark)
-  - Keywords: `Social Perception` · `Social Context` · `Relationship & Role`
+  - Keywords: `Relationship & Role` · `Social Perception`
+  - Evaluated: `State Understanding`
+- [Proactive Dialogue Policy Optimization via Cognitive-State Transition](https://arxiv.org/abs/2609.34948)
+  - Publisher: `arXiv 2026`
+  - Type: [Method](INDEX.md#type-method)
+  - Keywords: `User/Partner Modeling` · `Affect`
+  - Implemented: `State Tracking` · `State-conditioned Decision`
+  - Evaluated: `State Prediction` · `Response Simulation` · `Interaction Outcomes`
+  - Approaches: `User Simulation` · `RL`
+  - Horizon: `Multi-turn`
+- [Quantifying the Utility of User Simulators for Building Collaborative LLM Assistants](https://arxiv.org/abs/2605.09808)
+  - Publisher: `arXiv 2026`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Interaction Outcomes`
+  - Approaches: `RL` · `User Simulation`
 - [Reality vs Counterfactual- Multi-World Contrastive Reinforcement Learning for Enhancing MLLM’s Theory of Mind in Egocentric Videos](https://ojs.aaai.org/index.php/AAAI/article/view/37162)
   - Publisher: `AAAI 2026`
   - Type: [Method](INDEX.md#type-method)
   - Keywords: `User/Partner Modeling` · `Embodied`
-- [ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory](https://proceedings.iclr.cc/paper_files/paper/2026/hash/980ea04d23d1f6908964eba2a74afe45-Abstract-Conference.html)
-  - Publisher: `ICLR 2026`
-  - Type: [Method](INDEX.md#type-method)
-  - Approaches: `Self-play`
-  - Code: [GitHub / Project](https://github.com/google-research/reasoning-bank)
-- [Small Agents, Big Gains: Journey-Aware and Critic-Guided Simulation for Long-Horizon Shopping Dialogues](https://aclanthology.org/2026.acl-industry.39/)
-  - Publisher: `ACL Industry 2026`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management` · `Personalization`
-  - Approaches: `User Simulation` · `Reward Modeling`
+  - Evaluated: `State Understanding`
+  - Approaches: `RL`
+- [RealUserSim: Bridging the Reality Gap in Agent Benchmarking via Grounded User Simulation](https://arxiv.org/abs/2605.20204)
+  - Publisher: `arXiv 2026`
+  - Type: [System](INDEX.md#type-system)
+  - Keywords: `User/Partner Modeling`
+  - Implemented: `Adaptation`
+  - Evaluated: `Response Simulation` · `Interaction Outcomes`
+  - Approaches: `User Simulation`
+- [SimEval-IR: A Unified Toolkit and Benchmark Suite for Evaluating User Simulators and Search Sessions](https://doi.org/10.1145/3805712.3808635)
+  - Publisher: `SIGIR 2026`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Behavior Prediction` · `Interaction Outcomes`
+  - Approaches: `User Simulation`
+  - Preprint: [arXiv](https://arxiv.org/abs/2604.27878)
+- [The Personalization Trap: How User Memory Alters Emotional Reasoning in LLMs](https://aclanthology.org/2026.acl-short.43)
+  - Publisher: `ACL Short 2026`
+  - Type: [Evaluation](INDEX.md#type-evaluation)
+  - Keywords: `User/Partner Modeling` · `Social Context`
+  - Evaluated: `State Understanding` · `State-conditioned Decision`
 - [Toward Evaluative Thinking: Meta-Policy Optimization with Evolving Reward Models](https://arxiv.org/pdf/2504.20157)
   - Publisher: `ICLR 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Approaches: `Reward Modeling`
+  - Implemented: `Adaptation`
+  - Approaches: `RL` · `Reward Modeling`
+- [Towards Real-world Human Behavior Simulation: Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior Traces](https://arxiv.org/abs/2604.08362)
+  - Publisher: `arXiv 2026`
+  - Type: [Benchmark](INDEX.md#type-benchmark)
+  - Keywords: `User/Partner Modeling`
+  - Evaluated: `Behavior Prediction` · `Response Simulation`
+  - Approaches: `User Simulation`
+  - Horizon: `Longitudinal`
 - [TreeSearch for LLM Agent Reinforcement Learning](https://arxiv.org/abs/2509.21240)
   - Publisher: `ICLR 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `Interaction Management`
   - Approaches: `RL` · `Planning`
   - Horizon: `Multi-turn`
   - Code: [GitHub / Project](https://github.com/AMAP-ML/Tree-GRPO)
+- [Trust in Generative AI for Health Information Consumption and the Effect of Learned Dependency: An Experimental Investigation](https://arxiv.org/abs/2606.20605)
+  - Publisher: `arXiv 2026`
+  - Type: [Empirical Study](INDEX.md#type-empirical-study)
+  - Keywords: `Trust` · `User/Partner Modeling`
+  - Evaluated: `State Understanding`
 - [UserHarness- Harnessing User Minds for Stronger Agent Theory-of-Mind](https://arxiv.org/abs/2605.27721)
   - Publisher: `arXiv 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling`
+  - Keywords: `User/Partner Modeling` · `Belief` · `Intention`
+  - Evaluated: `State Understanding`
 - [UserLM-R1: Modeling Human Reasoning in User Language Models with Multi-Reward Reinforcement Learning](https://arxiv.org/abs/2601.09215)
   - Publisher: `arXiv 2026`
-  - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling` · `Social Context` · `Relationship & Role`
-  - Approaches: `RL` · `Supervised Learning`
+  - Type: [User Simulator](INDEX.md#type-user-simulator)
+  - Keywords: `User/Partner Modeling` · `Intention` · `Relationship & Role`
+  - Implemented: `State-conditioned Decision`
+  - Approaches: `Supervised Learning` · `RL` · `User Simulation`
 - [Video-Only ToM- Enhancing Theory of Mind in Multimodal Large Language Models](https://arxiv.org/abs/2603.24484)
   - Publisher: `CVPR 2026`
   - Type: [Method](INDEX.md#type-method)
-  - Keywords: `User/Partner Modeling`
-  - Horizon: `Single-turn`
+  - Keywords: `User/Partner Modeling` · `Social Perception` · `Embodied`
+  - Evaluated: `State Understanding`
   - Code: [GitHub / Project](https://founce.github.io/VisionToM/)
 
 </details>
@@ -1659,6 +2461,8 @@ Expand a scene to view papers, publication details and keywords.
 ├── scripts/                   # Import, validation and generation
 └── tests/                     # Regression tests
 ```
+
+The [original-abstract audit](metadata/original_abstract_update.md) records source verification, reannotation coverage, link corrections and pending papers.
 
 ## 4 Contributing
 

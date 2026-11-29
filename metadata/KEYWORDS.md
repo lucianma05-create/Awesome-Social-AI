@@ -59,6 +59,10 @@ Additional **evaluation targets**: `State Understanding` (including snapshot/ret
 5. Every publication change should use the official landing page/year/venue, distinguishing main conference, Findings and Industry. Retain `preprint_url` optionally; `doi` is a bare identifier. Do not change stable IDs or existing note paths. Duplicate checks cover DOI, normalized title, publication URL and arXiv ID.
 6. The original v1 labels/evidence remain in `legacy_classification`; `primary_section` is historical only. `source: legacy_annotation` is permitted solely for preserved annotations, not as evidence for a new label. Migration is not a new full-text or independent human review. New functional annotations retain exact abstract quotes; see [taxonomy_migration.json](taxonomy_migration.json). [publication_audit.json](publication_audit.json) is a separate bibliographic audit.
 
+The [original-abstract audit](original_abstract_update.md) documents the latest source-backed reannotation pass. Updated records use verified publisher, preprint or author abstracts, preserve prior annotations in `classification_history`, and record original-source identity/version/hash in `abstract_provenance`. Each selected label has an exact abstract quote and character offsets. Unverified records retain their previous annotations and are listed separately in the audit; they must not be described as newly source-verified.
+
+[原始摘要重标记录](original_abstract_update.md)列出本轮核验范围与待处理论文。新版标注仅使用已核验的出版方、预印本或作者原始摘要，保留旧标注历史，并保存来源身份、版本、哈希以及逐标签引句与字符位置。未完成核验的论文保留原标注，不计入本轮已核验数量。
+
 ## Display / 展示
 
 ```text

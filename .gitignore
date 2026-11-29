@@ -10,3 +10,6 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# Local skill copy
+/social-ai-llm-keywords/

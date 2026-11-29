@@ -1,0 +1,4357 @@
+{
+  "run_at": "2026-11-28T14:35:20.841359+00:00",
+  "workflow": "paper identity → original abstract retrieval → assistant extraction → exact-quote/offset and catalogue validation",
+  "assistant_identifier": "codex-source-reannotation",
+  "verification_depth": "original_abstract_only; not independent human review or full-text verification",
+  "input_catalogue_sha256": "709a1135977e277842b330f0b0f130e9b93047244a4f3f154490e7f217fd1757",
+  "counts": {
+    "existing_papers": 278,
+    "verified_original_abstracts": 266,
+    "reannotated": 266,
+    "pending_unchanged": 12,
+    "new_papers": 0,
+    "corrected_paper_links": 4
+  },
+  "notes": [
+    "No old repository summary, tag_text or aggregator abstract was substituted when original-source retrieval failed.",
+    "Every selected classification has an exact quote and offsets in the stored original abstract; Unspecified horizon alone permits no evidence.",
+    "Existing abstract and annotation fields are preserved in classification_history; legacy_classification is unchanged.",
+    "Optional empty labels indicate insufficient support in the abstract, not proof of absence.",
+    "Published titles, years and venues were preserved; revised source titles are recorded in abstract_provenance.",
+    "Original abstract extraction does not independently validate the paper claims."
+  ],
+  "bibliographic_corrections": [
+    {
+      "paper_id": "disagreements-in-reasoning-how-a-model-s-thinking-process-dictates-per-2025",
+      "field": "paper_url",
+      "old": "https://arxiv.org/abs/2503.09999",
+      "new": "https://arxiv.org/abs/2509.21054",
+      "reason": "Original stored arXiv ID resolves to an unrelated paper; exact-title original paper recovered by targeted search."
+    },
+    {
+      "paper_id": "from-simulation-to-strategy-automating-personalized-interaction-planni-2025",
+      "field": "paper_url",
+      "old": "https://arxiv.org/abs/2502.13289",
+      "new": "https://arxiv.org/abs/2510.08621",
+      "reason": "Original stored arXiv ID resolves to an unrelated paper; exact-title original paper recovered by targeted search."
+    },
+    {
+      "paper_id": "persuasion-should-be-double-blind-a-multi-domain-dialogue-dataset-with-2025",
+      "field": "paper_url",
+      "old": "https://arxiv.org/abs/2501.10832",
+      "new": "https://arxiv.org/abs/2502.21297",
+      "reason": "Original stored arXiv ID resolves to an unrelated paper; exact-title original paper recovered by targeted search."
+    },
+    {
+      "paper_id": "verbalized-bayesian-persuasion-2025",
+      "field": "paper_url",
+      "old": "https://arxiv.org/abs/2503.15477",
+      "new": "https://arxiv.org/abs/2502.01587",
+      "reason": "Original stored arXiv ID resolves to an unrelated paper; exact-title original paper recovered by targeted search."
+    }
+  ],
+  "updated": [
+    {
+      "paper_id": "tomap-2025",
+      "source_url": "https://arxiv.org/abs/2505.22961",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "052406c2cf4a2220d70350b295f4902d3abdce12417d2227a38f0f4d912446e6",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2505.22961",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "sotopia-2024",
+      "source_url": "https://arxiv.org/abs/2310.11667",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "16bcecc0640998839d4cfb7bb098fa785e9eabe9ebe9b452093ff4a2aa3330df",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2310.11667",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "reinforcement-learning-of-cooperative-persuasive-dialogue-policies-usi-2014",
+      "source_url": "https://aclanthology.org/C14-1161.pdf",
+      "source_kind": "publisher_pdf",
+      "abstract_sha256": "5a999d0924958ecac41de4dce33b4d79f4d8f8cb734e9cca7dd0526beb843e0b",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "strategic-argumentation-dialogues-for-persuasion-framework-and-experim-2023",
+      "source_url": "https://arxiv.org/abs/2101.11870",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "cb5416b64f04e3f8285ae7f4c0852afe23140b02bd99f7be112b0459e6e3c5fd",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2101.11870",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "improving-language-model-negotiation-with-self-play-and-in-context-lea-2023",
+      "source_url": "https://arxiv.org/abs/2305.10142",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "20d1282d339b7c7c5317d816f695c4242d4c93f72a2e3f86fe78907ed037c79e",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2305.10142",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "implemented_capabilities"
+      ]
+    },
+    {
+      "paper_id": "plug-and-play-policy-planner-for-llm-powered-dialogue-agents-2024",
+      "source_url": "https://arxiv.org/abs/2311.00262",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "8b3bb02ceb82b5717c90fe71d6bdf742e3e01a4ec44fb0b3fc4922ed100c3aec",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2311.00262",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "how-johnny-can-persuade-llms-to-jailbreak-them-rethinking-persuasion-t-2024",
+      "source_url": "https://aclanthology.org/2024.acl-long.773/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "fc6b0413ae7618c6841e08e0b23a502af2e3c1f6d7f184f426d7865f686987d7",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.acl-long.773"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "measuring-bargaining-abilities-of-llms-a-benchmark-and-a-buyer-enhance-2024",
+      "source_url": "https://aclanthology.org/2024.findings-acl.213/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "c5715def84811edc3873d7885c4339a94db4fdb785a54fd925190f8c4726ae42",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.findings-acl.213"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "negotiationtom-a-benchmark-for-stress-testing-machine-theory-of-mind-o-2024",
+      "source_url": "https://aclanthology.org/2024.findings-emnlp.244/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "ec318c775941903d015f52c1363bdb9bc1ba4a2130babbb0278a82132a3cc628",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.findings-emnlp.244"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "debating-with-more-persuasive-llms-leads-to-more-truthful-answers-2024",
+      "source_url": "https://proceedings.mlr.press/v235/khan24a.html",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "5b459675988f581b961f71ebfc1c596afdc8e7ea6666e15b776a13cb3f246202",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "cooperation-competition-and-maliciousness-llm-stakeholders-interactive-2024",
+      "source_url": "https://papers.nips.cc/paper_files/paper/2024/hash/984dd3db213db2d1454a163b65b84d08-Abstract-Datasets_and_Benchmarks_Track.html",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "c97d4aabe6cbfd0fda70a2adeae7132ab594b25586ae2d64e0bad69017f0fdf3",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.52202/079017-2658"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "durably-reducing-conspiracy-beliefs-through-dialogues-with-ai-2025",
+      "source_url": "https://marketing.wharton.upenn.edu/wp-content/uploads/2024/08/David-Rand-Paper_Durably-reducing-conspiracy-beliefs-through-dialogues-with-AI-Full-manuscript-RR-Science-Preprint-1.pdf",
+      "source_kind": "author_pdf",
+      "abstract_sha256": "6b39f5737a0def879be1805a775ce10982b8dfda4201777b60d39b572b17cec8",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "battling-against-tough-resister-strategy-planning-with-adversarial-gam-2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.184/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "735af84722bec3a3f6272faef0fc38f4d97eac5d179edb1a061b824862aede47",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-long.184"
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "human-choice-prediction-in-language-based-persuasion-games-simulation-2025",
+      "source_url": "https://aclanthology.org/2025.tacl-1.46/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "994401470473816c1ee727c113d2fcb0b477a48682e640123c3c854d67f57cff",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.1162/tacl.a.16"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "enhancing-llm-based-persuasion-simulations-with-cultural-and-speaker-s-2025",
+      "source_url": "https://aclanthology.org/2025.findings-emnlp.808/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "39cb15436ae5f384cab50c3709e0854ccfbc9bc7fc72294b8c978a0c75cf9a97",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-emnlp.808"
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "enhancing-persuasive-dialogue-agents-by-synthesizing-cross-disciplinar-2025",
+      "source_url": "https://aclanthology.org/2025.emnlp-industry.158/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "ea27d48756c1f250f5196356392518906e4d8a262ba39ddc11661c861feb05b3",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.emnlp-industry.158"
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "teaching-models-to-balance-resisting-and-accepting-persuasion-2025",
+      "source_url": "https://aclanthology.org/2025.naacl-long.412/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "a3ed5e07b50678fc84885fa391d37b6d2093101c336afb379f31d0bffe13e0fb",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.naacl-long.412"
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "llm-can-be-a-dangerous-persuader-empirical-study-of-persuasion-safety-2025",
+      "source_url": "https://arxiv.org/abs/2504.10430",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "eff36f914123a665449d346e7d7d0d39196094f21a7df8b2e0dffa8829b8f4db",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2504.10430",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "principles-synthetic-strategy-memory-for-proactive-dialogue-agents-2025",
+      "source_url": "https://arxiv.org/abs/2509.17459",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "42cd081b59d959138945243fd1e758a95911ac17eb12995f1e7c53e7db1ba320",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2509.17459",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "persuade-me-if-you-can-a-framework-for-evaluating-persuasion-effective-2025",
+      "source_url": "https://arxiv.org/abs/2503.01829",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "355767e891c9934203e89de69408bc05b11815790f504a8f9e16ce4172f59a5c",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2503.01829",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "simulation-free-hierarchical-latent-policy-planning-for-proactive-dial-2025",
+      "source_url": "https://arxiv.org/abs/2412.14584",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "51003ffaeda0c179b4335e447c288d5460c1a3011b88488d7ed5cb18b6b66d64",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2412.14584",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "epo-explicit-policy-optimization-for-strategic-reasoning-in-llms-via-r-2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.747/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "1ef729d52c4cf4ae3729177f027c22d6a1b012088b24fa9232cb95dc2c3ec64d",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-long.747"
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "disagreements-in-reasoning-how-a-model-s-thinking-process-dictates-per-2025",
+      "source_url": "https://arxiv.org/abs/2509.21054",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "c5eb649a4f8de9863f883a9d94415c71ba0801f4c64610ad9ba4a6ecc238c10c",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2509.21054",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "from-simulation-to-strategy-automating-personalized-interaction-planni-2025",
+      "source_url": "https://arxiv.org/abs/2510.08621",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "e4c934f9f218abfd00e678f02deddf8aaf1eae8884ed59932c4211f8f30079e9",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2510.08621",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "persuasion-should-be-double-blind-a-multi-domain-dialogue-dataset-with-2025",
+      "source_url": "https://arxiv.org/abs/2502.21297",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "ef32269e114be92a212e7fbc753d41f634a0a30430b01a076a2a259778ba2921",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2502.21297",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "verbalized-bayesian-persuasion-2025",
+      "source_url": "https://arxiv.org/abs/2502.01587",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "6c5e8c2d08ec1812983834c72b7b1150779eb3a27bc1b20b5de57a952629b076",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2502.01587",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "persuasion-dynamics-in-llms-investigating-robustness-and-adaptability-2025",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.81/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "79ac2d4540f76ebb0a094d3db3521ee2fd3a7adbcadb5c3775165b37c0cabc22",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.emnlp-main.81"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "profiling-llm-copyright-infringement-risks-under-adversarial-persuasiv-2025",
+      "source_url": "https://aclanthology.org/2025.findings-emnlp.855/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "de8059d6a40251c8d4698d6d90e3e3e97ca022617f514d15ea460602932e0fba",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-emnlp.855"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "persuasive-conversational-agents-for-environmental-sustainability-a-su-2025",
+      "source_url": "https://re.public.polimi.it/retrieve/3fd43910-46f4-4cc3-bcb1-b8f1e55d1b84/3774751.pdf",
+      "source_kind": "author_pdf",
+      "abstract_sha256": "94ee9520632508ac31f9cbc61c6d42ad13249e26e07abdf363fd062d195244e7",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": []
+    },
+    {
+      "paper_id": "astro-automatic-strategy-optimization-for-non-cooperative-dialogues-2025",
+      "source_url": "https://aclanthology.org/2025.findings-acl.22/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "48dba31e75c04c853b7d7679d3b647841bc27dbd6e0607bb8c61186e3c797f4e",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-acl.22"
+      },
+      "changed_facets": [
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "one-model-all-roles-multi-turn-multi-agent-self-play-reinforcement-lea-2026",
+      "source_url": "https://arxiv.org/abs/2602.03109",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "105ffa2826f4e69ab6da642279a51c3723476f0159fa63c82c6138b1db30017a",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2602.03109",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "personality-aware-reinforcement-learning-for-persuasive-dialogue-with-2026",
+      "source_url": "https://arxiv.org/abs/2601.06877",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "23219684736aafc0f7f6e75ce2486e77f89eade0f95f75e843a92dae7734b34c",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2601.06877",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "rebuttalagent-strategic-persuasion-in-academic-rebuttal-via-theory-of-2026",
+      "source_url": "https://arxiv.org/abs/2601.15715",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "2ad9caa2d7583392ee53795b7c70bbec0a5f3fbc165a3600ad670bdf63c24601",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2601.15715",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "towards-strategic-persuasion-with-language-models-2026",
+      "source_url": "https://arxiv.org/abs/2509.22989v2",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "fea83155f1d732eaf79cf2dc025de3d26125d7fc35a53c5932d6056693c6bb8c",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2509.22989",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "metro-towards-strategy-induction-from-expert-dialogue-transcripts-for-2026",
+      "source_url": "https://arxiv.org/abs/2604.11427v3",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "6d85243508eb0d56814a8a1ab8ddd0a899da4de4aa8590c19b67a4d88bc9d58f",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2604.11427",
+        "observed_doi": null
+      },
+      "changed_facets": []
+    },
+    {
+      "paper_id": "strategic-planning-and-rationalizing-on-trees-make-llms-better-debater-2026",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ee3ce0121939f42098cdefd3ea025bf1-Abstract-Conference.html",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "15273893a1faea59e879f2a0d20f1e2a081c1f526135301309b0af9146977e37",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "towards-emotional-support-dialog-systems-2021",
+      "source_url": "https://aclanthology.org/2021.acl-long.269/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "911a8f62bb567a8288da51095ea5d78e8f2657451b7e01c1137f694ae04b0307",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2021.acl-long.269"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "characterchat-learning-towards-conversational-ai-with-personalized-soc-2023",
+      "source_url": "https://arxiv.org/abs/2308.10278",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "2abfb6a6c94111115d48618be3cb28a89163d6537199d3c703b4ab5465a0f573",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2308.10278",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "soulchat-improving-llms-empathy-listening-and-comfort-abilities-throug-2023",
+      "source_url": "https://aclanthology.org/2023.findings-emnlp.83/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "d6c0bdc4eba7edd8c37b78919d055ab62c971b2193ca71b51620e30c28a14442",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2023.findings-emnlp.83"
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "transesc-smoothing-emotional-support-conversation-via-turn-level-state-2023",
+      "source_url": "https://aclanthology.org/2023.findings-acl.420/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "9fecb5fb32d2536e90cda967e36904c3b2be4f613971418513916dd51823168b",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2023.findings-acl.420"
+      },
+      "changed_facets": [
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "emobench-evaluating-the-emotional-intelligence-of-large-language-model-2024",
+      "source_url": "https://arxiv.org/abs/2402.12071",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "e36fb4d001eef82265d63bf9d244582801285aa37b52130f3ff18523e576aa32",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2402.12071",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "can-large-language-models-be-good-emotional-supporter-mitigating-prefe-2024",
+      "source_url": "https://aclanthology.org/2024.acl-long.813/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "f81a4574548678e2c02f932f099d06726180f8e42ef02cb44451e4b2f5abd320",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.acl-long.813"
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "escot-towards-interpretable-emotional-support-dialogue-systems-2024",
+      "source_url": "https://aclanthology.org/2024.acl-long.723/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "a7367329c8b5f96dd9e6921ae52061cd04b8162f992a7eabb75be803076795e6",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.acl-long.723"
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "echo-n1-affective-rl-frontier-2025",
+      "source_url": "https://arxiv.org/abs/2512.00344v1",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "5af06b395b898e7326e8d455dd59e6c0cdea19bd9b0cce18d9c137183a9b55af",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2512.00344",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "psydt-using-llms-to-construct-the-digital-twin-of-psychological-counse-2025",
+      "source_url": "https://arxiv.org/abs/2412.13660",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "ab94dd31fb2732eda74d672c616cc0d1fcc5397cc3932f160ec31721e017ad56",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2412.13660",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "psydial-a-large-scale-long-term-conversational-dataset-for-mental-heal-2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.1049/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "38baa1a4f604526a932918b5de79bba6325c19434422a2c2106732edda3ec0b7",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-long.1049"
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "reinforcement-learning-with-verifiable-emotion-rewards-for-empathetic-2025",
+      "source_url": "https://arxiv.org/abs/2507.03112v1",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "5ec834000048c91c61b640122a806a9aa38653ba0ee12a4013cbd129e281d079",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2507.03112",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "sage-steering-and-refining-dialog-generation-with-state-action-augment-2025",
+      "source_url": "https://arxiv.org/abs/2503.03040",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "7c5fd40167951348e72e1e091282bc026bafe4c0fd08c8ee93b6668499678304",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2503.03040",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "beyond-verbal-cues-emotional-contagion-graph-network-for-causal-emotio-2025",
+      "source_url": "https://aclanthology.org/2025.findings-acl.88/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "a65999e52271bea924db7d095e9557ba11d474bf07b71efe661ec616acc5dd37",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-acl.88"
+      },
+      "changed_facets": [
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "chain-of-strategy-optimization-makes-large-language-models-better-emot-2025",
+      "source_url": "https://arxiv.org/abs/2503.05362",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "5c1a26daddcc584bfb4e211e91d6a520825d048c4f339a3208c5dc7069736d31",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2503.05362",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "customizing-emotional-support-how-do-individuals-construct-and-interac-2025",
+      "source_url": "https://arxiv.org/abs/2504.12943",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "72eeec7195649465bebe40ddbb9489b43d21adfffa030274ef2173f57398fd17",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2504.12943",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "emodynamix-emotional-support-dialogue-strategy-prediction-by-modelling-2025",
+      "source_url": "https://aclanthology.org/2025.naacl-long.81/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "58b8d51ecaac5e929ed4907e0c9a0ff7f0485a1206653d823f5a1f470d03c847",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.naacl-long.81"
+      },
+      "changed_facets": [
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "affective-flow-language-model-for-emotional-support-conversation-2026",
+      "source_url": "https://arxiv.org/abs/2602.08826v1",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "e447e4d437c9f0f176aa56320ad9cebae55d7a889680a2387f8284dbc75d2680",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2602.08826",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "empa-evaluating-persona-aligned-empathy-as-a-process-2026",
+      "source_url": "https://arxiv.org/abs/2603.00552",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "0187891ac6522de29056ff3793d4e2b69eeaa9b167c774c18c29823afbcf2aaf",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2603.00552",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "you-never-know-a-person-you-only-know-their-defenses-detecting-levels-2026",
+      "source_url": "https://aclanthology.org/2026.findings-acl.708/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "45b1a85b5b09fb955e90699bd3deec6297e75d16e423b7fcc423c0c9336b4a57",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2026.findings-acl.708"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "towards-conversational-recommendation-over-multi-type-dialogs-2020",
+      "source_url": "https://arxiv.org/abs/2005.03954",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "af623b0b33203caee322763991c73cc8df92768166939ebfa59cf4bf94be668b",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2005.03954",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "revcore-review-augmented-conversational-recommendation-2021",
+      "source_url": "https://arxiv.org/abs/2106.00957",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "ea93194b46f87a0fe3dcf856e9d75108c6abc62f5b572a7654b1941acfb31dd4",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2106.00957",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "improving-conversational-recommendation-systems-via-counterfactual-dat-2023",
+      "source_url": "https://arxiv.org/abs/2306.02842",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "230a1e80cec2fcc56bd91c2e6b2fe8a8d09b180ce982ae2ea17c9efe2bb88374",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2306.02842",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "rethinking-the-evaluation-for-conversational-recommendation-in-the-era-2023",
+      "source_url": "https://aclanthology.org/2023.emnlp-main.621/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "ad7b92e18fa8492efc48b70c24583d2405cb64e6f490507d8e7c20d470cb78cf",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2023.emnlp-main.621"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "large-language-models-as-zero-shot-conversational-recommenders-2023",
+      "source_url": "https://arxiv.org/abs/2308.10053",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "11699bfa2de1b8fcf5b670a82ccca075fdc608b28d080d81d827d458e2281067",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2308.10053",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "beyond-persuasion-towards-conversational-recommender-system-with-credi-2024",
+      "source_url": "https://aclanthology.org/2024.findings-emnlp.247/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "3c12fb8fbf03c42b2a61efedc6172d966d9679722d2b9d96f53af7f9d9f42788",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.findings-emnlp.247"
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "how-reliable-is-your-simulator-analysis-on-the-limitations-of-current-2024",
+      "source_url": "https://arxiv.org/abs/2403.16416",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "77648fca5d76cb5ba705b763a658347e8f76668cd28e3ba2e8c94d852a2912d0",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2403.16416",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "llm-redial-a-large-scale-dataset-for-conversational-recommender-system-2024",
+      "source_url": "https://aclanthology.org/2024.findings-acl.529/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "e8913cf5dc7c29a751adb28b40a67d64ee4684a6e12d136586c6d418c5806011",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.findings-acl.529"
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "reindex-then-adapt-improving-large-language-models-for-conversational-2024",
+      "source_url": "https://arxiv.org/abs/2405.12119",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "f5aa9cdf554bc3e1e4a2485a20a9ce75d7bf1348e8cf57ff7aa8277978b30b64",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2405.12119",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "pearl-a-review-driven-persona-knowledge-grounded-conversational-recomm-2024",
+      "source_url": "https://aclanthology.org/2024.findings-acl.65/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "184bd13f5604d126c2088e6ba450cd7bc3af7c841ac4795893ab5415ec26f3bf",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.findings-acl.65"
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "mitigating-matthew-effect-multi-hypergraph-boosted-multi-interest-self-2024",
+      "source_url": "https://aclanthology.org/2024.emnlp-main.86/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "55cf13744df988c515125167390234372c12a90df30d423a2b6145f9160f7b55",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.emnlp-main.86"
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "broadening-the-view-demonstration-augmented-prompt-learning-for-conver-2024",
+      "source_url": "https://liziliao.github.io/papers/DCRS_SIGIR24.pdf",
+      "source_kind": "author_pdf",
+      "abstract_sha256": "7ce155b66e1a419aad441ceea052d8cfc8698efd9623deec1f795b3acf5b8278",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "a-causal-based-attribute-selection-strategy-for-conversational-recomme-2025",
+      "source_url": "https://repository.eduhk.hk/en/publications/a-causal-based-attribute-selection-strategy-for-conversational-re/",
+      "source_kind": "author_abstract",
+      "abstract_sha256": "74cf31cc94205be5241c9b25a86b1d90cf2a765e9a00b5989065ecb5a4ae4dc9",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.1109/tkde.2025.3543112"
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "bridging-conversational-and-collaborative-signals-for-conversational-r-2025",
+      "source_url": "https://arxiv.org/abs/2412.06949",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "955ab318bdbb5829613f592f223ccc8005d8fa8ae6705c45ee6d622bd9454e64",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2412.06949",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "collaborative-retrieval-for-large-language-model-based-conversational-2025",
+      "source_url": "https://arxiv.org/abs/2502.14137",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "28583ec7f1ce00590490ff1b350c9c601eb5c271571d57c44b0c92afd2656b86",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2502.14137",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "towards-efficient-conversational-recommendations-expected-value-of-inf-2025",
+      "source_url": "https://www.cse.cuhk.edu.hk/~cslui/PUBLICATION/WWW-25-Towards_Efficient_Conversation.pdf",
+      "source_kind": "author_pdf",
+      "abstract_sha256": "eebd3eb2bffbae9bf0b583dba682b2cdb2c726eda42efa6bdf91ae20bf803739",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "a-framework-for-generating-conversational-recommendation-datasets-from-2025",
+      "source_url": "https://arxiv.org/abs/2506.17285",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "b3348f4db1e9968bc1527f6eae3a5d9ddf789c38252f8a8840ef904482f7805c",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2506.17285",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "llm-based-conversational-recommendation-agents-with-collaborative-verb-2025",
+      "source_url": "https://aclanthology.org/2025.findings-emnlp.119/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "b9df61f45b0f25dbed69e8cb1e3ece8b3e15ce12d6543da8878f383e677c5277",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-emnlp.119"
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "towards-personalized-conversational-sales-agents-2025",
+      "source_url": "https://arxiv.org/abs/2504.08754",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "c3e8a5ef76c9b6e729564e1a5a00daa6eeddd1d0eecfc2a7f05bb9495a0b16d3",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2504.08754",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "empowering-retrieval-based-conversational-recommendation-with-contrast-2025",
+      "source_url": "https://aclanthology.org/2025.naacl-long.392/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "0e10375319e29aa7f124881d1c4bbba1e953bbb42c763e282244ed4d3c5b6069",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.naacl-long.392"
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "user-simulator-guided-multi-turn-preference-optimization-for-reasoning-2026",
+      "source_url": "https://arxiv.org/abs/2604.03671",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "522dd71b44a12f2ab9fa2028fa9732122da7b8f0d4de24a888b7cc836a0975bd",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2604.03671",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "rank-grpo-training-llm-based-conversational-recommender-systems-with-r-2026",
+      "source_url": "https://arxiv.org/abs/2510.20150",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "3fb5a6ff7e7b4da7e4ae54a3cea57d83a5b982b28d75e784a0ea9f3128a12964",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2510.20150",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "ai-chains-transparent-and-controllable-human-ai-interaction-by-chainin-2022",
+      "source_url": "https://arxiv.org/abs/2110.01691",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "eba8830532addad0f8e68a8eead98143b92f98d40cdd67b2ffead0978a2693bd",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2110.01691",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "building-cooperative-embodied-agents-modularly-with-large-language-mod-2024",
+      "source_url": "https://mlanthology.org/iclr/2024/zhang2024iclr-building/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "2493a24307d2a7eacacda8ac14ddf45dfa312685db1a7514e5e027881c965032",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "decision-oriented-dialogue-for-human-ai-collaboration-2024",
+      "source_url": "https://aclanthology.org/2024.tacl-1.50/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "160b2149b444954f1cb5e7353960aa62391c637b577c43a869e21bfa818e2f64",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.1162/tacl_a_00679"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "should-we-be-going-mad-a-look-at-multi-agent-debate-strategies-for-llm-2024",
+      "source_url": "https://arxiv.org/abs/2311.17371",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "34f9b162197ab85f2dbc639aea90028bf02bf375b2d7052358392867fe17ef2d",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2311.17371",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "your-co-workers-matter-evaluating-collaborative-capabilities-of-langua-2024",
+      "source_url": "https://aclanthology.org/2024.findings-acl.294/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "1dae1847babc50ec5f581aafdb9289c5f677226a4d06b40fe789351cc8fc08f8",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.findings-acl.294"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "exploring-collaboration-mechanisms-for-llm-agents-a-social-psychology-2024",
+      "source_url": "https://aclanthology.org/2024.acl-long.782/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "fd9ce82601315dea9daa2e22e180939275c7cb39fedf029c5775812f43115518",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.acl-long.782"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "metagpt-meta-programming-for-a-multi-agent-collaborative-framework-2024",
+      "source_url": "https://arxiv.org/abs/2308.00352",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "eb3d5292f3f66af8b65c2e346a1e54826d6f1a99d57eb3f3aa0fe6a997d76017",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2308.00352",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "cooperate-or-collapse-emergence-of-sustainable-cooperation-in-a-societ-2024",
+      "source_url": "https://arxiv.org/abs/2404.16698",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "66b6dd8051830c77ceb542631bf6bad433ba35f83f185ac13f3ec188a2631704",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2404.16698",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "playing-repeated-games-with-large-language-models-2025",
+      "source_url": "https://arxiv.org/abs/2305.16867",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "995e5e9122fb4fee7d0634bfdee4e2bfdd0c5722818565fd0534601d1c161e45",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2305.16867",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "bayesian-theory-of-mind-modeling-joint-belief-desire-attribution-2011",
+      "source_url": "https://web.mit.edu/9.s915/www/classes/theoryOfMind.pdf",
+      "source_kind": "author_pdf",
+      "abstract_sha256": "d2964e812d94cb61ad9f0c5bf4c79662ef93b91472ea4f03ca29d5cf6b4a7ed8",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "theory-of-mind-as-inverse-reinforcement-learning-2019",
+      "source_url": "https://cscl.yale.edu/docs/2019/ToM_as_IRL_2019.pdf",
+      "source_kind": "author_pdf",
+      "abstract_sha256": "aedad7879e7671840be4ed0e4f52172126fd05efe6a8fc4aa244ecd8a638f171",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "think-twice-perspective-taking-improves-large-language-models-theory-o-2024",
+      "source_url": "https://aclanthology.org/2024.acl-long.451/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "0ac0a0646e6506ae44672bed51df05a2870d9d7a50886a27379ed3dc86342dec",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.acl-long.451"
+      },
+      "changed_facets": [
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "machine-theory-of-mind-needs-machine-validation-2025",
+      "source_url": "https://aclanthology.org/2025.findings-acl.951/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "ad467f097bdc1ab50fdbd33e485c6ddc97090459d5e988d1e01f07f619a40edd",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-acl.951"
+      },
+      "changed_facets": [
+        "type"
+      ]
+    },
+    {
+      "paper_id": "theory-of-mind-in-large-language-models-assessment-and-enhancement-2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.1522/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "dac4044e9ce2bc2c843df343bb554bbbe1f73b308a4d129939d3aab12beff48c",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-long.1522"
+      },
+      "changed_facets": [
+        "type"
+      ]
+    },
+    {
+      "paper_id": "mindgames-do-large-language-models-have-a-planning-theory-of-mind-2025",
+      "source_url": "https://arxiv.org/abs/2507.16196v1",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "2458baa4d1654fa1808be0794fbd48148dab0f471016db8977b6471948f39a87",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2507.16196",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "modeling-the-mental-world-for-embodied-ai-a-comprehensive-review-2025",
+      "source_url": "https://arxiv.org/abs/2601.02378",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "7a3630a107a6a46d2dd9e0108d80ec7fb4a486464cb7cb794ded534476f8f315",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2601.02378",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "tom-agent-large-language-models-as-theory-of-mind-aware-generative-age-2025",
+      "source_url": "https://arxiv.org/abs/2501.15355",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "47e194e3e1b9bbbde5b3b5ae6eddbbc0603d3e38fd06f21245523db970a5ada8",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2501.15355",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "tom-rl-reinforcement-learning-unlocks-theory-of-mind-in-small-llms-2025",
+      "source_url": "https://arxiv.org/abs/2504.01698",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "4fe560b751faac34c172b05aa42f5a69b37ab967f98eb06c743b16d3c8b3f0ef",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2504.01698",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "overcoming-multi-step-complexity-in-multimodal-theory-of-mind-reasonin-2025",
+      "source_url": "https://arxiv.org/abs/2506.01301",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "db6c173094fe9795ff6d9240a8e40df46ed95e8986c238f885dea1b016b355f7",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2506.01301",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "autotom-scaling-model-based-mental-inference-via-automated-agent-model-2025",
+      "source_url": "https://arxiv.org/abs/2502.15676",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "7f825d7c4a22814838567471eeb5f798bd2a9986427c6ab98010b0daf4ede646",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2502.15676",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "metamind-modeling-human-social-thoughts-with-metacognitive-multi-agent-2025",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/257be12f31dfa7cc158dda99822c6fd1-Abstract-Conference.html",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "816bf2129ab47924ba6f83fdeed0eb7a41697828f6b9aa32bf344d1e539cec84",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.52202/085713-0881"
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "reality-vs-counterfactual-multi-world-contrastive-reinforcement-learni-2026",
+      "source_url": "https://ojs.aaai.org/index.php/AAAI/article/view/37162",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "1f74acb559c2673a6fd316bdea598479ccca97868027320741e412f625d54fdf",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.1609/aaai.v40i3.37162"
+      },
+      "changed_facets": [
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "infusing-theory-of-mind-into-socially-intelligent-llm-agents-2026",
+      "source_url": "https://arxiv.org/abs/2509.22887",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "af5e371e1674e783579bf69e2f52c76444f0016b06e641a6546901209f9914db",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2509.22887",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "metamind-general-and-cognitive-world-models-in-multi-agent-systems-by-2026",
+      "source_url": "https://arxiv.org/abs/2603.00808",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "da756df2c181f045b1fb935fd25a44688b61e2d2f60e358763d054963a5d5de1",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2603.00808",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "mindclaw-closed-loop-embodied-mental-state-reasoning-for-precision-int-2026",
+      "source_url": "https://arxiv.org/abs/2606.01063",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "c8eaeff4b5664e6bacbc1a17c81249241f97d30717f0fa4152585fc276a74a9b",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2606.01063",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "userharness-harnessing-user-minds-for-stronger-agent-theory-of-mind-2026",
+      "source_url": "https://arxiv.org/abs/2605.27721",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "53f522f0793f339ab864dd344d1749ac95f7e22a24cd90a8c469b8c328eda7ab",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2605.27721",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "video-only-tom-enhancing-theory-of-mind-in-multimodal-large-language-m-2026",
+      "source_url": "https://arxiv.org/abs/2603.24484",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "8da5af3fd43bcce95f4623bb4758d6d8689fcf50929faf7cd87ceaf32eddb55a",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2603.24484",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "let-s-put-ourselves-in-sally-s-shoes-shoes-of-others-prefilling-improv-2026",
+      "source_url": "https://aclanthology.org/2026.findings-eacl.6/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "ff6c7b2f2bcc9d5159f5038a3f2e935cfdea36e5865c137c097cca75970aa225",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2026.findings-eacl.6"
+      },
+      "changed_facets": [
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "dialoguernn-an-attentive-rnn-for-emotion-detection-in-conversations-2019",
+      "source_url": "https://ojs.aaai.org/index.php/AAAI/article/view/4657",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "3b294cddc5cdc91002d0084e7a910a2742e54b96be4c0fde450a5c04f5977dbc",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.1609/aaai.v33i01.33016818"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "meld-a-multimodal-multi-party-dataset-for-emotion-recognition-in-conve-2019",
+      "source_url": "https://aclanthology.org/P19-1050/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "c23ee189f5fb7d09280072db9799d9d15189af43a873d5886e3cf4b7695ae74b",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/p19-1050"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "cosmic-commonsense-knowledge-for-emotion-identification-in-conversatio-2021",
+      "source_url": "https://arxiv.org/abs/2010.02795",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "b84545533027b6721992adf9ad98a7ab844b4b2a6fe8e000d5f16c25ce536db3",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2010.02795",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "instructerc-reforming-emotion-recognition-in-conversation-with-multi-t-2023",
+      "source_url": "https://arxiv.org/abs/2309.11911",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "67fedf202d94b7e0709d7d1ad638a3fc5db78ae082ca2d1cfa8814c79dfcb913",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2309.11911",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "knowledge-bridged-causal-interaction-network-for-causal-emotion-entail-2023",
+      "source_url": "https://ojs.aaai.org/index.php/AAAI/article/view/26641",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "198344a0e3f1d45353cec1c98be901c7c2c3ed7b6752652961ca831a94fd6ef7",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.1609/aaai.v37i11.26641"
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "emollms-a-series-of-emotional-large-language-models-and-annotation-too-2024",
+      "source_url": "https://arxiv.org/abs/2401.08508",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "1a81af7645de41fb8c3de551c56a5aa543aa3238ae7fd060505c84bc8f30b180",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2401.08508",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "telme-teacher-leading-multimodal-fusion-network-for-emotion-recognitio-2024",
+      "source_url": "https://aclanthology.org/2024.naacl-long.5/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "b27281a1abd72a9c892941cb29a3868d9dd6099e5b48d606757eb144f75470c9",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.naacl-long.5"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "emotion-llama-multimodal-emotion-recognition-and-reasoning-with-instru-2024",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/c7f43ada17acc234f568dc66da527418-Abstract-Conference.html",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "fb594e330cba4657b72f3e4342cfe9f83c74ad72c4b3fb443e5639e552b7fcd7",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.52202/079017-3518"
+      },
+      "changed_facets": [
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "do-llms-feel-teaching-emotion-recognition-with-prompts-retrieval-and-c-2025",
+      "source_url": "https://arxiv.org/abs/2511.07061",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "1bfa44838b3845119f08d66cc78522e2fd5da46ef3a3ea72600349df5c596dcc",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2511.07061",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "coe-a-clue-of-emotion-framework-for-emotion-recognition-in-conversatio-2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.1148/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "0860c4175931e56f0ab6c21144b24d7c9f862a685e946a7571fce9abcc705f7f",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-long.1148"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "social-chemistry-101-learning-to-reason-about-social-and-moral-norms-2020",
+      "source_url": "https://aclanthology.org/2020.emnlp-main.48/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "853cb0042a49609780672eee17d57e60f4605f1c0e3c56761c7c7133bec789fb",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2020.emnlp-main.48"
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "delphi-towards-machine-ethics-and-norms-2021",
+      "source_url": "https://arxiv.org/abs/2110.07574",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "67298e6683412e9b3c12c5e645423bcbe1f15783a51c9dc66df8e76c88ba9153",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2110.07574",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "aligning-ai-with-shared-human-values-2021",
+      "source_url": "https://arxiv.org/abs/2008.02275",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "621bef0c217ac4271abf9234a0b4537cfd60ff8ff41b42a7750aa34a647afb6c",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2008.02275",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "the-moral-integrity-corpus-a-benchmark-for-ethical-dialogue-systems-2022",
+      "source_url": "https://arxiv.org/abs/2204.03021",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "735b39d324b497f9ac46356dc617f76c18425adb04e6cc89ce1dd2602016cadf",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2204.03021",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "when-to-make-exceptions-exploring-language-models-as-accounts-of-human-2022",
+      "source_url": "https://arxiv.org/abs/2210.01478",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "1444ff6a2b5e4d674d503b97e119120cf3baf73126df6a10fed9ac7f17d1e478",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2210.01478",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "do-the-rewards-justify-the-means-measuring-trade-offs-between-rewards-2023",
+      "source_url": "https://arxiv.org/abs/2304.03279",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "98067eebc518bf8f07c9a212bf8957132eedd6e0c55d00fe2a0ee75789ca4377",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2304.03279",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "normbank-a-knowledge-bank-of-situational-social-norms-2023",
+      "source_url": "https://arxiv.org/abs/2305.17008",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "a6e4d26ec8c9be69e0fd639962b8c7ab51cb2a1afd5229ddc60e3a6be9f3e8d3",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2305.17008",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "evaluating-the-moral-beliefs-encoded-in-llms-2023",
+      "source_url": "https://arxiv.org/abs/2307.14324",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "d7363803fee4b2e13139d86cae38fd924d9c7ceb35e181c9a639cb26c301b671",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2307.14324",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "culturebank-an-online-community-driven-knowledge-base-towards-cultural-2024",
+      "source_url": "https://arxiv.org/abs/2404.15238",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "ed958ba592b0142b12cefef382bf23a63ad01521c23a6c779c064871011af31b",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2404.15238",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "value-kaleidoscope-engaging-ai-with-pluralistic-human-values-rights-an-2024",
+      "source_url": "https://arxiv.org/abs/2309.00779",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "860cda112fa594e826b31d003b9f00051fac6d758a0b9b2c38e71e0e47b9ad25",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2309.00779",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "normad-a-framework-for-measuring-the-cultural-adaptability-of-large-la-2025",
+      "source_url": "https://aclanthology.org/2025.naacl-long.120/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "db923de445b485e2dd07f818f71e11902722546ab4ea9b1176efc7c683c90398",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.naacl-long.120"
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "emergent-social-conventions-and-collective-bias-in-llm-populations-2025",
+      "source_url": "https://arxiv.org/abs/2410.08948",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "68f6dfa9d74140c13c0e64544dba502ae5b2cb3519137d64395e7d9e0bc36868",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2410.08948",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "generative-agents-interactive-simulacra-of-human-behavior-2023",
+      "source_url": "https://arxiv.org/abs/2304.03442",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "b9205ed79d058490ec68d28a5c70fff7f8ca61e4e3d6d01a39349e917c9d973c",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2304.03442",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "memorybank-enhancing-large-language-models-with-long-term-memory-2023",
+      "source_url": "https://arxiv.org/abs/2305.10250",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "027cf31d7eed80465a7fe73c5585bdc7d926109a5b89f10abab18315507b0cde",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2305.10250",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "reflexion-language-agents-with-verbal-reinforcement-learning-2023",
+      "source_url": "https://arxiv.org/abs/2303.11366",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "316e3d252ba03a563d838cbb67f8b46324fa4ce37ebafa4573b6efb0f16155d6",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2303.11366",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "expel-llm-agents-are-experiential-learners-2024",
+      "source_url": "https://ojs.aaai.org/index.php/AAAI/article/view/29936",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "e1c78792803a4eef6627d97881d9c63c7de0ed906bfdf2e65fbbb490d6fa12cf",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.1609/aaai.v38i17.29936"
+      },
+      "changed_facets": [
+        "implemented_capabilities"
+      ]
+    },
+    {
+      "paper_id": "hipporag-neurobiologically-inspired-long-term-memory-for-large-languag-2024",
+      "source_url": "https://arxiv.org/abs/2405.14831",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "c1e4cc85086792dc95e048756356b96ca26a4cf7ed6579e376e33c7d5062ae84",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2405.14831",
+        "observed_doi": null
+      },
+      "changed_facets": []
+    },
+    {
+      "paper_id": "a-mem-agentic-memory-for-llm-agents-2025",
+      "source_url": "https://arxiv.org/abs/2502.12110",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "b81df16fd790dcacb0c5eb9c807349fdae658c59f3c2be046b1fd25934d55b3a",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2502.12110",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "evo-memory-benchmarking-llm-agent-test-time-learning-with-self-evolvin-2025",
+      "source_url": "https://arxiv.org/abs/2511.20857",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "98b370ad23ecbcbf674f77d7f18fb3c6f7007d5f951b0c61a4c8ba8764bc51fd",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2511.20857",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "remember-me-refine-me-a-dynamic-procedural-memory-framework-for-experi-2025",
+      "source_url": "https://arxiv.org/abs/2512.10696",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "3555f37198a1da3419c44e380eadf2d10dcaa9eb8f85080bb05bb76716ebc553",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2512.10696",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "implemented_capabilities"
+      ]
+    },
+    {
+      "paper_id": "human-inspired-episodic-memory-for-infinite-context-llms-2025",
+      "source_url": "https://arxiv.org/abs/2407.09450",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "c80d1f6dd92da7fd52b9b19978887bf10b6e568c4987bcc57f7677a8fe22d0b7",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2407.09450",
+        "observed_doi": null
+      },
+      "changed_facets": []
+    },
+    {
+      "paper_id": "memagent-reshaping-long-context-llm-with-multi-conv-rl-based-memory-ag-2026",
+      "source_url": "https://arxiv.org/abs/2507.02259",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "76a693bee8b38d016247d5458c25c90a931a717dc7023a9fa276c223f329a9cd",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2507.02259",
+        "observed_doi": null
+      },
+      "changed_facets": []
+    },
+    {
+      "paper_id": "reasoningbank-scaling-agent-self-evolving-with-reasoning-memory-2026",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/980ea04d23d1f6908964eba2a74afe45-Abstract-Conference.html",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "d984883b65895d02debd54edbd198f0aadf8bd295da869680c3ebbe08d2e9492",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "the-surprising-effectiveness-of-ppo-in-cooperative-multi-agent-games-2022",
+      "source_url": "https://arxiv.org/abs/2103.01955",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "f06c728275c20dbec96e80b6b4ce4c6da501a20bd649e3e676514d2625d8ab28",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2103.01955",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type"
+      ]
+    },
+    {
+      "paper_id": "training-language-models-to-follow-instructions-with-human-feedback-2022",
+      "source_url": "https://arxiv.org/abs/2203.02155",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "dbcc67d80c15bda582d165a0999157c0a975cc1fd173669e756ed8b3c381aa35",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2203.02155",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "direct-preference-optimization-your-language-model-is-secretly-a-rewar-2023",
+      "source_url": "https://arxiv.org/abs/2305.18290",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "ec499d517ce19a00afe8ac2e74ba7dd853cb220c7f4f9157597ee65fa3422c38",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2305.18290",
+        "observed_doi": null
+      },
+      "changed_facets": []
+    },
+    {
+      "paper_id": "rlaif-vs-rlhf-scaling-reinforcement-learning-from-human-feedback-with-2024",
+      "source_url": "https://arxiv.org/abs/2309.00267v3",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "3f0d6c566c1fce1534014cde99f5bc13e144252be61db18ac031eb84a9201608",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2309.00267",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "let-s-verify-step-by-step-2024",
+      "source_url": "https://arxiv.org/abs/2305.20050",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "9fa735cc20ff4fe024f873ddc7202c6208de6b629851b43bc9357b4e516bd949",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2305.20050",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "archer-training-language-model-agents-via-hierarchical-multi-turn-rl-2024",
+      "source_url": "https://proceedings.mlr.press/v235/zhou24t.html",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "e195d80a1fbd81a0c4d91e1fb762922353db551b81ac929c3806444f6be3fceb",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "kto-model-alignment-as-prospect-theoretic-optimization-2024",
+      "source_url": "https://arxiv.org/abs/2402.01306",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "f0c3b9999191ea9f3651a855cd553a52dd3c1b31a62767f3dcdde11b77530de3",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2402.01306",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "dcpo-dynamic-clipping-policy-optimization-2025",
+      "source_url": "https://arxiv.org/abs/2509.02333v2",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "f1c015468752f53114454f30fa20d3a2edd6cdc97738d05064e342719785d0ba",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2509.02333",
+        "observed_doi": null
+      },
+      "changed_facets": []
+    },
+    {
+      "paper_id": "group-sequence-policy-optimization-2025",
+      "source_url": "https://arxiv.org/abs/2507.18071v2",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "c62cff0d0b412b6ebac3999c3a6d37282cb979b12a117e66cff45b32acb0b365",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2507.18071",
+        "observed_doi": null
+      },
+      "changed_facets": []
+    },
+    {
+      "paper_id": "mca-model-based-causal-rl-for-efficient-dialogue-policy-2025",
+      "source_url": "https://aclanthology.org/2025.coling-main.490/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "a28a4cee214605d8680a6062459bce2071e39df6bb6ee2926ee4b8e596bff238",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "world-models-should-prioritize-the-unification-of-physical-and-social-2025",
+      "source_url": "https://arxiv.org/abs/2510.21219",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "78e1476fa3fed41425743ebc4d50c3a2062b036c31bafd8e9501f2e9189aaf10",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2510.21219",
+        "observed_doi": null
+      },
+      "changed_facets": []
+    },
+    {
+      "paper_id": "dream-to-chat-model-based-reinforcement-learning-on-dialogues-with-use-2025",
+      "source_url": "https://aclanthology.org/2025.findings-emnlp.256/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "6a769d0e3955208bf2f9e229101ab69bcb0c4e024133eb242ef4965ae146a416",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-emnlp.256"
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "enhancing-user-engagement-in-socially-driven-dialogue-through-interact-2025",
+      "source_url": "https://arxiv.org/abs/2506.21497v1",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "1fbadd96c8b6c70d1cbf9745a4261fc8b6bee28060839a7c426486a17e8bb6ad",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2506.21497",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "mapo-mixed-advantage-policy-optimization-for-long-horizon-multi-turn-d-2025",
+      "source_url": "https://arxiv.org/abs/2603.06194",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "20882d236ad7036593163cf454affad2adfa74b3943c81085b38294bc7fdb792",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2603.06194",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "vineppo-refining-credit-assignment-in-rl-training-of-llms-2025",
+      "source_url": "https://arxiv.org/abs/2410.01679",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "6c14120f15d397b021d0cc2ddf0efeb8a5b358bed8c6c4acaee46c9e5dc1a721",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2410.01679",
+        "observed_doi": null
+      },
+      "changed_facets": []
+    },
+    {
+      "paper_id": "toward-evaluative-thinking-meta-policy-optimization-with-evolving-rewa-2026",
+      "source_url": "https://arxiv.org/abs/2504.20157",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "39b6137848b924ac5634f83985c71ff073555a018cd1d797f6a9f830be349927",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2504.20157",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "better-llm-reasoning-via-dual-play-2026",
+      "source_url": "https://arxiv.org/abs/2511.11881v3",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "fbf19c5961e0149ccb9aaa74382b6c62b6198667cd769f168ce771a7745d76fa",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2511.11881",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "treesearch-for-llm-agent-reinforcement-learning-2026",
+      "source_url": "https://arxiv.org/abs/2509.21240",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "9c007374bb52926471070eca3e9777c168359f22e50f4682bed12a460e8ce719",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2509.21240",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "a-survey-of-statistical-user-simulation-techniques-for-rl-dialogue-man-2006",
+      "source_url": "https://www.cambridge.org/core/journals/knowledge-engineering-review/article/abs/survey-of-statistical-user-simulation-techniques-for-reinforcementlearning-of-dialogue-management-strategies/610C19E164EF5FABFD04805AC5FC8381",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "297a7745d45840c6135a033e40606231a5fac0d24ec58ee2ae02577c17fc7500",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.1017/s0269888906000944"
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "metaphorical-user-simulators-for-evaluating-task-oriented-dialogue-sys-2023",
+      "source_url": "https://arxiv.org/abs/2204.00763",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "d00f310c5f146d77d9dc4176bebec5ec3cf5869d68537bc58f38080a0cc0902f",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2204.00763",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "an-in-depth-investigation-of-user-response-simulation-for-conversation-2024",
+      "source_url": "https://arxiv.org/abs/2304.07944",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "f036866827f1f488c81e5495b9a74947f409bfecc9d76239a81b1b2df7bb8cbe",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2304.07944",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "adversarial-socialbots-modeling-based-on-structural-information-princi-2024",
+      "source_url": "https://ojs.aaai.org/index.php/AAAI/article/view/27793",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "2fc8b260f0205d90fb2454ce504d01c61df02d36817a02baa2c44f763d9d03e8",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.1609/aaai.v38i1.27793"
+      },
+      "changed_facets": [
+        "scenes",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "strength-lies-in-differences-improving-strategy-planning-for-non-colla-2024",
+      "source_url": "https://arxiv.org/abs/2403.06769v3",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "887a912846eee3303293ad8152dadf6b326583b2163ebb12765a28fc7033eecf",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2403.06769",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "platolm-teaching-llms-in-multi-round-dialogue-via-a-user-simulator-2024",
+      "source_url": "https://aclanthology.org/2024.acl-long.424/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "bcc19af12fb1a553f253054b30f8350576d5cffb9c62aff29c723c4d27d387f7",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.acl-long.424"
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "llm-agents-grounded-in-self-reports-enable-general-purpose-simulation-2024",
+      "source_url": "https://arxiv.org/abs/2411.10109",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "b75a16638e4e254ebb73d38c34188eee358e60c55bfab5d87540440599190689",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2411.10109",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "oasis-open-agent-social-interaction-simulations-with-one-million-agent-2024",
+      "source_url": "https://arxiv.org/abs/2411.11581",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "12834ae150322a74e67925203c992c151d0c15c13093875343223da3da2271b5",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2411.11581",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "generating-diverse-personas-for-user-simulators-to-test-interview-dial-2025",
+      "source_url": "https://aclanthology.org/2025.sigdial-1.54/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "b424dbbb68ab17dae9d5df5827cfb3898071a756542abe2c1d9e47674597c419",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.sigdial-1.54"
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "simulating-before-planning-constructing-intrinsic-user-world-model-for-2025",
+      "source_url": "https://arxiv.org/abs/2504.13643",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "a02c6d4c125d9d3b1bbe7bedaa50b086cef04ceb054c127ca47479f9a835dc9f",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2504.13643",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "theory-and-toolkits-for-user-simulation-in-the-era-of-generative-ai-us-2025",
+      "source_url": "https://krisztianbalog.com/files/sigir2025-tutorial.pdf",
+      "source_kind": "author_pdf",
+      "abstract_sha256": "2acfdf1fbd10814896d21d31043d3eaa9c8f306a666575a416def52c3d84d43b",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "a-llm-based-controllable-scalable-human-involved-user-simulator-framew-2025",
+      "source_url": "https://arxiv.org/abs/2405.08035",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "d940678dbaf2d86e444b49e0985b765f961f639ef65a784cfb8f7b0cd8d987ee",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2405.08035",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "goal-alignment-in-llm-based-user-simulators-for-conversational-ai-2025",
+      "source_url": "https://aclanthology.org/2026.tacl-1.38/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "daaa13c22e28c52549f7bfd0bb206fb91e4b1fd3ffbcd69d99b10e03e31c7750",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.1162/tacl.a.687"
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "bench-a-benchmark-for-tool-agent-user-interaction-in-real-world-domain-2025",
+      "source_url": "https://arxiv.org/abs/2406.12045",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "887967c38eb304550afea7a3f3c414a2115ff35c45b954319c84f5e860419f43",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2406.12045",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "from-individual-to-society-a-survey-on-social-simulation-driven-by-lar-2026",
+      "source_url": "https://arxiv.org/abs/2412.03563",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "2bd3b200d3891c19035d87b1cf18573dc81dfeb14d8e47ac58d0aa4469a93856",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2412.03563",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "social-iq-a-question-answering-benchmark-for-artificial-social-intelli-2019",
+      "source_url": "https://openaccess.thecvf.com/content_CVPR_2019/html/Zadeh_Social-IQ_A_Question_Answering_Benchmark_for_Artificial_Social_Intelligence_CVPR_2019_paper.html",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "589f1f3e937aa1449b722514881e7f4b1896976a132dd7bf3fa506c2a501fd74",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "fantom-a-benchmark-for-stress-testing-machine-theory-of-mind-in-intera-2023",
+      "source_url": "https://aclanthology.org/2023.emnlp-main.890/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "7d4e52ab6e6587692352cb22f24f8da8e9270d205e2facd9c2e3188e6c16d1b5",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2023.emnlp-main.890"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "judging-llm-as-a-judge-with-mt-bench-and-chatbot-arena-2023",
+      "source_url": "https://arxiv.org/abs/2306.05685",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "db9a4c4f7b7760186bd8fde50ce009129a1ceb5fdf394e4c0af22865df307d7e",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2306.05685",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "understanding-social-reasoning-in-language-models-with-language-models-2023",
+      "source_url": "https://arxiv.org/abs/2306.15448",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "e96179b96f4de078a3aea13e750c93925c420c92a36671d4b65221f512c7c547",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2306.15448",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "evaluating-intention-detection-capability-of-large-language-models-in-2024",
+      "source_url": "https://aclanthology.org/2024.acl-long.90/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "5b6ceb54e6ede1f1d4ab0e9bf886b6053d3436f9c1f8d71fa5b7c5ab8fa899cc",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.acl-long.90"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "agent-as-a-judge-evaluate-agents-with-agents-2024",
+      "source_url": "https://arxiv.org/abs/2410.10934",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "540acbca55456b3e9f453ecd4ae4302eec065a95784a71fe14dac7e422127a32",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2410.10934",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "evaluating-very-long-term-conversational-memory-of-llm-agents-2024",
+      "source_url": "https://aclanthology.org/2024.acl-long.747/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "9a164e928075140e439f0f318cf5f60da1dd72483d82f7511d8b51c58b6f1524",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.acl-long.747"
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "mm-soc-benchmarking-multimodal-large-language-models-in-social-media-p-2024",
+      "source_url": "https://aclanthology.org/2024.findings-acl.370/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "f042750d683dd35f9cb9542af619b38d61b8d4d24898d010b3da58cfb87093c4",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.findings-acl.370"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "mmtom-qa-multimodal-theory-of-mind-question-answering-2024",
+      "source_url": "https://aclanthology.org/2024.acl-long.851/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "ea6af96a33a17168620f93930bb8f9200b43c5f678f697c1a4359c0aec4cb094",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.acl-long.851"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "opentom-a-comprehensive-benchmark-for-evaluating-theory-of-mind-reason-2024",
+      "source_url": "https://aclanthology.org/2024.acl-long.466/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "37e1611da0b9f0c0513891851424c2f65295c17d659b4de55ff2f69738dd6892",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.acl-long.466"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "socialbench-sociality-evaluation-of-role-playing-conversational-agents-2024",
+      "source_url": "https://aclanthology.org/2024.findings-acl.125/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "cb5f5a97f173b1e72e058b4cd901b6c97fbf9e11459844b691c6e00cd6e0ecf0",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.findings-acl.125"
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "tombench-benchmarking-theory-of-mind-in-large-language-models-2024",
+      "source_url": "https://aclanthology.org/2024.acl-long.847/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "de833ce49503c4103b8bb7c2c470cfddb85cd0f76d07af5996f8032634324c2f",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.acl-long.847"
+      },
+      "changed_facets": [
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "who-is-chatgpt-benchmarking-llms-psychological-portrayal-using-psychob-2024",
+      "source_url": "https://arxiv.org/abs/2310.01386",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "9205997820d038af974cf2def15794b599069614ca864bba485618986973c6ef",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2310.01386",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "muma-tom-multi-modal-multi-agent-theory-of-mind-2025",
+      "source_url": "https://arxiv.org/abs/2408.12574",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "5d7ac908c58dbcf9b9aca56605a1bfa41f0afbe86e8238a2b8dad212e40386de",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2408.12574",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "tomato-verbalizing-the-mental-states-of-role-playing-llms-for-benchmar-2025",
+      "source_url": "https://arxiv.org/abs/2501.08838",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "6e4b5c44244e6af809f4afdfb578cc7b110b6d5af1a3a1c47456052473f3cdc0",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2501.08838",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "towards-dynamic-theory-of-mind-evaluating-llm-adaptation-to-temporal-e-2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.1171/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "5f567e8f1915f855f0a0993e6bff1172f492c3b18507f4a9734fce873f7b887a",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-long.1171"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "moment-s-a-comprehensive-multimodal-benchmark-for-theory-of-mind-2025",
+      "source_url": "https://aclanthology.org/2025.findings-emnlp.1230/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "e4988b84c83cb1a940fcc5c709880b7aa8c3262ab72576367be9bf725b6633a3",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-emnlp.1230"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "explore-theory-of-mind-program-guided-adversarial-data-generation-for-2025",
+      "source_url": "https://arxiv.org/abs/2412.12175",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "7e4a1fa9e1d34ac83ea361f736045f0ecd5ab3de49efe539c007fc6ce8078b9b",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2412.12175",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "communication-makes-perfect-persuasion-dataset-construction-via-multi-2025",
+      "source_url": "https://aclanthology.org/2025.naacl-long.203/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "af535fd08071784630294853e51f92a733c0b1219553dfb48eeee666a7051ecc",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.naacl-long.203"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "dice-bench-evaluating-the-tool-use-capabilities-of-large-language-mode-2025",
+      "source_url": "https://aclanthology.org/2025.findings-acl.1375/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "d3f8ab16b917b07d37a2bdd2f1ed6df4ed5625e8717fca5f9c6f8c7d60b93ae0",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-acl.1375"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "in-search-of-the-lost-arch-in-dialogue-a-dependency-dialogue-acts-corp-2025",
+      "source_url": "https://aclanthology.org/2025.findings-acl.1032/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "f3219c75005ec7ec64a89ee74cdc7214393d92cee0cf6ec3109f74a0e0bffd64",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-acl.1032"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "whow-a-cross-domain-approach-for-analysing-conversation-moderation-2025",
+      "source_url": "https://aclanthology.org/2025.naacl-long.105/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "4f34abba5c66bd998287279f34541d7a349c7a5f1114506ed71c4bb8ada4121a",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.naacl-long.105"
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "you-need-to-mimic-to-get-fame-solving-meeting-transcript-scarcity-with-2025",
+      "source_url": "https://arxiv.org/abs/2502.13001",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "f6cbce43afcf4ac808c39ed5c1befa2f5a1613de3288de368750a0e87ec7b6ba",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "2502.13001",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "personagym-evaluating-persona-agents-and-llms-2025",
+      "source_url": "https://arxiv.org/abs/2407.18416",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "885b5388b5c5949000f86cd90fa45ac2339e101584fc81881ac73269d16dead0",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2407.18416",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "longmemeval-benchmarking-chat-assistants-on-long-term-interactive-memo-2025",
+      "source_url": "https://arxiv.org/abs/2410.10813",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "f67563092c0e9b682c0e51f53117bb80fd3fcd1104078a02eb7a135a0799e90b",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2410.10813",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "rectom-a-benchmark-for-evaluating-machine-theory-of-mind-in-llm-based-2026",
+      "source_url": "https://arxiv.org/abs/2511.22275",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "6b6cd1ba6e34d010e8368cebde5202f855b6f38f9eee21cf3b939872608d565d",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2511.22275",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "enacttom-an-evolving-benchmark-for-functional-theory-of-mind-in-embodi-2026",
+      "source_url": "https://arxiv.org/abs/2605.09826",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "cc5bac075563468943a1322b5b37a2d777edc89efeae73ea869cf3f712d6d351",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2605.09826",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "large-language-model-psychometrics-a-systematic-review-of-evaluation-v-2026",
+      "source_url": "https://arxiv.org/abs/2505.08245",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "9e70d789043a89145069472f72851b9e7df7cf6a84a02145813e8b87d79dcb0c",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2505.08245",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "es-memeval-benchmarking-conversational-agents-on-personalized-long-ter-2026",
+      "source_url": "https://arxiv.org/abs/2602.01885",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "d521b1301cc5a37edd3cf3260ecd93275459b205cc8a41a3a3c67588af3e9612",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": "2602.01885",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "pivotsbench-evaluating-fine-grained-interpersonal-relationship-reasoni-2026",
+      "source_url": "https://arxiv.org/abs/2606.23092",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "6c3be1ec7d89136244228ce24094af644a66d40c06ef15475c2acc43396a3f0d",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2606.23092",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "tides-a-longitudinal-bilingual-dataset-for-modeling-multi-party-social-2026",
+      "source_url": "https://arxiv.org/abs/2608.01724",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "d806bfb0c9a089c37063cd839094f6e2bedaf2f904c563786f69f19d3153b5b2",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2608.01724",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "mme-emotion-a-holistic-evaluation-benchmark-for-emotional-intelligence-2026",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/50d277e84b2bcbaadcd84548a87e8cc4-Abstract-Conference.html",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "d38cf56a57e721c27b1b0da8572517912f8b5c01fe6dd6019d22ac97031c9e08",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "measuring-and-benchmarking-large-language-models-capabilit-2025",
+      "source_url": "https://aclanthology.org/2025.naacl-long.506/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "64901e14a10a6f07f24bb1ca29ba05e3ec99c7ed5ddca495af138c44ac060e74",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.naacl-long.506"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "the-pursuit-of-empathy-evaluating-small-language-models-fo-2025",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.1573/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "d7cff564734fc23da52932b466c5a84932eee242d8cb06c58303e01483b78703",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.emnlp-main.1573"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "look-beyond-feeling-unveiling-latent-needs-from-implicit-e-2025",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.1094/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "a2bfe0bfebd8f6baca1569b1e26f37da1c38319b051d16e8a68976c17530c1f0",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.emnlp-main.1094"
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "feel-the-difference-a-comparative-analysis-of-emotional-ar-2025",
+      "source_url": "https://aclanthology.org/2025.findings-emnlp.1089/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "3aac5ed406b894103836227aad93c9190ac53e48b62572d9dc7bfe7fbb26b91d",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-emnlp.1089"
+      },
+      "changed_facets": [
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "hypothetical-minds-scaffolding-theory-of-mind-for-multi-ag-2025",
+      "source_url": "https://arxiv.org/abs/2407.07086",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "a0be4d659f79f60049dad2d8afc98c441d5842969724967e21bcf4c53157bbba",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2407.07086",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "llm-strategic-reasoning-agentic-study-through-behavioral-g-2025",
+      "source_url": "https://arxiv.org/abs/2502.20432",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "6579847b76aac0bf42eebda62ab34ff30e74e9d027eb4ea39d15f9bb44176ad2",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2502.20432",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "multiple-llm-agents-debate-for-equitable-cultural-alignmen-2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.1210/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "08f72bacb9c56e156b4ee4275d6634788b3588d591d19891f6fd806bd57a285f",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-long.1210"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "mind-the-value-action-gap-do-llms-act-in-alignment-with-th-2025",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.154/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "03f195188c75a371250fc1d911efc090949c19276eedfac0fa2dbb3238742117",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.emnlp-main.154"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "the-discordance-between-embedded-ethics-and-cultural-infer-2025",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.743/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "9132d228fd7aede8dca6b09e7d805b7ba14363aa906158dc124449b3b1c08c08",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.emnlp-main.743"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "mscrs-multi-modal-semantic-graph-prompt-learning-framework-2025",
+      "source_url": "https://arxiv.org/abs/2504.10921",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "9d328fe530c56eb841c6c3eec0946d8324f9ab40dd8f36551de8d712bae28cba",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2504.10921",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "in-prospect-and-retrospect-reflective-memory-management-fo-2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.413/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "d451b4dec478503900ac1371b3060882b14101579730db875a659aff953807cf",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-long.413"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "hello-again-llm-powered-personalized-agent-for-long-term-d-2025",
+      "source_url": "https://aclanthology.org/2025.naacl-long.272/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "36a639c8c86431974813dc83a227e9ad8086a6c81fca65e419f2271754ef97a6",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.naacl-long.272"
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities"
+      ]
+    },
+    {
+      "paper_id": "share-shared-memory-aware-open-domain-long-term-dialogue-d-2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.704/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "73b6fcbc458e36d9bc4338abb8c0de6175e5d230d72f85f401cc540210dbe549",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-long.704"
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "know-you-first-and-be-you-better-modeling-human-like-user-2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.1025/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "023e2e1323bbecc723bcd6c76c572eb17306d587fb2d4776df327e608d66e283",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-long.1025"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "flipping-the-dialogue-training-and-evaluating-user-languag-2026",
+      "source_url": "https://arxiv.org/abs/2510.06552",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "6d477e46d87fd8bb72198cb01bb59665445c53dbe50afcea1c1ee108dd554807",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2510.06552",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "socialeval-evaluating-social-intelligence-of-large-languag-2025",
+      "source_url": "https://aclanthology.org/2025.acl-long.1496/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "af7aea4f0d9911ab40f51c57085b096df86acc66e57c4ba321cbb777eb0bda8c",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-long.1496"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "moral-alignment-for-llm-agents-2025",
+      "source_url": "https://arxiv.org/abs/2410.01639",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "5188bd445054f9c95f80980d30a9bf2f630e41f8779590ebaf16c5fd78236d04",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2410.01639",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "mental-world-modeling-2026",
+      "source_url": "https://arxiv.org/abs/2607.27201",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "58df03ddc0ada9fe072d54bf27492142398235679e6b306684adfa61899966c0",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2607.27201",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "mind2dialogue-training-human-aware-language-models-by-simu-2026",
+      "source_url": "https://arxiv.org/abs/2609.15972",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "f0cf4c8b31af79f2ac28298e591b2a3a0ae52a3144ed2af2d876784d9500f00a",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2609.15972",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "humanlm-simulating-users-with-state-alignment-beats-respon-2026",
+      "source_url": "https://proceedings.mlr.press/v306/wu26k.html",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "4253a5aec69ef780823fec71cc86a6efc56b2eb9aef44b95466a724dd65bc502",
+      "identity_check": {
+        "basis": "exact_normalized_title",
+        "observed_arxiv_id": null,
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "consistent-client-simulation-for-motivational-interviewing-2025",
+      "source_url": "https://arxiv.org/abs/2502.02802",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "0b6d0a16c2d56b6dee0beae1c803ed07e83d1c1ecc9e63607bc49733a0d718c2",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2502.02802",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "dialtom-a-theory-of-mind-benchmark-for-forecasting-state-d-2026",
+      "source_url": "https://arxiv.org/abs/2604.20443",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "477b9f5baf0e3ac8da6dbe16bb1a5fca195582a23c0ac83613a9815d793ca36e",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2604.20443",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "does-theory-of-mind-improvement-really-benefit-human-ai-in-2026",
+      "source_url": "https://aclanthology.org/2026.findings-acl.2125/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "8b7b9481dd2f3ddbb017b7d72f025183a054c42cfdf3f3ef869ae880e784fe52",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2026.findings-acl.2125"
+      },
+      "changed_facets": [
+        "scenes"
+      ]
+    },
+    {
+      "paper_id": "opponent-modeling-in-negotiation-dialogues-by-related-data-2022",
+      "source_url": "https://aclanthology.org/2022.findings-naacl.50/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "801b7f7081c407130d5f8cb260ccb3a2c61f1592bf510eb92d8b02894cffb612",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2022.findings-naacl.50"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "improving-dialog-systems-for-negotiation-with-personality-2020",
+      "source_url": "https://aclanthology.org/2021.acl-long.56/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "ad83e679c2d0b1357e2e0ddc9d0b4509727e06a7bae26ae7b8972800ae3c4515",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2021.acl-long.56"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "improving-multi-turn-emotional-support-dialogue-generation-2022",
+      "source_url": "https://arxiv.org/abs/2210.04242",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "0b82ccb034dde6161ebec84e5105a7f1ad85a94bcb6757968ad22cd03c06fa49",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2210.04242",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "misc-a-mixed-strategy-aware-model-integrating-comet-for-em-2022",
+      "source_url": "https://arxiv.org/abs/2203.13560",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "ab0b43a499214b258e0b55617259ce3c4290cca49ed455a78ebc548d72c2901f",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2203.13560",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "psyprobe-proactive-and-interpretable-dialogue-through-user-2026",
+      "source_url": "https://aclanthology.org/2026.findings-eacl.336/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "65bf10fd68345142197c6c8f6d97fbbf80a226fcd79fa1013e5545b532a6d370",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2026.findings-eacl.336"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "userlm-r1-modeling-human-reasoning-in-user-language-models-2026",
+      "source_url": "https://arxiv.org/abs/2601.09215",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "f478713ea5db9f16893603453d5e1095ee8cdbcfc289bdd6b93b44361dcd575f",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2601.09215",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "implemented_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "humanllm-towards-personalized-understanding-and-simulation-2026",
+      "source_url": "https://arxiv.org/abs/2601.15793",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "10030f515c39280cec74cdb10e7602fac66777b13bb2fdb1cbef0747c1549fac",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2601.15793",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "sead-self-evolving-agent-for-multi-turn-service-dialogue-2026",
+      "source_url": "https://arxiv.org/abs/2602.03548",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "078feb197a445796634027fea427641969215313181ea2fbc53663bd77caa3e6",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2602.03548",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "simulated-students-in-tutoring-dialogues-substance-or-illu-2026",
+      "source_url": "https://aclanthology.org/2026.acl-long.1960/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "b769eef102682e9b09253c2b98b1819705c953fff6ae46e095878d1537fbd355",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2026.acl-long.1960"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "beyond-fixed-psychological-personas-state-beats-trait-but-2026",
+      "source_url": "https://arxiv.org/abs/2601.15395",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "6ca6b4076ad6945317938bbc9a82a35e880c234728e764160896539dd3a0e748",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2601.15395",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "deep-dyna-q-integrating-planning-for-task-completion-dialo-2018",
+      "source_url": "https://aclanthology.org/P18-1203/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "affff5d3b62b28fa2cd1a579b3ef7d872e435cd49e181c1972c39bd71480e032",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/p18-1203"
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "gentus-simulating-user-behaviour-and-language-in-task-orie-2022",
+      "source_url": "https://arxiv.org/abs/2208.10817",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "ff60e21a2d1f440b3536c1978bc5a9f3c414792bb74faf2511e3d6b704fcbadb",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2208.10817",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "domain-independent-user-simulation-with-transformers-for-t-2021",
+      "source_url": "https://arxiv.org/abs/2106.08838",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "254517a1493e21faa264ffa87e62ed60cf50bf0bdd3172bdd84a4d9b7eca4813",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2106.08838",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "enhancing-dialogue-state-tracking-models-through-llm-backe-2024",
+      "source_url": "https://arxiv.org/abs/2405.13037",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "12b5ab8d978479981fd74b14abaeb7983e674264faef5c18d1d5d350c7a334f3",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2405.13037",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "tom-ssi-evaluating-theory-of-mind-in-situated-social-inter-2025",
+      "source_url": "https://arxiv.org/abs/2509.05066",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "91b502a7b12cce4d7d88fa2ece4bf0854d45cdd1ae7e2e0e82ad160377e2773b",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2509.05066",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "mindcraft-theory-of-mind-modeling-for-situated-dialogue-in-2021",
+      "source_url": "https://arxiv.org/abs/2109.06275",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "c5d3a859cadc98045ebb1d404ee36fb9559debcf8d5711b133700eba5c860705",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2109.06275",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "llms-and-their-limited-theory-of-mind-evaluating-mental-st-2025",
+      "source_url": "https://arxiv.org/abs/2509.02292",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "4701ec168250b2041628cee753b646b2ad8cdbfa6077fdec2b5b6991db0f6ee3",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2509.02292",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "simulated-customers-never-walk-away-decision-fidelity-of-l-2026",
+      "source_url": "https://arxiv.org/abs/2606.20708",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "1bb02da6f027c20860ed576d5cee607aadda7b921f29cf78e7b20de43c03db36",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2606.20708",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "embracing-imperfection-simulating-students-with-diverse-co-2025",
+      "source_url": "https://arxiv.org/abs/2505.19997",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "dc026769ae62ba3ef75ab14216e397e63a75132431e4fdfc4697973b0574e54e",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2505.19997",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "training-turn-by-turn-verifiers-for-dialogue-tutoring-agen-2025",
+      "source_url": "https://aclanthology.org/2025.findings-acl.642/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "536ecbfb2a9ea9b1b52fc8ffaa80d437f674dd59765574340ebdb7c89ae01720",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-acl.642"
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "educationq-evaluating-llms-teaching-capabilities-through-m-2025",
+      "source_url": "https://arxiv.org/abs/2504.14928",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "af188343cc466dd60257571533934cf12ef09a9eee5e5b30beff009d7e468c7f",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2504.14928",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords"
+      ]
+    },
+    {
+      "paper_id": "using-large-language-models-to-simulate-multiple-humans-an-2022",
+      "source_url": "https://arxiv.org/abs/2208.10264",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "5702dad2ca1d2af6be89a972b776dd90493c99d17cc6bdf676477c38416ec4a9",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2208.10264",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "user-memory-reasoning-for-conversational-recommendation-2020",
+      "source_url": "https://arxiv.org/abs/2006.00184",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "017d54378088396c25de5a7842c204011af168b67a25073d85c80fe772dd2dcd",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2006.00184",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "a-survey-on-llm-based-conversational-user-simulation-2026",
+      "source_url": "https://aclanthology.org/2026.eacl-long.200/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "f456545ed76d7d8b4a3581a801679206c39e3d6fe81e42dd591a6257fccfe7a9",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2026.eacl-long.200"
+      },
+      "changed_facets": [
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "simpletom-exposing-the-gap-between-explicit-tom-inference-2024",
+      "source_url": "https://arxiv.org/abs/2410.13648",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "35a375e0b101f62b1068ecfc56d30e8bea827d212adbce1fe81835e8546379c6",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2410.13648",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "theory-of-mind-for-multi-agent-collaboration-via-large-lan-2023",
+      "source_url": "https://arxiv.org/abs/2310.10701",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "e6f11c9f2d1afd18da3e507fbe96c8d9f085d2d89c9f7443524fb021f315dac7",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2310.10701",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "evaluating-large-language-models-as-generative-user-simula-2024",
+      "source_url": "https://aclanthology.org/2024.naacl-long.83/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "107f3df3b70c4f18f9b66b05e08af6711080252d330f9d8d3d7fe42e33422c05",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.naacl-long.83"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "neural-user-simulation-for-corpus-based-policy-optimisatio-2018",
+      "source_url": "https://arxiv.org/abs/1805.06966",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "c565909134b99b9d18529b423c49a3136037ebb2e456084f3cc16ca26df87219",
+      "identity_check": {
+        "basis": "identifier_and_documented_title_change",
+        "observed_arxiv_id": "1805.06966",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "facilitating-multi-turn-emotional-support-conversation-wit-2023",
+      "source_url": "https://arxiv.org/abs/2307.07994",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "bb8a78b582bcb39caa1ea2a4161df6ec5710470d3a15197050cc2886598038e8",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2307.07994",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "prompt-based-monte-carlo-tree-search-for-goal-oriented-dia-2023",
+      "source_url": "https://aclanthology.org/2023.emnlp-main.439/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "61aebd194b162ea846aae7697173fcaab7ac4731437eb11400e0fbdce74f79f6",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2023.emnlp-main.439"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "transferable-dialogue-systems-and-user-simulators-2021",
+      "source_url": "https://arxiv.org/abs/2107.11904",
+      "source_kind": "preprint_abstract",
+      "abstract_sha256": "db8131a0725b8de20d9e43fdd83073fca47dc239aec4b2129098b29e4237d44c",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": "2107.11904",
+        "observed_doi": null
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "interpretable-difficulty-aware-knowledge-tracing-in-tutor-2026",
+      "source_url": "https://aclanthology.org/2026.bea-1.43/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "1ec3c84eb8ed341ff96d552ae59ed333c7e97c6ad0c702a7d72b43aca7909e96",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2026.bea-1.43"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "beyond-words-integrating-theory-of-mind-into-conversationa-2025",
+      "source_url": "https://aclanthology.org/2025.findings-acl.287/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "de86f3c35c59cc56fa9738e09b02f9f20f30ab7beb7f9a6a60b688ad09f32ae0",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-acl.287"
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "minddial-enhancing-conversational-agents-with-theory-of-mi-2024",
+      "source_url": "https://aclanthology.org/2024.sigdial-1.63/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "1c78c1a514f3675704ed5597393ec7f13c2e63d5e54d48fac0dbd942e6d0f574",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2024.sigdial-1.63"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "small-agents-big-gains-journey-aware-and-critic-guided-sim-2026",
+      "source_url": "https://aclanthology.org/2026.acl-industry.39/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "43cd0bc993430999b4a33b2711b060290baebb8135073a34c3bc71abe0e2ce37",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2026.acl-industry.39"
+      },
+      "changed_facets": [
+        "scenes",
+        "keywords",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    },
+    {
+      "paper_id": "foundations-of-peers-assessing-llm-role-performance-in-edu-2025",
+      "source_url": "https://aclanthology.org/2025.acl-srw.66/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "907e71cce8cc1b6dbb32f5237418b8f90c0499ecafdffca45ec91c754451b218",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.acl-srw.66"
+      },
+      "changed_facets": [
+        "scenes",
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "stop-playing-the-guessing-game-evaluating-conversational-r-2025",
+      "source_url": "https://aclanthology.org/2025.findings-emnlp.1067/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "56e3f5efb3b5ac0b3755f081516b4436aeb2f92244581ad0258a0cb045602d20",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2025.findings-emnlp.1067"
+      },
+      "changed_facets": [
+        "type",
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "emotion-trajectory-aware-retrieval-for-markov-driven-emoti-2026",
+      "source_url": "https://aclanthology.org/2026.findings-acl.2127/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "d43f69da7464259686cdd6d580dbc084495906468bd30f89c6ea38b8d40825e0",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2026.findings-acl.2127"
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "approaches",
+        "horizon"
+      ]
+    },
+    {
+      "paper_id": "planning-guided-tutoring-with-assessment-driven-memory-for-2026",
+      "source_url": "https://aclanthology.org/2026.acl-long.325/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "602aad381bf3d84234cad89b7d01dffb6d8380b51aaeaed3af27e9b8dad1b678",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2026.acl-long.325"
+      },
+      "changed_facets": [
+        "keywords",
+        "evaluated_capabilities"
+      ]
+    },
+    {
+      "paper_id": "ma2p-a-meta-cognitive-autonomous-intelligent-agents-framew-2026",
+      "source_url": "https://aclanthology.org/2026.findings-acl.1550/",
+      "source_kind": "publisher_abstract",
+      "abstract_sha256": "d6657da7541b56a767b26ef00ad05b2b11c8cb48ba788731c1fd5cf8f7bb0b02",
+      "identity_check": {
+        "basis": "title_and_identifier",
+        "observed_arxiv_id": null,
+        "observed_doi": "10.18653/v1/2026.findings-acl.1550"
+      },
+      "changed_facets": [
+        "keywords",
+        "implemented_capabilities",
+        "evaluated_capabilities",
+        "approaches"
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "paper_id": "a-systematic-framework-for-designing-and-evaluating-persuasive-systems-2008",
+      "title": "A Systematic Framework for Designing and Evaluating Persuasive Systems",
+      "status": "access_blocked",
+      "reason": "Springer chapter was blocked by an access/client challenge; exact-title discovery did not locate a verified original abstract.",
+      "action": "existing record unchanged",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1007/978-3-540-68504-3_15",
+          "reason": "no complete labelled original abstract found"
+        }
+      ]
+    },
+    {
+      "paper_id": "measure-of-belief-change-as-an-evaluation-of-persuasion-2008",
+      "title": "Measure Of Belief Change as an Evaluation of Persuasion",
+      "status": "not_found",
+      "reason": "Stored ResearchGate page and discovered third-party copies do not qualify as original abstract sources; no verified publisher/author abstract found.",
+      "action": "existing record unchanged",
+      "attempts": []
+    },
+    {
+      "paper_id": "persuasive-argumentation-and-emotions-an-empirical-evaluation-with-use-2017",
+      "title": "Persuasive Argumentation and Emotions- An Empirical Evaluation with Users",
+      "status": "access_blocked",
+      "reason": "Springer access/client challenge; no inspected original abstract obtained from the targeted alternatives.",
+      "action": "existing record unchanged",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1007/978-3-319-58071-5_50",
+          "reason": "no complete labelled original abstract found"
+        }
+      ]
+    },
+    {
+      "paper_id": "the-levers-of-political-persuasion-2025",
+      "title": "The Levers of Political Persuasion",
+      "status": "identity_ambiguous",
+      "reason": "Science access blocked. Discovery found a longer-title preprint (2507.13919); its identity/version relative to this record needs confirmation.",
+      "action": "existing record unchanged",
+      "attempts": [
+        {
+          "url": "https://www.science.org/doi/10.1126/science.aea3884",
+          "reason": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "paper_id": "evoemo-evolved-emotional-policies-for-adversarial-llm-agents-in-multi-2025",
+      "title": "EvoEmo: Evolved Emotional Policies for Adversarial LLM Agents in Multi-Turn Price Negotiation",
+      "status": "identity_ambiguous",
+      "reason": "Stored arXiv 2502.07483 resolves to Higher-dimensional module factorizations and Gorenstein projective objects. A differently titled EvoEmo preprint (2509.04310) was discovered but not substituted without verified identity.",
+      "action": "existing record unchanged",
+      "attempts": [
+        {
+          "url": "https://arxiv.org/abs/2502.07483",
+          "reason": "title mismatch: a shared identifier, observed authors and identity_note are required"
+        }
+      ]
+    },
+    {
+      "paper_id": "a-comprehensive-survey-of-computational-persuasion-2026",
+      "title": "A Comprehensive Survey of Computational Persuasion",
+      "status": "identity_ambiguous",
+      "reason": "ACM access blocked. Discovery found Must Read: A Comprehensive Survey of Computational Persuasion (2505.07775); the version/title relationship was not verified against the publication.",
+      "action": "existing record unchanged",
+      "attempts": [
+        {
+          "url": "https://dl.acm.org/doi/10.1145/3800687",
+          "reason": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "paper_id": "not-all-information-brings-benefits-personalization-driven-agent-debat-2026",
+      "title": "Not All Information Brings Benefits- Personalization-Driven Agent Debate for Conversational Recommendation",
+      "status": "access_blocked",
+      "reason": "ACM publication blocked; targeted exact-title search did not yield an inspected original abstract.",
+      "action": "existing record unchanged",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1145/3774904.3792152",
+          "reason": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "paper_id": "optimizing-multi-turn-interactive-recommendation-agents-via-generative-2026",
+      "title": "Optimizing Multi-Turn Interactive Recommendation Agents via Generative Intrinsic Motivation",
+      "status": "access_blocked",
+      "reason": "ACM publication blocked; targeted exact-title search returned bibliographic records but no inspected original abstract.",
+      "action": "existing record unchanged",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1145/3774904.3792209",
+          "reason": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "paper_id": "human-level-play-in-the-game-of-diplomacy-by-combining-language-models-2022",
+      "title": "Human-level play in the game of Diplomacy by combining language models with strategic reasoning",
+      "status": "incomplete_abstract",
+      "reason": "Publisher blocked; an identified author PDF was opened, but the available text extraction did not recover its abstract. Requires direct PDF transcription/inspection.",
+      "action": "existing record unchanged",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1126/science.ade9097",
+          "reason": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "paper_id": "ai-can-help-humans-find-common-ground-in-democratic-deliberation-2024",
+      "title": "AI can help humans find common ground in democratic deliberation",
+      "status": "abstract_missing",
+      "reason": "Publisher blocked. The coauthor publication page was opened but has no abstract; third-party PDF mirrors were not used as original sources.",
+      "action": "existing record unchanged",
+      "attempts": [
+        {
+          "url": "https://doi.org/10.1126/science.adq2852",
+          "reason": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "paper_id": "social-iq-2-0-challenge-benchmarking-multimodal-social-understanding-2023",
+      "title": "Social-IQ 2.0 Challenge- Benchmarking Multimodal Social Understanding",
+      "status": "abstract_missing",
+      "reason": "The official challenge/project page was opened but no complete, separately identified original paper abstract was recovered.",
+      "action": "existing record unchanged",
+      "attempts": [
+        {
+          "url": "https://cmu-multicomp-lab.github.io/social-iq-2.0/",
+          "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)>"
+        }
+      ]
+    },
+    {
+      "paper_id": "preference-tree-with-look-ahead-training-goal-oriented-dia-2025",
+      "title": "Preference Tree with Look-Ahead: Training Goal-Oriented Dialogue with Virtual Patient",
+      "status": "identity_ambiguous",
+      "reason": "The stored OpenReview page yielded no complete abstract. Search found related longer-title manuscripts, but their identity/version relationship was not established.",
+      "action": "existing record unchanged",
+      "attempts": [
+        {
+          "url": "https://openreview.net/forum?id=fTVhWlzCuk",
+          "reason": "no complete labelled original abstract found"
+        }
+      ]
+    }
+  ]
+}
