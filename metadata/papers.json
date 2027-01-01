@@ -90919,6 +90919,26 @@
           }
         }
       ]
+    },
+    "implicit-behavioral-alignment-crowd-simulation-2025": {
+      "title": "Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations",
+      "year": 2025,
+      "venue": "EMNLP",
+      "paper_url": "https://aclanthology.org/2025.emnlp-main.1562/",
+      "code_url": "https://github.com/HATS-ICT/PersonaEvolve",
+      "summary_path": null,
+      "scenes": [],
+      "type": null,
+      "keywords": [],
+      "implemented_capabilities": [],
+      "evaluated_capabilities": [],
+      "approaches": [],
+      "horizon": "Unspecified",
+      "classification_evidence": [],
+      "annotated_by": "wangyz1999",
+      "review_status": "draft",
+      "preprint_url": "https://arxiv.org/abs/2509.16457",
+      "doi": "10.18653/v1/2025.emnlp-main.1562"
     }
   }
 }
